@@ -1,0 +1,89 @@
+{
+  "model": "FacebookAI/xlm-roberta-large",
+  "threshold": 3.9317187499999937,
+  "dev_macro_f1": 0.899325,
+  "val_macro_f1": 0.8888250000000001,
+  "val_by_vertical": [
+    {
+      "vertical": "Goods",
+      "P": 322,
+      "T": 314,
+      "C": 300,
+      "F1": 0.9434
+    },
+    {
+      "vertical": "Realty",
+      "P": 156,
+      "T": 155,
+      "C": 142,
+      "F1": 0.9132
+    },
+    {
+      "vertical": "Services",
+      "P": 42,
+      "T": 45,
+      "C": 33,
+      "F1": 0.7586
+    },
+    {
+      "vertical": "Transport",
+      "P": 745,
+      "T": 742,
+      "C": 699,
+      "F1": 0.9401
+    }
+  ],
+  "dev_by_vertical": [
+    {
+      "vertical": "Goods",
+      "P": 189,
+      "T": 191,
+      "C": 172,
+      "F1": 0.9053
+    },
+    {
+      "vertical": "Realty",
+      "P": 139,
+      "T": 133,
+      "C": 122,
+      "F1": 0.8971
+    },
+    {
+      "vertical": "Services",
+      "P": 55,
+      "T": 55,
+      "C": 47,
+      "F1": 0.8545
+    },
+    {
+      "vertical": "Transport",
+      "P": 292,
+      "T": 295,
+      "C": 276,
+      "F1": 0.9404
+    }
+  ],
+  "config": {
+    "model_name": "FacebookAI/xlm-roberta-large",
+    "question": "Какую максимальную цену покупатель готов заплатить?",
+    "max_len": 512,
+    "stride": 128,
+    "max_answer_tokens": 30,
+    "strict_cleanup": true,
+    "top_k": 20,
+    "lr": 1.5e-05,
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "epochs": 3,
+    "max_tokens": 8192,
+    "max_batch": 32,
+    "max_grad_norm": 1.0,
+    "evals_per_epoch": 2,
+    "patience": 3,
+    "train_time_limit_min": 150,
+    "dev_share": 0.1,
+    "seed": 42,
+    "smoke": false,
+    "smoke_rows": 120
+  }
+}

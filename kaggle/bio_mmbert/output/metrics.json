@@ -1,0 +1,86 @@
+{
+  "model": "jhu-clsp/mmBERT-base",
+  "threshold": 0.40705053925514284,
+  "dev_macro_f1": 0.865625,
+  "val_macro_f1": 0.8593,
+  "val_by_vertical": [
+    {
+      "vertical": "Goods",
+      "P": 313,
+      "T": 314,
+      "C": 292,
+      "F1": 0.9314
+    },
+    {
+      "vertical": "Realty",
+      "P": 153,
+      "T": 155,
+      "C": 136,
+      "F1": 0.8831
+    },
+    {
+      "vertical": "Services",
+      "P": 39,
+      "T": 45,
+      "C": 29,
+      "F1": 0.6905
+    },
+    {
+      "vertical": "Transport",
+      "P": 734,
+      "T": 742,
+      "C": 688,
+      "F1": 0.9322
+    }
+  ],
+  "dev_by_vertical": [
+    {
+      "vertical": "Goods",
+      "P": 184,
+      "T": 191,
+      "C": 170,
+      "F1": 0.9067
+    },
+    {
+      "vertical": "Realty",
+      "P": 132,
+      "T": 133,
+      "C": 116,
+      "F1": 0.8755
+    },
+    {
+      "vertical": "Services",
+      "P": 41,
+      "T": 55,
+      "C": 35,
+      "F1": 0.7292
+    },
+    {
+      "vertical": "Transport",
+      "P": 298,
+      "T": 295,
+      "C": 282,
+      "F1": 0.9511
+    }
+  ],
+  "config": {
+    "model_name": "jhu-clsp/mmBERT-base",
+    "max_len": 2048,
+    "strict_cleanup": false,
+    "stride": 256,
+    "lr": 4e-05,
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "epochs": 4,
+    "max_tokens": 16384,
+    "max_batch": 32,
+    "max_grad_norm": 1.0,
+    "evals_per_epoch": 2,
+    "patience": 3,
+    "train_time_limit_min": 150,
+    "dev_share": 0.1,
+    "seed": 42,
+    "smoke": false,
+    "smoke_rows": 120
+  }
+}

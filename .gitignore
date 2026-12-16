@@ -1,0 +1,23 @@
+# окружение
+.venv/
+__pycache__/
+local_out/
+
+# условие задачи не публикуем
+task_text.md
+
+# данные соревнования и всё, что содержит разметку
+Данные_для_кандидатов/
+kaggle/data/*.csv
+**/val_predictions.csv
+**/dev_predictions.csv
+**/test_predictions.csv
+
+# веса моделей (больше лимита GitHub)
+**/model/
+*.safetensors
+*.bin
+
+# метаданные Kaggle с названиями аккаунтов
+kernel-metadata.json
+dataset-metadata.json

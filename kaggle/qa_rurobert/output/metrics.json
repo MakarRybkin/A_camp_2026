@@ -1,0 +1,89 @@
+{
+  "model": "ai-forever/ruRoberta-large",
+  "threshold": 8.719726562500032,
+  "dev_macro_f1": 0.891925,
+  "val_macro_f1": 0.8849250000000001,
+  "val_by_vertical": [
+    {
+      "vertical": "Goods",
+      "P": 318,
+      "T": 314,
+      "C": 305,
+      "F1": 0.9652
+    },
+    {
+      "vertical": "Realty",
+      "P": 155,
+      "T": 155,
+      "C": 144,
+      "F1": 0.929
+    },
+    {
+      "vertical": "Services",
+      "P": 39,
+      "T": 45,
+      "C": 30,
+      "F1": 0.7143
+    },
+    {
+      "vertical": "Transport",
+      "P": 740,
+      "T": 742,
+      "C": 690,
+      "F1": 0.9312
+    }
+  ],
+  "dev_by_vertical": [
+    {
+      "vertical": "Goods",
+      "P": 188,
+      "T": 191,
+      "C": 171,
+      "F1": 0.9024
+    },
+    {
+      "vertical": "Realty",
+      "P": 133,
+      "T": 133,
+      "C": 120,
+      "F1": 0.9023
+    },
+    {
+      "vertical": "Services",
+      "P": 50,
+      "T": 55,
+      "C": 43,
+      "F1": 0.819
+    },
+    {
+      "vertical": "Transport",
+      "P": 294,
+      "T": 295,
+      "C": 278,
+      "F1": 0.944
+    }
+  ],
+  "config": {
+    "model_name": "ai-forever/ruRoberta-large",
+    "question": "Какую максимальную цену покупатель готов заплатить?",
+    "max_len": 512,
+    "stride": 128,
+    "max_answer_tokens": 30,
+    "strict_cleanup": false,
+    "top_k": 20,
+    "lr": 1.5e-05,
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "epochs": 4,
+    "max_tokens": 8192,
+    "max_batch": 32,
+    "max_grad_norm": 1.0,
+    "evals_per_epoch": 2,
+    "patience": 3,
+    "train_time_limit_min": 90,
+    "dev_share": 0.1,
+    "seed": 42,
+    "smoke": false,
+    "smoke_rows": 120
+  }
+}

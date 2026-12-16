@@ -1,0 +1,1225 @@
+[{"stream_name":"stderr","time":7.867169317,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.867235467,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.867242911,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.8672477910000005,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.491461783,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.491492194,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.491499585,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.491507522,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.652715191,"data":"удаляем несовместимый с peft torchao 0.10.0\n"}
+,{"stream_name":"stdout","time":39.519746057,"data":"[   0.00 мин] ON_KAGGLE: True | python 3.13.16 | torch 2.11.0+cu130 | transformers 5.20.2\n"}
+,{"stream_name":"stdout","time":39.527094903,"data":"[   0.00 мин] GPU 0: Tesla T4, 14.6 GB\n"}
+,{"stream_name":"stdout","time":39.527974499,"data":"[   0.00 мин] GPU 1: Tesla T4, 14.6 GB\n"}
+,{"stream_name":"stdout","time":39.574500118,"data":"[   0.01 мин] requirements.txt:\n"}
+,{"stream_name":"stdout","time":39.57451782,"data":"# Python 3.13.16; среда, где обучалась модель: Kaggle, Tesla T4, Tesla T4\n"}
+,{"stream_name":"stdout","time":39.574523126,"data":"--extra-index-url https://download.pytorch.org/whl/cu130\n"}
+,{"stream_name":"stdout","time":39.574527256,"data":"torch==2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":39.574531047,"data":"transformers==5.20.2\n"}
+,{"stream_name":"stdout","time":39.574534755,"data":"tokenizers==0.23.3\n"}
+,{"stream_name":"stdout","time":39.57453844,"data":"safetensors==0.8.0\n"}
+,{"stream_name":"stdout","time":39.574542171,"data":"huggingface-hub==1.33.0\n"}
+,{"stream_name":"stdout","time":39.574545921,"data":"peft==0.21.2\n"}
+,{"stream_name":"stdout","time":39.574549872,"data":"numpy==2.1.3\n"}
+,{"stream_name":"stdout","time":39.574558583,"data":"pandas==2.3.3\n"}
+,{"stream_name":"stdout","time":39.574573777,"data":"matplotlib==3.10.0\n"}
+,{"stream_name":"stdout","time":39.574578355,"data":"sentencepiece==0.2.2\n"}
+,{"stream_name":"stdout","time":39.574582783,"data":"protobuf==7.36.2\n"}
+,{"stream_name":"stdout","time":39.574587515,"data":"ipykernel==6.17.1\n"}
+,{"stream_name":"stdout","time":39.604972469,"data":"[   0.01 мин] CFG: {\"model_name\": \"Qwen/Qwen3-4B-Base\", \"max_prompt_tokens\": 1024, \"max_answer_tokens\": 16, \"lora_r\": 32, \"lora_alpha\": 16, \"lora_dropout\": 0.05, \"use_rslora\": true, \"lr\": 0.0002, \"weight_decay\": 0.0, \"warmup\": 0.03, \"epochs\": 1, \"max_tokens\": 4096, \"max_batch\": 16, \"max_grad_norm\": 1.0, \"evals_per_epoch\": 2, \"patience\": 3, \"dev_eval_rows\": 300, \"gen_batch\": 48, \"gen_max_tokens\": 8192, \"train_time_limit_min\": 70, \"plan_after_steps\": 20, \"plan_safety\": 0.85, \"dev_share\": 0.1, \"seed\": 42, \"smoke\": false, \"smoke_rows\": 120, \"strict_cleanup\": false}\n"}
+,{"stream_name":"stdout","time":41.600576675,"data":"[   0.04 мин] train: 17862 диалогов, с ценой 6077\n"}
+,{"stream_name":"stdout","time":41.601838874,"data":"[   0.04 мин] dev: 1984 диалогов, с ценой 674\n"}
+,{"stream_name":"stdout","time":41.6099812,"data":"[   0.04 мин] val: 3612 диалогов, с ценой 1256\n"}
+,{"stream_name":"stdout","time":41.609997418,"data":"[   0.04 мин] test: 3349 диалогов, с ценой 0\n"}
+,{"stream_name":"stdout","time":41.616348656,"data":"[   0.04 мин] диалогов с ценой, где target не нашёлся у покупателя (должно быть 0): 0\n"}
+,{"stream_name":"stdout","time":41.617552216,"data":"[   0.04 мин] пример текста диалога:\n"}
+,{"stream_name":"stdout","time":41.617571578,"data":"Покупатель: Добрый день,\u003cPERSON_NAME-#0\u003e!)\n"}
+,{"stream_name":"stdout","time":41.617577576,"data":"За 500 отдадите?\n"}
+,{"stream_name":"stdout","time":41.617581968,"data":"Продавец: Добрый день! 1000 отличная цена\n"}
+,{"stream_name":"stderr","time":42.167878852,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":42.167935723,"data":"\n"}
+,{"stream_name":"stderr","time":42.167945492,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":42.206963145,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/config.json\n"}
+,{"stream_name":"stderr","time":42.20698928,"data":"\n"}
+,{"stream_name":"stderr","time":42.20699524,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/config.json\n"}
+,{"stream_name":"stderr","time":42.211107895,"data":"[transformers] Model config Qwen3Config {\n"}
+,{"stream_name":"stderr","time":42.211126504,"data":"  \"architectures\": [\n"}
+,{"stream_name":"stderr","time":42.211132275,"data":"    \"Qwen3ForCausalLM\"\n"}
+,{"stream_name":"stderr","time":42.211136966,"data":"  ],\n"}
+,{"stream_name":"stderr","time":42.211141388,"data":"  \"attention_bias\": false,\n"}
+,{"stream_name":"stderr","time":42.211145831,"data":"  \"attention_dropout\": 0.0,\n"}
+,{"stream_name":"stderr","time":42.211150107,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":42.211154599,"data":"  \"dtype\": \"bfloat16\",\n"}
+,{"stream_name":"stderr","time":42.211159366,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":42.211163612,"data":"  \"head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":42.211167937,"data":"  \"hidden_act\": \"silu\",\n"}
+,{"stream_name":"stderr","time":42.211172245,"data":"  \"hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":42.211176648,"data":"  \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":42.21118119,"data":"  \"intermediate_size\": 9728,\n"}
+,{"stream_name":"stderr","time":42.21118542,"data":"  \"layer_types\": [\n"}
+,{"stream_name":"stderr","time":42.211189696,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211194,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.21120809,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211213497,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211217718,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211221999,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.21122658,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211241682,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211246585,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211251091,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211255599,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211260159,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211264607,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211269183,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211273848,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211278511,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211283048,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211287634,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211292096,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211296475,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211300942,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211305198,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.21130967,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211314266,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211318833,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211323325,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211327796,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211332223,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211336652,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211340954,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211345338,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211349999,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211354487,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211358898,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211363454,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.21136786,"data":"    \"full_attention\"\n"}
+,{"stream_name":"stderr","time":42.211372387,"data":"  ],\n"}
+,{"stream_name":"stderr","time":42.211376707,"data":"  \"max_position_embeddings\": 32768,\n"}
+,{"stream_name":"stderr","time":42.211381363,"data":"  \"max_window_layers\": 36,\n"}
+,{"stream_name":"stderr","time":42.211385892,"data":"  \"model_type\": \"qwen3\",\n"}
+,{"stream_name":"stderr","time":42.211390486,"data":"  \"num_attention_heads\": 32,\n"}
+,{"stream_name":"stderr","time":42.211395023,"data":"  \"num_hidden_layers\": 36,\n"}
+,{"stream_name":"stderr","time":42.211399557,"data":"  \"num_key_value_heads\": 8,\n"}
+,{"stream_name":"stderr","time":42.211404072,"data":"  \"pad_token_id\": null,\n"}
+,{"stream_name":"stderr","time":42.211408585,"data":"  \"rms_norm_eps\": 1e-06,\n"}
+,{"stream_name":"stderr","time":42.211413159,"data":"  \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":42.211417647,"data":"    \"rope_theta\": 1000000,\n"}
+,{"stream_name":"stderr","time":42.211422254,"data":"    \"rope_type\": \"default\"\n"}
+,{"stream_name":"stderr","time":42.211426876,"data":"  },\n"}
+,{"stream_name":"stderr","time":42.211431213,"data":"  \"sliding_window\": null,\n"}
+,{"stream_name":"stderr","time":42.211447183,"data":"  \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":42.2114521,"data":"  \"transformers_version\": \"5.20.2\",\n"}
+,{"stream_name":"stderr","time":42.211456762,"data":"  \"use_cache\": true,\n"}
+,{"stream_name":"stderr","time":42.211461219,"data":"  \"use_sliding_window\": false,\n"}
+,{"stream_name":"stderr","time":42.211465852,"data":"  \"vocab_size\": 151936\n"}
+,{"stream_name":"stderr","time":42.211470347,"data":"}\n"}
+,{"stream_name":"stderr","time":42.211474554,"data":"\n"}
+,{"stream_name":"stderr","time":42.211478769,"data":"\n"}
+,{"stream_name":"stderr","time":42.211483122,"data":"[transformers] Model config Qwen3Config {\n"}
+,{"stream_name":"stderr","time":42.2114877,"data":"  \"architectures\": [\n"}
+,{"stream_name":"stderr","time":42.211492168,"data":"    \"Qwen3ForCausalLM\"\n"}
+,{"stream_name":"stderr","time":42.211496779,"data":"  ],\n"}
+,{"stream_name":"stderr","time":42.211501027,"data":"  \"attention_bias\": false,\n"}
+,{"stream_name":"stderr","time":42.211505523,"data":"  \"attention_dropout\": 0.0,\n"}
+,{"stream_name":"stderr","time":42.211514682,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":42.211519414,"data":"  \"dtype\": \"bfloat16\",\n"}
+,{"stream_name":"stderr","time":42.211524074,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":42.211528583,"data":"  \"head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":42.211533034,"data":"  \"hidden_act\": \"silu\",\n"}
+,{"stream_name":"stderr","time":42.211537644,"data":"  \"hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":42.211542217,"data":"  \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":42.211546698,"data":"  \"intermediate_size\": 9728,\n"}
+,{"stream_name":"stderr","time":42.211551287,"data":"  \"layer_types\": [\n"}
+,{"stream_name":"stderr","time":42.21155573,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211560445,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.21156624,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211570787,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211575283,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211579669,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211584204,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211588707,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211593118,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211597557,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211602019,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211606492,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211610955,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211615421,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211619787,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211624487,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211628962,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211633519,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.21163799,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211642427,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211646858,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211655263,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211659764,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211664157,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211668596,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211673029,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211677371,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211681825,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211686051,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.21169027,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211694546,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211698788,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211703117,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211707575,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211711964,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.211716131,"data":"    \"full_attention\"\n"}
+,{"stream_name":"stderr","time":42.211720312,"data":"  ],\n"}
+,{"stream_name":"stderr","time":42.211724429,"data":"  \"max_position_embeddings\": 32768,\n"}
+,{"stream_name":"stderr","time":42.211728906,"data":"  \"max_window_layers\": 36,\n"}
+,{"stream_name":"stderr","time":42.21173314,"data":"  \"model_type\": \"qwen3\",\n"}
+,{"stream_name":"stderr","time":42.211737498,"data":"  \"num_attention_heads\": 32,\n"}
+,{"stream_name":"stderr","time":42.211741974,"data":"  \"num_hidden_layers\": 36,\n"}
+,{"stream_name":"stderr","time":42.211746476,"data":"  \"num_key_value_heads\": 8,\n"}
+,{"stream_name":"stderr","time":42.211750953,"data":"  \"pad_token_id\": null,\n"}
+,{"stream_name":"stderr","time":42.211755399,"data":"  \"rms_norm_eps\": 1e-06,\n"}
+,{"stream_name":"stderr","time":42.211759879,"data":"  \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":42.211764343,"data":"    \"rope_theta\": 1000000,\n"}
+,{"stream_name":"stderr","time":42.21176895,"data":"    \"rope_type\": \"default\"\n"}
+,{"stream_name":"stderr","time":42.211773257,"data":"  },\n"}
+,{"stream_name":"stderr","time":42.211777367,"data":"  \"sliding_window\": null,\n"}
+,{"stream_name":"stderr","time":42.211781789,"data":"  \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":42.211786269,"data":"  \"transformers_version\": \"5.20.2\",\n"}
+,{"stream_name":"stderr","time":42.211790818,"data":"  \"use_cache\": true,\n"}
+,{"stream_name":"stderr","time":42.211794961,"data":"  \"use_sliding_window\": false,\n"}
+,{"stream_name":"stderr","time":42.211799515,"data":"  \"vocab_size\": 151936\n"}
+,{"stream_name":"stderr","time":42.211803564,"data":"}\n"}
+,{"stream_name":"stderr","time":42.211807863,"data":"\n"}
+,{"stream_name":"stdout","time":43.949367948,"data":"[   0.08 мин] токенизатор: Qwen2Tokenizer | словарь 151669 | pad 151643 | eos 151643\n"}
+,{"stream_name":"stdout","time":53.851681829,"data":"[   0.24 мин] примеров: 17846, пропущено из-за обрезки длинного диалога: 16\n"}
+,{"stream_name":"stdout","time":54.93050779,"data":"[   0.26 мин] примеров: 1984, пропущено из-за обрезки длинного диалога: 0\n"}
+,{"stream_name":"stdout","time":54.934767472,"data":"[   0.26 мин] длина примера в токенах: медиана 165 | 99% 1016 | макс 1033\n"}
+,{"stream_name":"stdout","time":54.935826541,"data":"[   0.26 мин] пример промпта и ответа:\n"}
+,{"stream_name":"stdout","time":54.935851671,"data":"Диалог покупателя и продавца на Авито:\n"}
+,{"stream_name":"stdout","time":54.935855982,"data":"Покупатель: Добрый день,\u003cPERSON_NAME-#0\u003e!)\n"}
+,{"stream_name":"stdout","time":54.93585896,"data":"За 500 отдадите?\n"}
+,{"stream_name":"stdout","time":54.935861796,"data":"Продавец: Добрый день! 1000 отличная цена\n"}
+,{"stream_name":"stdout","time":54.93586442,"data":"\n"}
+,{"stream_name":"stdout","time":54.935867162,"data":"Какую максимальную цену покупатель сам предложил или назвал приемлемой? Ответь точной цитатой суммы из реплик покупателя или NONE, если своей суммы он не назвал.\n"}
+,{"stream_name":"stdout","time":54.93587146,"data":"Ответ: 500\u003c|endoftext|\u003e\n"}
+,{"stream_name":"stdout","time":55.291490298,"data":"[   0.27 мин] ответ из меток совпадает с target: 17846/17846\n"}
+,{"stream_name":"stderr","time":55.650280183,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/config.json\n"}
+,{"stream_name":"stderr","time":55.650311018,"data":"\n"}
+,{"stream_name":"stderr","time":55.650315039,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/config.json\n"}
+,{"stream_name":"stderr","time":55.653836620999996,"data":"[transformers] Model config Qwen3Config {\n"}
+,{"stream_name":"stderr","time":55.653855606,"data":"  \"architectures\": [\n"}
+,{"stream_name":"stderr","time":55.653861182,"data":"    \"Qwen3ForCausalLM\"\n"}
+,{"stream_name":"stderr","time":55.65386549,"data":"  ],\n"}
+,{"stream_name":"stderr","time":55.653869158,"data":"  \"attention_bias\": false,\n"}
+,{"stream_name":"stderr","time":55.653873002,"data":"  \"attention_dropout\": 0.0,\n"}
+,{"stream_name":"stderr","time":55.653876854,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":55.653882335,"data":"  \"dtype\": \"float16\",\n"}
+,{"stream_name":"stderr","time":55.653927998,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":55.653950713,"data":"  \"head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":55.653955067,"data":"  \"hidden_act\": \"silu\",\n"}
+,{"stream_name":"stderr","time":55.653959052,"data":"  \"hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":55.653962877,"data":"  \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":55.653966734,"data":"  \"intermediate_size\": 9728,\n"}
+,{"stream_name":"stderr","time":55.653970622,"data":"  \"layer_types\": [\n"}
+,{"stream_name":"stderr","time":55.653974423,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.653989385,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.653999684,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654021047,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654025857,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654030201,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654034716,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.65405061,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654054566,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.65405834,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654062134,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654065954000004,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654069717,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654073477,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654077266,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654081255,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654091347,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.65409436,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654096976,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.65409966,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654103134,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654136041,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654140716,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654145584,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654150177,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654154006,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654157781,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654161587,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654165416,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654169206,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654173006,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654176798,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654180617,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654184485,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.65418826,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654192098,"data":"    \"full_attention\"\n"}
+,{"stream_name":"stderr","time":55.654195929,"data":"  ],\n"}
+,{"stream_name":"stderr","time":55.654199943,"data":"  \"max_position_embeddings\": 32768,\n"}
+,{"stream_name":"stderr","time":55.654203945,"data":"  \"max_window_layers\": 36,\n"}
+,{"stream_name":"stderr","time":55.65421356,"data":"  \"model_type\": \"qwen3\",\n"}
+,{"stream_name":"stderr","time":55.654217405,"data":"  \"num_attention_heads\": 32,\n"}
+,{"stream_name":"stderr","time":55.654234876,"data":"  \"num_hidden_layers\": 36,\n"}
+,{"stream_name":"stderr","time":55.654239478,"data":"  \"num_key_value_heads\": 8,\n"}
+,{"stream_name":"stderr","time":55.654244141,"data":"  \"pad_token_id\": null,\n"}
+,{"stream_name":"stderr","time":55.654248789,"data":"  \"rms_norm_eps\": 1e-06,\n"}
+,{"stream_name":"stderr","time":55.65425315,"data":"  \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":55.654256929,"data":"    \"rope_theta\": 1000000,\n"}
+,{"stream_name":"stderr","time":55.654260824,"data":"    \"rope_type\": \"default\"\n"}
+,{"stream_name":"stderr","time":55.654264744,"data":"  },\n"}
+,{"stream_name":"stderr","time":55.654268416,"data":"  \"sliding_window\": null,\n"}
+,{"stream_name":"stderr","time":55.65427693,"data":"  \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":55.65428106,"data":"  \"transformers_version\": \"5.20.2\",\n"}
+,{"stream_name":"stderr","time":55.654284985,"data":"  \"use_cache\": true,\n"}
+,{"stream_name":"stderr","time":55.65428877,"data":"  \"use_sliding_window\": false,\n"}
+,{"stream_name":"stderr","time":55.654292645,"data":"  \"vocab_size\": 151936\n"}
+,{"stream_name":"stderr","time":55.654296433,"data":"}\n"}
+,{"stream_name":"stderr","time":55.65430006,"data":"\n"}
+,{"stream_name":"stderr","time":55.654303731,"data":"\n"}
+,{"stream_name":"stderr","time":55.654309291,"data":"[transformers] Model config Qwen3Config {\n"}
+,{"stream_name":"stderr","time":55.654317566,"data":"  \"architectures\": [\n"}
+,{"stream_name":"stderr","time":55.654334848,"data":"    \"Qwen3ForCausalLM\"\n"}
+,{"stream_name":"stderr","time":55.6543399,"data":"  ],\n"}
+,{"stream_name":"stderr","time":55.65434426,"data":"  \"attention_bias\": false,\n"}
+,{"stream_name":"stderr","time":55.654348491,"data":"  \"attention_dropout\": 0.0,\n"}
+,{"stream_name":"stderr","time":55.654353293,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":55.654357279,"data":"  \"dtype\": \"float16\",\n"}
+,{"stream_name":"stderr","time":55.654361129,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":55.654364925,"data":"  \"head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":55.654368676,"data":"  \"hidden_act\": \"silu\",\n"}
+,{"stream_name":"stderr","time":55.654372553,"data":"  \"hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":55.654376319,"data":"  \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":55.654380108,"data":"  \"intermediate_size\": 9728,\n"}
+,{"stream_name":"stderr","time":55.654383883,"data":"  \"layer_types\": [\n"}
+,{"stream_name":"stderr","time":55.654387689,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654391494,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654396768,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654400704,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654404568,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654408383,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654418025,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654434458,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654439231,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654443744,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654448322,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654452837,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654457382,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654461125,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654465049,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654468781,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654472528,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654476277,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654480063,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654483797,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654487615,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654495577,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654499392,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654503131,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654506888,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654510868,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654520905,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654538002,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.65454292,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.65454733,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654551406,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654556155,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654560004,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654563751,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.65456749,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":55.654571241,"data":"    \"full_attention\"\n"}
+,{"stream_name":"stderr","time":55.654575027,"data":"  ],\n"}
+,{"stream_name":"stderr","time":55.654578611,"data":"  \"max_position_embeddings\": 32768,\n"}
+,{"stream_name":"stderr","time":55.654582411,"data":"  \"max_window_layers\": 36,\n"}
+,{"stream_name":"stderr","time":55.654586178,"data":"  \"model_type\": \"qwen3\",\n"}
+,{"stream_name":"stderr","time":55.65459005,"data":"  \"num_attention_heads\": 32,\n"}
+,{"stream_name":"stderr","time":55.654593986,"data":"  \"num_hidden_layers\": 36,\n"}
+,{"stream_name":"stderr","time":55.654597816,"data":"  \"num_key_value_heads\": 8,\n"}
+,{"stream_name":"stderr","time":55.654601617,"data":"  \"pad_token_id\": null,\n"}
+,{"stream_name":"stderr","time":55.654605368,"data":"  \"rms_norm_eps\": 1e-06,\n"}
+,{"stream_name":"stderr","time":55.654609199,"data":"  \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":55.654615006,"data":"    \"rope_theta\": 1000000,\n"}
+,{"stream_name":"stderr","time":55.65462324,"data":"    \"rope_type\": \"default\"\n"}
+,{"stream_name":"stderr","time":55.654644277,"data":"  },\n"}
+,{"stream_name":"stderr","time":55.654648608,"data":"  \"sliding_window\": null,\n"}
+,{"stream_name":"stderr","time":55.654653363,"data":"  \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":55.654658026,"data":"  \"transformers_version\": \"5.20.2\",\n"}
+,{"stream_name":"stderr","time":55.654662581,"data":"  \"use_cache\": true,\n"}
+,{"stream_name":"stderr","time":55.654666349,"data":"  \"use_sliding_window\": false,\n"}
+,{"stream_name":"stderr","time":55.654670191,"data":"  \"vocab_size\": 151936\n"}
+,{"stream_name":"stderr","time":55.654674134,"data":"}\n"}
+,{"stream_name":"stderr","time":55.654677826,"data":"\n"}
+,{"stream_name":"stderr","time":55.94090978,"data":"[transformers] loading weights file model.safetensors from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/model.safetensors.index.json\n"}
+,{"stream_name":"stderr","time":55.940934082,"data":"\n"}
+,{"stream_name":"stderr","time":55.940939033,"data":"[transformers] loading weights file model.safetensors from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/model.safetensors.index.json\n"}
+,{"stream_name":"stderr","time":96.988089722,"data":"[transformers] Generate config GenerationConfig {\n"}
+,{"stream_name":"stderr","time":96.988157895,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":96.988164568,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":96.988168987,"data":"  \"output_attentions\": false,\n"}
+,{"stream_name":"stderr","time":96.988173215,"data":"  \"output_hidden_states\": false,\n"}
+,{"stream_name":"stderr","time":96.988177126,"data":"  \"use_cache\": true\n"}
+,{"stream_name":"stderr","time":96.988186445,"data":"}\n"}
+,{"stream_name":"stderr","time":96.98818968,"data":"\n"}
+,{"stream_name":"stderr","time":96.988192234,"data":"\n"}
+,{"stream_name":"stderr","time":96.98819468,"data":"[transformers] Generate config GenerationConfig {\n"}
+,{"stream_name":"stderr","time":96.988197293,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":96.988199842,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":96.988202443,"data":"  \"output_attentions\": false,\n"}
+,{"stream_name":"stderr","time":96.988205033,"data":"  \"output_hidden_states\": false,\n"}
+,{"stream_name":"stderr","time":96.988207588,"data":"  \"use_cache\": true\n"}
+,{"stream_name":"stderr","time":96.988210204,"data":"}\n"}
+,{"stream_name":"stderr","time":96.988212713,"data":"\n"}
+,{"stream_name":"stderr","time":101.579443481,"data":"[transformers] loading configuration file generation_config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/generation_config.json\n"}
+,{"stream_name":"stderr","time":101.579470328,"data":"\n"}
+,{"stream_name":"stderr","time":101.579476517,"data":"[transformers] loading configuration file generation_config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/generation_config.json\n"}
+,{"stream_name":"stderr","time":101.58063004,"data":"[transformers] Generate config GenerationConfig {\n"}
+,{"stream_name":"stderr","time":101.580651701,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":101.580657128,"data":"  \"do_sample\": false,\n"}
+,{"stream_name":"stderr","time":101.580674253,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":101.580679057,"data":"  \"max_new_tokens\": 2048\n"}
+,{"stream_name":"stderr","time":101.580683326,"data":"}\n"}
+,{"stream_name":"stderr","time":101.580687448,"data":"\n"}
+,{"stream_name":"stderr","time":101.580691693,"data":"\n"}
+,{"stream_name":"stderr","time":101.580695298,"data":"[transformers] Generate config GenerationConfig {\n"}
+,{"stream_name":"stderr","time":101.580700253,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":101.580704823,"data":"  \"do_sample\": false,\n"}
+,{"stream_name":"stderr","time":101.580708949,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":101.580713605,"data":"  \"max_new_tokens\": 2048\n"}
+,{"stream_name":"stderr","time":101.580716964,"data":"}\n"}
+,{"stream_name":"stderr","time":101.580720274,"data":"\n"}
+,{"stream_name":"stdout","time":101.582003,"data":"[   1.04 мин] базовая модель: Qwen3ForCausalLM | слоёв: 36 | hidden: 2560 | словарь: 151936\n"}
+,{"stream_name":"stdout","time":102.778549641,"data":"[   1.06 мин] параметров всего 4088.5M, обучаемых (LoRA) 66.06M (1.62%)\n"}
+,{"stream_name":"stdout","time":105.438486366,"data":"[   1.10 мин] модель на cuda, память 7.8G/0.0G\n"}
+,{"stream_name":"stdout","time":105.560878074,"data":"[   1.11 мин] обучение: 17846 примеров, 1389 батчей на эпоху, 1 эпох, всего 1389 шагов, warmup 41\n"}
+,{"stream_name":"stdout","time":113.611583232,"data":"[   1.24 мин] эпоха 1 шаг 1/1389 loss 4.66054 (среднее за эпоху 4.66054) lr 9.76e-06 grad_norm inf батч 4x879 память 9.5G/0.0G\n"}
+,{"stream_name":"stderr","time":113.808834873,"data":"/tmp/ipykernel_23/2046357788.py:72: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":113.808867247,"data":"  scheduler.step()\n"}
+,{"stream_name":"stderr","time":113.808872958,"data":"\n"}
+,{"stream_name":"stderr","time":113.808876859,"data":"/tmp/ipykernel_23/2046357788.py:72: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate\n"}
+,{"stream_name":"stderr","time":113.808882794,"data":"  scheduler.step()\n"}
+,{"stream_name":"stdout","time":120.528054065,"data":"[   1.35 мин] эпоха 1 шаг 2/1389 loss 1.78675 (среднее за эпоху 3.22365) lr 1.46e-05 grad_norm 15.043 батч 12x337 память 9.8G/0.0G\n"}
+,{"stream_name":"stdout","time":127.412183937,"data":"[   1.47 мин] эпоха 1 шаг 3/1389 loss 2.88629 (среднее за эпоху 3.11119) lr 1.95e-05 grad_norm 25.795 батч 4x899 память 10.1G/0.0G\n"}
+,{"stream_name":"stdout","time":132.482667015,"data":"[   1.55 мин] эпоха 1 шаг 4/1389 loss 2.72519 (среднее за эпоху 3.01469) lr 2.44e-05 grad_norm 16.008 батч 16x189 память 10.1G/0.0G\n"}
+,{"stream_name":"stdout","time":139.370072586,"data":"[   1.67 мин] эпоха 1 шаг 5/1389 loss 1.83020 (среднее за эпоху 2.77779) lr 2.93e-05 grad_norm 12.400 батч 14x285 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":143.221991485,"data":"[   1.73 мин] эпоха 1 шаг 6/1389 loss 1.10108 (среднее за эпоху 2.49834) lr 3.41e-05 grad_norm 8.106 батч 16x138 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":149.471605397,"data":"[   1.84 мин] эпоха 1 шаг 7/1389 loss 0.75678 (среднее за эпоху 2.24955) lr 3.90e-05 grad_norm 9.667 батч 3x1028 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":152.87419413,"data":"[   1.89 мин] эпоха 1 шаг 8/1389 loss 0.61051 (среднее за эпоху 2.04467) lr 4.39e-05 grad_norm 11.253 батч 16x127 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":157.661144621,"data":"[   1.97 мин] эпоха 1 шаг 9/1389 loss 0.12043 (среднее за эпоху 1.83086) lr 4.88e-05 grad_norm 3.252 батч 16x169 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":164.622369806,"data":"[   2.09 мин] эпоха 1 шаг 10/1389 loss 0.20219 (среднее за эпоху 1.66800) lr 5.37e-05 grad_norm 9.494 батч 5x730 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":171.170416943,"data":"[   2.20 мин] эпоха 1 шаг 11/1389 loss 0.34330 (среднее за эпоху 1.54757) lr 5.85e-05 grad_norm 16.215 батч 4x822 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":178.975421768,"data":"[   2.33 мин] эпоха 1 шаг 12/1389 loss 0.26181 (среднее за эпоху 1.44042) lr 6.34e-05 grad_norm 10.141 батч 5x795 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":182.220647574,"data":"[   2.38 мин] эпоха 1 шаг 13/1389 loss 0.63907 (среднее за эпоху 1.37878) lr 6.83e-05 grad_norm 24.026 батч 16x116 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":187.564769434,"data":"[   2.47 мин] эпоха 1 шаг 14/1389 loss 0.05343 (среднее за эпоху 1.28411) lr 7.32e-05 grad_norm 7.990 батч 16x187 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":194.933169866,"data":"[   2.59 мин] эпоха 1 шаг 15/1389 loss 0.09167 (среднее за эпоху 1.20462) lr 7.80e-05 grad_norm 5.753 батч 11x364 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":198.855359882,"data":"[   2.66 мин] эпоха 1 шаг 16/1389 loss 0.00764 (среднее за эпоху 1.12981) lr 8.29e-05 grad_norm 0.376 батч 16x129 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":202.228014238,"data":"[   2.72 мин] эпоха 1 шаг 17/1389 loss 0.00973 (среднее за эпоху 1.06392) lr 8.78e-05 grad_norm 0.532 батч 16x117 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":209.568423732,"data":"[   2.84 мин] эпоха 1 шаг 18/1389 loss 1.15892 (среднее за эпоху 1.06920) lr 9.27e-05 grad_norm 31.177 батч 6x625 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":216.739704069,"data":"[   2.96 мин] эпоха 1 шаг 19/1389 loss 0.15358 (среднее за эпоху 1.02101) lr 9.76e-05 grad_norm 3.287 батч 11x342 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":223.716488704,"data":"[   3.07 мин] план по времени: 5.9 с/шаг, успеем 607 из 1389 шагов (44% эпохи), оценки на шагах [303, 607]\n"}
+,{"stream_name":"stdout","time":223.733069917,"data":"[   3.07 мин] эпоха 1 шаг 20/1389 loss 0.00003 (среднее за эпоху 0.96996) lr 1.02e-04 grad_norm 0.003 батч 6x589 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":231.411103487,"data":"[   3.20 мин] эпоха 1 шаг 21/1389 loss 0.56519 (среднее за эпоху 0.95068) lr 1.07e-04 grad_norm 11.345 батч 15x268 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":239.439888948,"data":"[   3.34 мин] эпоха 1 шаг 22/1389 loss 0.33319 (среднее за эпоху 0.92261) lr 1.12e-04 grad_norm 36.516 батч 4x953 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":243.498538158,"data":"[   3.40 мин] эпоха 1 шаг 23/1389 loss 0.09127 (среднее за эпоху 0.88647) lr 1.17e-04 grad_norm 6.148 батч 16x134 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":249.836232123,"data":"[   3.51 мин] эпоха 1 шаг 24/1389 loss 0.12344 (среднее за эпоху 0.85468) lr 1.22e-04 grad_norm 4.756 батч 16x214 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":255.309027794,"data":"[   3.60 мин] эпоха 1 шаг 25/1389 loss 0.26142 (среднее за эпоху 0.83095) lr 1.27e-04 grad_norm 7.157 батч 16x188 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":262.63950314,"data":"[   3.72 мин] эпоха 1 шаг 26/1389 loss 0.00022 (среднее за эпоху 0.79899) lr 1.32e-04 grad_norm 0.020 батч 5x736 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":266.966331714,"data":"[   3.80 мин] эпоха 1 шаг 27/1389 loss 0.07295 (среднее за эпоху 0.77210) lr 1.37e-04 grad_norm 1.775 батч 16x151 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":274.447188282,"data":"[   3.92 мин] эпоха 1 шаг 28/1389 loss 0.37835 (среднее за эпоху 0.75804) lr 1.41e-04 grad_norm 6.471 батч 15x269 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":277.696368848,"data":"[   3.97 мин] эпоха 1 шаг 29/1389 loss 0.01609 (среднее за эпоху 0.73246) lr 1.46e-04 grad_norm 1.153 батч 16x111 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":280.869740159,"data":"[   4.03 мин] эпоха 1 шаг 30/1389 loss 0.16907 (среднее за эпоху 0.71368) lr 1.51e-04 grad_norm 2.728 батч 16x106 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":288.553779366,"data":"[   4.16 мин] эпоха 1 шаг 31/1389 loss 0.05443 (среднее за эпоху 0.69241) lr 1.56e-04 grad_norm 1.414 батч 14x292 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":292.136728878,"data":"[   4.22 мин] эпоха 1 шаг 32/1389 loss 0.00604 (среднее за эпоху 0.67096) lr 1.61e-04 grad_norm 0.262 батч 16x125 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":295.546192724,"data":"[   4.27 мин] эпоха 1 шаг 33/1389 loss 0.12079 (среднее за эпоху 0.65429) lr 1.66e-04 grad_norm 3.189 батч 16x117 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":299.114525821,"data":"[   4.33 мин] эпоха 1 шаг 34/1389 loss 0.09477 (среднее за эпоху 0.63783) lr 1.71e-04 grad_norm 1.733 батч 16x124 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":302.378032541,"data":"[   4.39 мин] эпоха 1 шаг 35/1389 loss 0.01822 (среднее за эпоху 0.62013) lr 1.76e-04 grad_norm 2.487 батч 16x107 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":305.862786474,"data":"[   4.44 мин] эпоха 1 шаг 36/1389 loss 0.03781 (среднее за эпоху 0.60396) lr 1.80e-04 grad_norm 1.887 батч 16x120 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":313.42705187399997,"data":"[   4.57 мин] эпоха 1 шаг 37/1389 loss 0.10835 (среднее за эпоху 0.59056) lr 1.85e-04 grad_norm 3.579 батч 11x366 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":317.16428275,"data":"[   4.63 мин] эпоха 1 шаг 38/1389 loss 0.21606 (среднее за эпоху 0.58071) lr 1.90e-04 grad_norm 12.124 батч 16x126 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":321.726450406,"data":"[   4.71 мин] эпоха 1 шаг 39/1389 loss 0.00529 (среднее за эпоху 0.56595) lr 1.95e-04 grad_norm 0.469 батч 16x156 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":329.467129331,"data":"[   4.84 мин] эпоха 1 шаг 40/1389 loss 0.30334 (среднее за эпоху 0.55939) lr 2.00e-04 grad_norm 8.171 батч 9x449 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":332.885993836,"data":"[   4.89 мин] эпоха 1 шаг 41/1389 loss 0.00460 (среднее за эпоху 0.54585) lr 2.00e-04 grad_norm 0.443 батч 16x114 память 10.3G/0.0G\n"}
+,{"stream_name":"stdout","time":342.418990862,"data":"[   5.05 мин] эпоха 1 шаг 42/1389 loss 0.00003 (среднее за эпоху 0.53286) lr 2.00e-04 grad_norm 0.003 батч 3x1026 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":347.790243359,"data":"[   5.14 мин] эпоха 1 шаг 43/1389 loss 0.23710 (среднее за эпоху 0.52598) lr 1.99e-04 grad_norm 5.776 батч 16x178 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":351.803274317,"data":"[   5.21 мин] эпоха 1 шаг 44/1389 loss 0.06977 (среднее за эпоху 0.51561) lr 1.99e-04 grad_norm 1.768 батч 16x132 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":356.107667795,"data":"[   5.28 мин] эпоха 1 шаг 45/1389 loss 0.08967 (среднее за эпоху 0.50615) lr 1.99e-04 grad_norm 9.468 батч 16x148 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":359.40049947,"data":"[   5.34 мин] эпоха 1 шаг 46/1389 loss 0.00083 (среднее за эпоху 0.49516) lr 1.98e-04 grad_norm 0.043 батч 16x112 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":362.800627292,"data":"[   5.39 мин] эпоха 1 шаг 47/1389 loss 0.00038 (среднее за эпоху 0.48463) lr 1.98e-04 grad_norm 0.017 батч 16x113 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":370.282502254,"data":"[   5.52 мин] эпоха 1 шаг 48/1389 loss 0.35932 (среднее за эпоху 0.48202) lr 1.98e-04 grad_norm 6.215 батч 13x310 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":379.830303433,"data":"[   5.68 мин] эпоха 1 шаг 49/1389 loss 0.00015 (среднее за эпоху 0.47219) lr 1.97e-04 grad_norm 0.011 батч 3x1026 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":386.774740049,"data":"[   5.79 мин] эпоха 1 шаг 50/1389 loss 0.14419 (среднее за эпоху 0.46563) lr 1.97e-04 grad_norm 2.999 батч 16x226 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":393.722024376,"data":"[   5.91 мин] эпоха 1 шаг 51/1389 loss 0.43262 (среднее за эпоху 0.46498) lr 1.96e-04 grad_norm 14.743 батч 5x699 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":399.617693732,"data":"[   6.01 мин] эпоха 1 шаг 52/1389 loss 0.12986 (среднее за эпоху 0.45854) lr 1.96e-04 grad_norm 2.450 батч 16x194 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":403.668003103,"data":"[   6.07 мин] эпоха 1 шаг 53/1389 loss 0.07476 (среднее за эпоху 0.45130) lr 1.96e-04 grad_norm 2.225 батч 16x133 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":408.061797435,"data":"[   6.15 мин] эпоха 1 шаг 54/1389 loss 0.03747 (среднее за эпоху 0.44363) lr 1.95e-04 grad_norm 1.057 батч 16x150 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":411.349486522,"data":"[   6.20 мин] эпоха 1 шаг 55/1389 loss 0.05030 (среднее за эпоху 0.43648) lr 1.95e-04 grad_norm 1.345 батч 16x110 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":417.013671258,"data":"[   6.30 мин] эпоха 1 шаг 56/1389 loss 0.25021 (среднее за эпоху 0.43316) lr 1.95e-04 grad_norm 2.522 батч 16x192 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":424.886620436,"data":"[   6.43 мин] эпоха 1 шаг 57/1389 loss 0.02422 (среднее за эпоху 0.42598) lr 1.94e-04 grad_norm 0.729 батч 12x340 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":432.016770733,"data":"[   6.55 мин] эпоха 1 шаг 58/1389 loss 0.04216 (среднее за эпоху 0.41936) lr 1.94e-04 grad_norm 1.245 батч 16x240 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":435.444022135,"data":"[   6.60 мин] эпоха 1 шаг 59/1389 loss 0.00481 (среднее за эпоху 0.41234) lr 1.94e-04 grad_norm 0.323 батч 16x113 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":442.791694181,"data":"[   6.73 мин] эпоха 1 шаг 60/1389 loss 0.03754 (среднее за эпоху 0.40609) lr 1.93e-04 grad_norm 2.557 батч 6x606 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":450.029828852,"data":"[   6.85 мин] эпоха 1 шаг 61/1389 loss 0.00102 (среднее за эпоху 0.39945) lr 1.93e-04 grad_norm 0.064 батч 8x472 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":454.179406593,"data":"[   6.92 мин] эпоха 1 шаг 62/1389 loss 0.00012 (среднее за эпоху 0.39301) lr 1.93e-04 grad_norm 0.006 батч 16x137 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":461.941937072,"data":"[   7.05 мин] эпоха 1 шаг 63/1389 loss 0.13830 (среднее за эпоху 0.38897) lr 1.92e-04 grad_norm 6.965 батч 12x341 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":467.352100052,"data":"[   7.14 мин] эпоха 1 шаг 64/1389 loss 0.08285 (среднее за эпоху 0.38418) lr 1.92e-04 grad_norm 4.688 батч 16x180 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":470.564442876,"data":"[   7.19 мин] эпоха 1 шаг 65/1389 loss 0.00002 (среднее за эпоху 0.37827) lr 1.92e-04 grad_norm 0.001 батч 16x107 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":474.180022472,"data":"[   7.25 мин] эпоха 1 шаг 66/1389 loss 0.13038 (среднее за эпоху 0.37452) lr 1.91e-04 grad_norm 4.959 батч 16x127 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":478.581348689,"data":"[   7.32 мин] эпоха 1 шаг 67/1389 loss 0.17472 (среднее за эпоху 0.37153) lr 1.91e-04 grad_norm 5.148 батч 16x152 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":485.000639154,"data":"[   7.43 мин] эпоха 1 шаг 68/1389 loss 0.00021 (среднее за эпоху 0.36607) lr 1.90e-04 grad_norm 0.025 батч 16x211 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":491.148143208,"data":"[   7.53 мин] эпоха 1 шаг 69/1389 loss 0.03472 (среднее за эпоху 0.36127) lr 1.90e-04 grad_norm 7.003 батч 16x201 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":498.498696336,"data":"[   7.65 мин] эпоха 1 шаг 70/1389 loss 0.04883 (среднее за эпоху 0.35681) lr 1.90e-04 grad_norm 9.233 батч 5x736 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":505.995463043,"data":"[   7.78 мин] эпоха 1 шаг 71/1389 loss 0.01382 (среднее за эпоху 0.35198) lr 1.89e-04 grad_norm 4.412 батч 14x289 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":510.042679114,"data":"[   7.85 мин] эпоха 1 шаг 72/1389 loss 0.00024 (среднее за эпоху 0.34709) lr 1.89e-04 grad_norm 0.014 батч 16x136 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":519.491030294,"data":"[   8.00 мин] эпоха 1 шаг 73/1389 loss 0.00001 (среднее за эпоху 0.34234) lr 1.89e-04 grad_norm 0.001 батч 3x1026 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":526.616249037,"data":"[   8.12 мин] эпоха 1 шаг 74/1389 loss 1.85430 (среднее за эпоху 0.36277) lr 1.88e-04 grad_norm 21.251 батч 14x274 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":534.771757272,"data":"[   8.26 мин] эпоха 1 шаг 75/1389 loss 0.03647 (среднее за эпоху 0.35842) lr 1.88e-04 grad_norm 5.428 батч 5x805 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":542.284509105,"data":"[   8.38 мин] эпоха 1 шаг 76/1389 loss 0.27862 (среднее за эпоху 0.35737) lr 1.88e-04 grad_norm 9.119 батч 10x396 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":546.544792822,"data":"[   8.46 мин] эпоха 1 шаг 77/1389 loss 0.03259 (среднее за эпоху 0.35315) lr 1.87e-04 grad_norm 1.990 батч 16x141 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":553.61344804,"data":"[   8.57 мин] эпоха 1 шаг 78/1389 loss 0.00829 (среднее за эпоху 0.34873) lr 1.87e-04 grad_norm 0.571 батч 16x238 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":561.064702248,"data":"[   8.70 мин] эпоха 1 шаг 79/1389 loss 0.68979 (среднее за эпоху 0.35305) lr 1.87e-04 grad_norm 9.214 батч 11x358 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":566.263301789,"data":"[   8.78 мин] эпоха 1 шаг 80/1389 loss 0.00855 (среднее за эпоху 0.34874) lr 1.86e-04 grad_norm 0.578 батч 16x173 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":570.585682073,"data":"[   8.86 мин] эпоха 1 шаг 81/1389 loss 0.09982 (среднее за эпоху 0.34567) lr 1.86e-04 grad_norm 4.546 батч 16x147 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":577.085736798,"data":"[   8.96 мин] эпоха 1 шаг 82/1389 loss 0.03062 (среднее за эпоху 0.34183) lr 1.86e-04 grad_norm 3.108 батч 16x224 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":584.688873532,"data":"[   9.09 мин] эпоха 1 шаг 83/1389 loss 1.77450 (среднее за эпоху 0.35909) lr 1.85e-04 grad_norm nan батч 4x914 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":587.952807423,"data":"[   9.15 мин] эпоха 1 шаг 84/1389 loss 0.26180 (среднее за эпоху 0.35793) lr 1.85e-04 grad_norm 4.596 батч 16x110 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":595.438448844,"data":"[   9.27 мин] эпоха 1 шаг 85/1389 loss 0.51201 (среднее за эпоху 0.35974) lr 1.84e-04 grad_norm 7.272 батч 7x549 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":602.821468955,"data":"[   9.39 мин] эпоха 1 шаг 86/1389 loss 0.16373 (среднее за эпоху 0.35746) lr 1.84e-04 grad_norm 3.116 батч 14x283 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":607.145044944,"data":"[   9.46 мин] эпоха 1 шаг 87/1389 loss 0.01033 (среднее за эпоху 0.35347) lr 1.84e-04 grad_norm 0.760 батч 16x144 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":614.613484838,"data":"[   9.59 мин] эпоха 1 шаг 88/1389 loss 0.04338 (среднее за эпоху 0.34995) lr 1.83e-04 grad_norm 2.964 батч 10x389 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":622.710395775,"data":"[   9.72 мин] эпоха 1 шаг 89/1389 loss 0.01468 (среднее за эпоху 0.34618) lr 1.83e-04 grad_norm 0.837 батч 7x581 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":630.524916135,"data":"[   9.85 мин] эпоха 1 шаг 90/1389 loss 0.24712 (среднее за эпоху 0.34508) lr 1.83e-04 grad_norm 3.664 батч 6x643 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":634.516766071,"data":"[   9.92 мин] эпоха 1 шаг 91/1389 loss 0.01406 (среднее за эпоху 0.34144) lr 1.82e-04 grad_norm 0.473 батч 16x132 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":639.077916293,"data":"[  10.00 мин] эпоха 1 шаг 92/1389 loss 0.02890 (среднее за эпоху 0.33805) lr 1.82e-04 grad_norm 0.975 батч 16x158 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":646.472551821,"data":"[  10.12 мин] эпоха 1 шаг 93/1389 loss 0.10413 (среднее за эпоху 0.33553) lr 1.82e-04 grad_norm 2.136 батч 16x253 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":653.446577487,"data":"[  10.24 мин] эпоха 1 шаг 94/1389 loss 0.00801 (среднее за эпоху 0.33205) lr 1.81e-04 grad_norm 0.243 батч 16x235 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":657.731352503,"data":"[  10.31 мин] эпоха 1 шаг 95/1389 loss 0.06149 (среднее за эпоху 0.32920) lr 1.81e-04 grad_norm 1.583 батч 16x142 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":665.052332868,"data":"[  10.43 мин] эпоха 1 шаг 96/1389 loss 0.22136 (среднее за эпоху 0.32807) lr 1.81e-04 grad_norm 5.353 батч 11x352 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":669.365937229,"data":"[  10.50 мин] эпоха 1 шаг 97/1389 loss 0.00252 (среднее за эпоху 0.32472) lr 1.80e-04 grad_norm 0.117 батч 16x143 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":676.332148199,"data":"[  10.62 мин] эпоха 1 шаг 98/1389 loss 0.17405 (среднее за эпоху 0.32318) lr 1.80e-04 grad_norm 6.056 батч 6x596 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":682.859174523,"data":"[  10.73 мин] эпоха 1 шаг 99/1389 loss 0.20040 (среднее за эпоху 0.32194) lr 1.80e-04 grad_norm 2.893 батч 16x224 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":690.546002745,"data":"[  10.86 мин] эпоха 1 шаг 100/1389 loss 1.05069 (среднее за эпоху 0.32923) lr 1.79e-04 grad_norm 27.200 батч 5x757 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":698.323711327,"data":"[  10.98 мин] эпоха 1 шаг 101/1389 loss 0.02425 (среднее за эпоху 0.32621) lr 1.79e-04 grad_norm 1.694 батч 7x562 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":705.774332436,"data":"[  11.11 мин] эпоха 1 шаг 102/1389 loss 0.16105 (среднее за эпоху 0.32459) lr 1.78e-04 grad_norm 3.304 батч 13x303 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":713.244920679,"data":"[  11.23 мин] эпоха 1 шаг 103/1389 loss 0.39011 (среднее за эпоху 0.32523) lr 1.78e-04 grad_norm 5.468 батч 8x483 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":717.862403638,"data":"[  11.31 мин] эпоха 1 шаг 104/1389 loss 0.07455 (среднее за эпоху 0.32282) lr 1.78e-04 grad_norm 1.404 батч 16x159 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":721.13765928,"data":"[  11.37 мин] эпоха 1 шаг 105/1389 loss 0.01174 (среднее за эпоху 0.31985) lr 1.77e-04 grad_norm 0.390 батч 16x109 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":728.715110639,"data":"[  11.49 мин] эпоха 1 шаг 106/1389 loss 0.06162 (среднее за эпоху 0.31742) lr 1.77e-04 grad_norm 1.772 батч 10x392 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":732.320805157,"data":"[  11.55 мин] эпоха 1 шаг 107/1389 loss 0.00645 (среднее за эпоху 0.31451) lr 1.77e-04 grad_norm 0.162 батч 16x125 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":739.250738561,"data":"[  11.67 мин] эпоха 1 шаг 108/1389 loss 0.14933 (среднее за эпоху 0.31298) lr 1.76e-04 grad_norm 2.563 батч 16x229 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":743.279015612,"data":"[  11.73 мин] эпоха 1 шаг 109/1389 loss 0.01591 (среднее за эпоху 0.31026) lr 1.76e-04 grad_norm 0.434 батч 16x133 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":750.655545239,"data":"[  11.86 мин] эпоха 1 шаг 110/1389 loss 0.09756 (среднее за эпоху 0.30832) lr 1.76e-04 grad_norm 2.088 батч 16x249 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":756.550424769,"data":"[  11.96 мин] эпоха 1 шаг 111/1389 loss 0.20893 (среднее за эпоху 0.30743) lr 1.75e-04 grad_norm 2.467 батч 16x195 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":759.639230551,"data":"[  12.01 мин] эпоха 1 шаг 112/1389 loss 0.15083 (среднее за эпоху 0.30603) lr 1.75e-04 grad_norm 1.690 батч 16x103 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":766.074531896,"data":"[  12.11 мин] эпоха 1 шаг 113/1389 loss 0.12732 (среднее за эпоху 0.30445) lr 1.75e-04 grad_norm 1.680 батч 16x221 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":773.400344222,"data":"[  12.24 мин] эпоха 1 шаг 114/1389 loss 0.01096 (среднее за эпоху 0.30187) lr 1.74e-04 grad_norm 0.409 батч 7x532 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":782.930007967,"data":"[  12.39 мин] эпоха 1 шаг 115/1389 loss 0.00019 (среднее за эпоху 0.29925) lr 1.74e-04 grad_norm 0.007 батч 3x1026 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":790.546356785,"data":"[  12.52 мин] эпоха 1 шаг 116/1389 loss 0.02419 (среднее за эпоху 0.29688) lr 1.73e-04 grad_norm 0.795 батч 10x397 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":794.597919058,"data":"[  12.59 мин] эпоха 1 шаг 117/1389 loss 0.00410 (среднее за эпоху 0.29438) lr 1.73e-04 grad_norm 0.204 батч 16x134 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":799.002227816,"data":"[  12.66 мин] эпоха 1 шаг 118/1389 loss 0.04813 (среднее за эпоху 0.29229) lr 1.73e-04 grad_norm 1.057 батч 16x152 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":805.453184705,"data":"[  12.77 мин] эпоха 1 шаг 119/1389 loss 0.05977 (среднее за эпоху 0.29033) lr 1.72e-04 grad_norm 2.523 батч 16x220 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":812.99084382,"data":"[  12.90 мин] эпоха 1 шаг 120/1389 loss 0.00419 (среднее за эпоху 0.28795) lr 1.72e-04 grad_norm 0.234 батч 14x290 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":816.283390932,"data":"[  12.95 мин] эпоха 1 шаг 121/1389 loss 0.00098 (среднее за эпоху 0.28558) lr 1.72e-04 grad_norm 0.114 батч 16x111 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":821.860956648,"data":"[  13.04 мин] эпоха 1 шаг 122/1389 loss 0.00053 (среднее за эпоху 0.28324) lr 1.71e-04 grad_norm 0.013 батч 16x191 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":825.849035299,"data":"[  13.11 мин] эпоха 1 шаг 123/1389 loss 0.00235 (среднее за эпоху 0.28096) lr 1.71e-04 grad_norm 0.157 батч 16x130 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":829.384291894,"data":"[  13.17 мин] эпоха 1 шаг 124/1389 loss 0.01119 (среднее за эпоху 0.27878) lr 1.71e-04 grad_norm 1.127 батч 16x123 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":836.920412592,"data":"[  13.29 мин] эпоха 1 шаг 125/1389 loss 0.06439 (среднее за эпоху 0.27707) lr 1.70e-04 grad_norm 5.086 батч 7x548 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":844.21887017,"data":"[  13.42 мин] эпоха 1 шаг 126/1389 loss 0.33199 (среднее за эпоху 0.27750) lr 1.70e-04 grad_norm 3.248 батч 7x524 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":851.351454847,"data":"[  13.54 мин] эпоха 1 шаг 127/1389 loss 0.23412 (среднее за эпоху 0.27716) lr 1.70e-04 grad_norm 2.476 батч 12x317 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":855.945633516,"data":"[  13.61 мин] эпоха 1 шаг 128/1389 loss 0.08101 (среднее за эпоху 0.27563) lr 1.69e-04 grad_norm 1.381 батч 16x158 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":860.256703021,"data":"[  13.68 мин] эпоха 1 шаг 129/1389 loss 0.30597 (среднее за эпоху 0.27586) lr 1.69e-04 grad_norm 5.020 батч 16x146 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":868.07833158,"data":"[  13.81 мин] эпоха 1 шаг 130/1389 loss 0.14886 (среднее за эпоху 0.27489) lr 1.69e-04 grad_norm 3.267 батч 10x405 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":872.661610352,"data":"[  13.89 мин] эпоха 1 шаг 131/1389 loss 0.02666 (среднее за эпоху 0.27299) lr 1.68e-04 grad_norm 0.987 батч 16x157 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":880.080456198,"data":"[  14.01 мин] эпоха 1 шаг 132/1389 loss 0.05292 (среднее за эпоху 0.27133) lr 1.68e-04 grad_norm 2.064 батч 12x324 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":887.647033518,"data":"[  14.14 мин] эпоха 1 шаг 133/1389 loss 0.30131 (среднее за эпоху 0.27155) lr 1.67e-04 grad_norm 3.392 батч 10x394 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":890.868773025,"data":"[  14.19 мин] эпоха 1 шаг 134/1389 loss 0.01456 (среднее за эпоху 0.26963) lr 1.67e-04 grad_norm 0.635 батч 16x105 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":894.337956093,"data":"[  14.25 мин] эпоха 1 шаг 135/1389 loss 0.07561 (среднее за эпоху 0.26820) lr 1.67e-04 grad_norm 0.549 батч 16x120 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":902.002527555,"data":"[  14.38 мин] эпоха 1 шаг 136/1389 loss 0.30863 (среднее за эпоху 0.26849) lr 1.66e-04 grad_norm 4.035 батч 7x559 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":906.310913496,"data":"[  14.45 мин] эпоха 1 шаг 137/1389 loss 0.00687 (среднее за эпоху 0.26658) lr 1.66e-04 grad_norm 0.191 батч 16x147 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":909.734377019,"data":"[  14.51 мин] эпоха 1 шаг 138/1389 loss 0.00369 (среднее за эпоху 0.26468) lr 1.66e-04 grad_norm 0.124 батч 16x114 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":917.748663595,"data":"[  14.64 мин] эпоха 1 шаг 139/1389 loss 0.05153 (среднее за эпоху 0.26315) lr 1.65e-04 grad_norm 1.957 батч 5x783 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":925.238850009,"data":"[  14.77 мин] эпоха 1 шаг 140/1389 loss 0.07833 (среднее за эпоху 0.26183) lr 1.65e-04 grad_norm 0.819 батч 15x265 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":928.82356112,"data":"[  14.83 мин] эпоха 1 шаг 141/1389 loss 0.00212 (среднее за эпоху 0.25998) lr 1.65e-04 grad_norm 0.065 батч 16x124 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":936.581171548,"data":"[  14.96 мин] эпоха 1 шаг 142/1389 loss 0.10116 (среднее за эпоху 0.25886) lr 1.64e-04 grad_norm 1.882 батч 13x313 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":944.062455639,"data":"[  15.08 мин] эпоха 1 шаг 143/1389 loss 0.01211 (среднее за эпоху 0.25714) lr 1.64e-04 grad_norm 0.345 батч 11x361 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":951.457181321,"data":"[  15.20 мин] эпоха 1 шаг 144/1389 loss 0.09115 (среднее за эпоху 0.25599) lr 1.64e-04 grad_norm 3.618 батч 15x259 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":955.779219405,"data":"[  15.28 мин] эпоха 1 шаг 145/1389 loss 0.14725 (среднее за эпоху 0.25524) lr 1.63e-04 grad_norm 1.652 батч 16x143 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":960.060843551,"data":"[  15.35 мин] эпоха 1 шаг 146/1389 loss 0.05491 (среднее за эпоху 0.25386) lr 1.63e-04 grad_norm 1.146 батч 16x140 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":964.090583209,"data":"[  15.41 мин] эпоха 1 шаг 147/1389 loss 0.00467 (среднее за эпоху 0.25217) lr 1.63e-04 grad_norm 0.169 батч 16x132 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":967.653679215,"data":"[  15.47 мин] эпоха 1 шаг 148/1389 loss 0.04942 (среднее за эпоху 0.25080) lr 1.62e-04 grad_norm 1.490 батч 16x123 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":971.249943456,"data":"[  15.53 мин] эпоха 1 шаг 149/1389 loss 0.02895 (среднее за эпоху 0.24931) lr 1.62e-04 grad_norm 0.955 батч 16x125 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":978.636830915,"data":"[  15.66 мин] эпоха 1 шаг 150/1389 loss 0.08792 (среднее за эпоху 0.24823) lr 1.61e-04 grad_norm 1.218 батч 11x351 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":983.218983233,"data":"[  15.73 мин] эпоха 1 шаг 151/1389 loss 0.01833 (среднее за эпоху 0.24671) lr 1.61e-04 grad_norm 0.691 батч 16x157 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":990.995404937,"data":"[  15.86 мин] эпоха 1 шаг 152/1389 loss 1.20189 (среднее за эпоху 0.25300) lr 1.61e-04 grad_norm 7.805 батч 4x907 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":998.875238002,"data":"[  15.99 мин] эпоха 1 шаг 153/1389 loss 0.63124 (среднее за эпоху 0.25547) lr 1.60e-04 grad_norm 13.815 батч 6x645 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1001.973136484,"data":"[  16.05 мин] эпоха 1 шаг 154/1389 loss 0.00053 (среднее за эпоху 0.25381) lr 1.60e-04 grad_norm 0.017 батч 16x104 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1009.435758202,"data":"[  16.17 мин] эпоха 1 шаг 155/1389 loss 0.21234 (среднее за эпоху 0.25355) lr 1.60e-04 grad_norm 2.064 батч 11x359 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1014.900256567,"data":"[  16.26 мин] эпоха 1 шаг 156/1389 loss 0.14651 (среднее за эпоху 0.25286) lr 1.59e-04 grad_norm 2.618 батч 16x185 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1019.852050875,"data":"[  16.34 мин] эпоха 1 шаг 157/1389 loss 0.06218 (среднее за эпоху 0.25164) lr 1.59e-04 grad_norm 3.069 батч 16x161 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1024.173468667,"data":"[  16.42 мин] эпоха 1 шаг 158/1389 loss 0.01738 (среднее за эпоху 0.25016) lr 1.59e-04 grad_norm 0.789 батч 16x144 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1027.331693152,"data":"[  16.47 мин] эпоха 1 шаг 159/1389 loss 0.03512 (среднее за эпоху 0.24881) lr 1.58e-04 grad_norm 1.568 батч 16x97 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1034.298309994,"data":"[  16.58 мин] эпоха 1 шаг 160/1389 loss 0.05932 (среднее за эпоху 0.24763) lr 1.58e-04 grad_norm 1.617 батч 16x225 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1041.864742038,"data":"[  16.71 мин] эпоха 1 шаг 161/1389 loss 0.11598 (среднее за эпоху 0.24681) lr 1.58e-04 grad_norm 2.127 батч 15x269 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1046.190762949,"data":"[  16.78 мин] эпоха 1 шаг 162/1389 loss 0.06305 (среднее за эпоху 0.24567) lr 1.57e-04 grad_norm 0.686 батч 16x144 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1054.055032388,"data":"[  16.91 мин] эпоха 1 шаг 163/1389 loss 0.05474 (среднее за эпоху 0.24450) lr 1.57e-04 grad_norm 1.269 батч 7x566 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1061.52044925,"data":"[  17.04 мин] эпоха 1 шаг 164/1389 loss 0.13109 (среднее за эпоху 0.24381) lr 1.57e-04 grad_norm 3.764 батч 6x632 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1064.956159926,"data":"[  17.10 мин] эпоха 1 шаг 165/1389 loss 0.00200 (среднее за эпоху 0.24234) lr 1.56e-04 grad_norm 0.067 батч 16x114 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1072.285932861,"data":"[  17.22 мин] эпоха 1 шаг 166/1389 loss 0.23488 (среднее за эпоху 0.24230) lr 1.56e-04 grad_norm 2.277 батч 9x418 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1079.770774961,"data":"[  17.34 мин] эпоха 1 шаг 167/1389 loss 0.07548 (среднее за эпоху 0.24130) lr 1.55e-04 grad_norm 1.452 батч 5x727 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1087.575540069,"data":"[  17.47 мин] эпоха 1 шаг 168/1389 loss 0.09826 (среднее за эпоху 0.24045) lr 1.55e-04 grad_norm 1.705 батч 9x449 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1091.770101815,"data":"[  17.54 мин] эпоха 1 шаг 169/1389 loss 0.01850 (среднее за эпоху 0.23914) lr 1.55e-04 grad_norm 0.314 батч 16x137 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1096.968765494,"data":"[  17.63 мин] эпоха 1 шаг 170/1389 loss 0.24345 (среднее за эпоху 0.23916) lr 1.54e-04 grad_norm 2.973 батч 16x173 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1104.108550311,"data":"[  17.75 мин] эпоха 1 шаг 171/1389 loss 0.44688 (среднее за эпоху 0.24038) lr 1.54e-04 grad_norm 5.790 батч 11x345 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1107.695500636,"data":"[  17.81 мин] эпоха 1 шаг 172/1389 loss 0.02485 (среднее за эпоху 0.23912) lr 1.54e-04 grad_norm 0.683 батч 16x125 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1112.27339022,"data":"[  17.88 мин] эпоха 1 шаг 173/1389 loss 0.05419 (среднее за эпоху 0.23805) lr 1.53e-04 grad_norm 1.215 батч 16x158 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1120.022996938,"data":"[  18.01 мин] эпоха 1 шаг 174/1389 loss 0.22008 (среднее за эпоху 0.23795) lr 1.53e-04 grad_norm 2.023 батч 11x371 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1123.58848318,"data":"[  18.07 мин] эпоха 1 шаг 175/1389 loss 0.14726 (среднее за эпоху 0.23743) lr 1.53e-04 grad_norm 1.117 батч 16x125 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1127.92852896,"data":"[  18.14 мин] эпоха 1 шаг 176/1389 loss 0.13150 (среднее за эпоху 0.23683) lr 1.52e-04 grad_norm 0.847 батч 16x147 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1132.193053547,"data":"[  18.22 мин] эпоха 1 шаг 177/1389 loss 0.00208 (среднее за эпоху 0.23550) lr 1.52e-04 grad_norm 0.089 батч 16x141 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1139.256906814,"data":"[  18.33 мин] эпоха 1 шаг 178/1389 loss 0.14568 (среднее за эпоху 0.23500) lr 1.52e-04 grad_norm 2.487 батч 16x240 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1146.767938152,"data":"[  18.46 мин] эпоха 1 шаг 179/1389 loss 0.00446 (среднее за эпоху 0.23371) lr 1.51e-04 grad_norm 0.095 батч 15x269 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1154.131522709,"data":"[  18.58 мин] эпоха 1 шаг 180/1389 loss 0.17905 (среднее за эпоху 0.23341) lr 1.51e-04 grad_norm 1.427 батч 7x538 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1161.524335391,"data":"[  18.70 мин] эпоха 1 шаг 181/1389 loss 0.08034 (среднее за эпоху 0.23256) lr 1.51e-04 grad_norm 0.697 батч 15x258 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1169.867389753,"data":"[  18.84 мин] эпоха 1 шаг 182/1389 loss 0.06077 (среднее за эпоху 0.23162) lr 1.50e-04 grad_norm 1.206 батч 5x811 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1177.289633606,"data":"[  18.97 мин] эпоха 1 шаг 183/1389 loss 0.03068 (среднее за эпоху 0.23052) lr 1.50e-04 grad_norm 0.724 батч 12x326 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1180.918745776,"data":"[  19.03 мин] эпоха 1 шаг 184/1389 loss 0.04373 (среднее за эпоху 0.22951) lr 1.49e-04 grad_norm 0.386 батч 16x127 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1188.606676762,"data":"[  19.16 мин] эпоха 1 шаг 185/1389 loss 0.01579 (среднее за эпоху 0.22835) lr 1.49e-04 grad_norm 0.363 батч 13x315 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1195.759373004,"data":"[  19.28 мин] эпоха 1 шаг 186/1389 loss 0.07028 (среднее за эпоху 0.22750) lr 1.49e-04 grad_norm 1.090 батч 10x376 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1203.084140934,"data":"[  19.40 мин] эпоха 1 шаг 187/1389 loss 0.24921 (среднее за эпоху 0.22762) lr 1.48e-04 grad_norm 2.200 батч 11x349 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1210.971713932,"data":"[  19.53 мин] эпоха 1 шаг 188/1389 loss 0.58590 (среднее за эпоху 0.22952) lr 1.48e-04 grad_norm 5.058 батч 7x570 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1215.032249677,"data":"[  19.60 мин] эпоха 1 шаг 189/1389 loss 0.00144 (среднее за эпоху 0.22832) lr 1.48e-04 grad_norm 0.035 батч 16x134 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1221.839483743,"data":"[  19.71 мин] эпоха 1 шаг 190/1389 loss 0.92212 (среднее за эпоху 0.23197) lr 1.47e-04 grad_norm 9.351 батч 3x1030 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1225.960882383,"data":"[  19.78 мин] эпоха 1 шаг 191/1389 loss 0.07552 (среднее за эпоху 0.23115) lr 1.47e-04 grad_norm 2.337 батч 16x136 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1232.929027556,"data":"[  19.89 мин] эпоха 1 шаг 192/1389 loss 0.00992 (среднее за эпоху 0.23000) lr 1.47e-04 grad_norm 0.269 батч 5x700 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1237.970660765,"data":"[  19.98 мин] эпоха 1 шаг 193/1389 loss 0.10411 (среднее за эпоху 0.22934) lr 1.46e-04 grad_norm 1.915 батч 16x167 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1244.33859955,"data":"[  20.09 мин] эпоха 1 шаг 194/1389 loss 0.10819 (среднее за эпоху 0.22872) lr 1.46e-04 grad_norm 1.133 батч 16x207 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1247.535847991,"data":"[  20.14 мин] эпоха 1 шаг 195/1389 loss 0.00433 (среднее за эпоху 0.22757) lr 1.46e-04 grad_norm 0.132 батч 16x99 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1251.71296972,"data":"[  20.21 мин] эпоха 1 шаг 196/1389 loss 0.06117 (среднее за эпоху 0.22672) lr 1.45e-04 grad_norm 1.301 батч 16x137 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1256.892868722,"data":"[  20.29 мин] эпоха 1 шаг 197/1389 loss 0.09476 (среднее за эпоху 0.22605) lr 1.45e-04 grad_norm 0.864 батч 16x172 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1264.430729775,"data":"[  20.42 мин] эпоха 1 шаг 198/1389 loss 0.05772 (среднее за эпоху 0.22520) lr 1.45e-04 grad_norm 0.913 батч 16x255 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1267.148026928,"data":"[  20.47 мин] эпоха 1 шаг 199/1389 loss 0.07998 (среднее за эпоху 0.22447) lr 1.44e-04 grad_norm 0.433 батч 16x94 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1272.093474251,"data":"[  20.55 мин] эпоха 1 шаг 200/1389 loss 0.06314 (среднее за эпоху 0.22366) lr 1.44e-04 grad_norm 0.810 батч 16x162 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1279.604133918,"data":"[  20.67 мин] эпоха 1 шаг 201/1389 loss 0.09866 (среднее за эпоху 0.22304) lr 1.43e-04 grad_norm 0.954 батч 13x312 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1283.202932689,"data":"[  20.73 мин] эпоха 1 шаг 202/1389 loss 0.04035 (среднее за эпоху 0.22214) lr 1.43e-04 grad_norm 0.720 батч 16x126 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1287.293923281,"data":"[  20.80 мин] эпоха 1 шаг 203/1389 loss 0.04599 (среднее за эпоху 0.22127) lr 1.43e-04 grad_norm 0.868 батч 16x136 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1293.572623519,"data":"[  20.91 мин] эпоха 1 шаг 204/1389 loss 0.05192 (среднее за эпоху 0.22044) lr 1.42e-04 grad_norm 0.912 батч 16x205 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1298.032766518,"data":"[  20.98 мин] эпоха 1 шаг 205/1389 loss 0.01356 (среднее за эпоху 0.21943) lr 1.42e-04 grad_norm 0.345 батч 16x153 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1305.398790282,"data":"[  21.10 мин] эпоха 1 шаг 206/1389 loss 0.05461 (среднее за эпоху 0.21863) lr 1.42e-04 grad_norm 0.505 батч 13x301 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1308.839426991,"data":"[  21.16 мин] эпоха 1 шаг 207/1389 loss 0.00722 (среднее за эпоху 0.21761) lr 1.41e-04 grad_norm 0.474 батч 16x120 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1314.046211562,"data":"[  21.25 мин] эпоха 1 шаг 208/1389 loss 0.14222 (среднее за эпоху 0.21725) lr 1.41e-04 grad_norm 1.655 батч 16x175 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1319.477921552,"data":"[  21.34 мин] эпоха 1 шаг 209/1389 loss 0.16547 (среднее за эпоху 0.21700) lr 1.41e-04 grad_norm 1.653 батч 16x181 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1324.916637283,"data":"[  21.43 мин] эпоха 1 шаг 210/1389 loss 0.01872 (среднее за эпоху 0.21605) lr 1.40e-04 grad_norm 0.549 батч 16x185 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1328.301042231,"data":"[  21.48 мин] эпоха 1 шаг 211/1389 loss 0.00347 (среднее за эпоху 0.21505) lr 1.40e-04 grad_norm 0.083 батч 16x113 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1333.795834629,"data":"[  21.58 мин] эпоха 1 шаг 212/1389 loss 0.07700 (среднее за эпоху 0.21440) lr 1.40e-04 grad_norm 1.189 батч 16x188 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1340.906179247,"data":"[  21.69 мин] эпоха 1 шаг 213/1389 loss 0.38345 (среднее за эпоху 0.21519) lr 1.39e-04 grad_norm 3.899 батч 4x835 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1347.80045128,"data":"[  21.81 мин] эпоха 1 шаг 214/1389 loss 0.04814 (среднее за эпоху 0.21441) lr 1.39e-04 grad_norm 1.050 батч 16x232 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1354.903998471,"data":"[  21.93 мин] эпоха 1 шаг 215/1389 loss 0.08976 (среднее за эпоху 0.21383) lr 1.39e-04 grad_norm 1.828 батч 10x374 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1362.067052506,"data":"[  22.05 мин] эпоха 1 шаг 216/1389 loss 0.29050 (среднее за эпоху 0.21418) lr 1.38e-04 grad_norm 2.908 батч 9x411 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1366.125581948,"data":"[  22.11 мин] эпоха 1 шаг 217/1389 loss 0.00185 (среднее за эпоху 0.21321) lr 1.38e-04 grad_norm 0.044 батч 16x135 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1369.68248847,"data":"[  22.17 мин] эпоха 1 шаг 218/1389 loss 0.00219 (среднее за эпоху 0.21224) lr 1.37e-04 grad_norm 0.095 батч 16x124 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1373.069745145,"data":"[  22.23 мин] эпоха 1 шаг 219/1389 loss 0.13340 (среднее за эпоху 0.21188) lr 1.37e-04 grad_norm 1.855 батч 16x116 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1382.699122151,"data":"[  22.39 мин] эпоха 1 шаг 220/1389 loss 0.12051 (среднее за эпоху 0.21146) lr 1.37e-04 grad_norm 4.281 батч 3x1026 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1392.353762306,"data":"[  22.55 мин] эпоха 1 шаг 221/1389 loss 0.86964 (среднее за эпоху 0.21444) lr 1.36e-04 grad_norm 8.644 батч 3x1026 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1395.737064419,"data":"[  22.61 мин] эпоха 1 шаг 222/1389 loss 0.05177 (среднее за эпоху 0.21371) lr 1.36e-04 grad_norm 5.232 батч 16x117 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1403.08086437,"data":"[  22.73 мин] эпоха 1 шаг 223/1389 loss 0.02033 (среднее за эпоху 0.21284) lr 1.36e-04 grad_norm 0.427 батч 11x351 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1411.392906707,"data":"[  22.87 мин] эпоха 1 шаг 224/1389 loss 0.03306 (среднее за эпоху 0.21204) lr 1.35e-04 grad_norm 0.463 батч 6x682 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1417.589781949,"data":"[  22.97 мин] эпоха 1 шаг 225/1389 loss 0.02265 (среднее за эпоху 0.21120) lr 1.35e-04 grad_norm 1.452 батч 16x202 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1424.954992677,"data":"[  23.10 мин] эпоха 1 шаг 226/1389 loss 0.02109 (среднее за эпоху 0.21035) lr 1.35e-04 grad_norm 0.534 батч 6x621 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1432.03700353,"data":"[  23.21 мин] эпоха 1 шаг 227/1389 loss 0.07304 (среднее за эпоху 0.20975) lr 1.34e-04 grad_norm 0.964 батч 10x375 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1436.370621312,"data":"[  23.29 мин] эпоха 1 шаг 228/1389 loss 0.00275 (среднее за эпоху 0.20884) lr 1.34e-04 grad_norm 0.075 батч 16x150 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1439.470401684,"data":"[  23.34 мин] эпоха 1 шаг 229/1389 loss 0.00099 (среднее за эпоху 0.20793) lr 1.34e-04 grad_norm 0.029 батч 16x104 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1444.592791392,"data":"[  23.42 мин] эпоха 1 шаг 230/1389 loss 0.14386 (среднее за эпоху 0.20766) lr 1.33e-04 grad_norm 2.265 батч 16x170 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1447.646875291,"data":"[  23.47 мин] эпоха 1 шаг 231/1389 loss 0.22852 (среднее за эпоху 0.20775) lr 1.33e-04 grad_norm 2.141 батч 16x101 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1453.117202454,"data":"[  23.56 мин] эпоха 1 шаг 232/1389 loss 0.01351 (среднее за эпоху 0.20691) lr 1.33e-04 grad_norm 0.375 батч 16x187 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1458.530254748,"data":"[  23.65 мин] эпоха 1 шаг 233/1389 loss 0.04276 (среднее за эпоху 0.20620) lr 1.32e-04 grad_norm 0.826 батч 16x179 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1461.805733777,"data":"[  23.71 мин] эпоха 1 шаг 234/1389 loss 0.09794 (среднее за эпоху 0.20574) lr 1.32e-04 grad_norm 0.839 батч 16x112 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1466.093102133,"data":"[  23.78 мин] эпоха 1 шаг 235/1389 loss 0.00933 (среднее за эпоху 0.20491) lr 1.31e-04 grad_norm 0.381 батч 16x145 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1473.429845575,"data":"[  23.90 мин] эпоха 1 шаг 236/1389 loss 0.08895 (среднее за эпоху 0.20441) lr 1.31e-04 grad_norm 1.282 батч 8x472 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1477.032213418,"data":"[  23.96 мин] эпоха 1 шаг 237/1389 loss 0.00301 (среднее за эпоху 0.20356) lr 1.31e-04 grad_norm 0.085 батч 16x126 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1481.274372578,"data":"[  24.03 мин] эпоха 1 шаг 238/1389 loss 0.20597 (среднее за эпоху 0.20357) lr 1.30e-04 grad_norm 2.162 батч 16x140 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1488.632695665,"data":"[  24.16 мин] эпоха 1 шаг 239/1389 loss 0.10167 (среднее за эпоху 0.20315) lr 1.30e-04 grad_norm 1.407 батч 6x617 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1493.812388706,"data":"[  24.24 мин] эпоха 1 шаг 240/1389 loss 0.01243 (среднее за эпоху 0.20235) lr 1.30e-04 grad_norm 0.315 батч 16x173 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1497.35477782,"data":"[  24.30 мин] эпоха 1 шаг 241/1389 loss 0.19332 (среднее за эпоху 0.20232) lr 1.29e-04 grad_norm 3.397 батч 16x123 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1501.897663136,"data":"[  24.38 мин] эпоха 1 шаг 242/1389 loss 0.01726 (среднее за эпоху 0.20155) lr 1.29e-04 grad_norm 0.417 батч 16x156 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1508.913252852,"data":"[  24.49 мин] эпоха 1 шаг 243/1389 loss 0.13393 (среднее за эпоху 0.20127) lr 1.29e-04 grad_norm 2.718 батч 4x860 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1512.436650466,"data":"[  24.55 мин] эпоха 1 шаг 244/1389 loss 0.04771 (среднее за эпоху 0.20064) lr 1.28e-04 grad_norm 0.805 батч 16x121 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1515.456378142,"data":"[  24.60 мин] эпоха 1 шаг 245/1389 loss 0.02196 (среднее за эпоху 0.19991) lr 1.28e-04 grad_norm 0.482 батч 16x97 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1523.708033835,"data":"[  24.74 мин] эпоха 1 шаг 246/1389 loss 0.03579 (среднее за эпоху 0.19925) lr 1.28e-04 grad_norm 0.916 батч 4x985 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1531.205126194,"data":"[  24.87 мин] эпоха 1 шаг 247/1389 loss 0.16414 (среднее за эпоху 0.19911) lr 1.27e-04 grad_norm 1.477 батч 8x483 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1534.656129893,"data":"[  24.92 мин] эпоха 1 шаг 248/1389 loss 0.00174 (среднее за эпоху 0.19831) lr 1.27e-04 grad_norm 0.027 батч 16x119 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1542.187799128,"data":"[  25.05 мин] эпоха 1 шаг 249/1389 loss 0.05911 (среднее за эпоху 0.19775) lr 1.27e-04 grad_norm 1.177 батч 12x332 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1549.912362466,"data":"[  25.18 мин] эпоха 1 шаг 250/1389 loss 0.00427 (среднее за эпоху 0.19698) lr 1.26e-04 grad_norm 0.104 батч 4x905 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1557.164339107,"data":"[  25.30 мин] эпоха 1 шаг 251/1389 loss 0.01885 (среднее за эпоху 0.19627) lr 1.26e-04 grad_norm 0.627 батч 13x293 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1560.396478839,"data":"[  25.35 мин] эпоха 1 шаг 252/1389 loss 0.00849 (среднее за эпоху 0.19552) lr 1.25e-04 grad_norm 0.409 батч 16x107 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1567.656752969,"data":"[  25.47 мин] эпоха 1 шаг 253/1389 loss 0.01161 (среднее за эпоху 0.19479) lr 1.25e-04 grad_norm 0.473 батч 4x871 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1574.986470927,"data":"[  25.60 мин] эпоха 1 шаг 254/1389 loss 0.01222 (среднее за эпоху 0.19408) lr 1.25e-04 grad_norm 0.442 батч 15x257 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1580.45272905,"data":"[  25.69 мин] эпоха 1 шаг 255/1389 loss 0.11906 (среднее за эпоху 0.19378) lr 1.24e-04 grad_norm 1.142 батч 16x186 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1587.946030411,"data":"[  25.81 мин] эпоха 1 шаг 256/1389 loss 0.04131 (среднее за эпоху 0.19319) lr 1.24e-04 grad_norm 1.394 батч 15x266 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1597.492769844,"data":"[  25.97 мин] эпоха 1 шаг 257/1389 loss 0.05495 (среднее за эпоху 0.19265) lr 1.24e-04 grad_norm 2.266 батч 3x1026 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1600.662904207,"data":"[  26.02 мин] эпоха 1 шаг 258/1389 loss 0.00798 (среднее за эпоху 0.19193) lr 1.23e-04 grad_norm 0.227 батч 16x105 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1610.104422042,"data":"[  26.18 мин] эпоха 1 шаг 259/1389 loss 0.00004 (среднее за эпоху 0.19119) lr 1.23e-04 grad_norm 0.001 батч 3x1026 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1615.184989238,"data":"[  26.27 мин] эпоха 1 шаг 260/1389 loss 0.02509 (среднее за эпоху 0.19055) lr 1.23e-04 grad_norm 0.843 батч 16x170 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1618.622733715,"data":"[  26.32 мин] эпоха 1 шаг 261/1389 loss 0.09053 (среднее за эпоху 0.19017) lr 1.22e-04 grad_norm 1.736 батч 16x119 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1626.06865945,"data":"[  26.45 мин] эпоха 1 шаг 262/1389 loss 0.02082 (среднее за эпоху 0.18952) lr 1.22e-04 grad_norm 1.283 батч 8x487 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1632.368649216,"data":"[  26.55 мин] эпоха 1 шаг 263/1389 loss 0.03463 (среднее за эпоху 0.18893) lr 1.22e-04 grad_norm 1.473 батч 16x217 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1639.283297563,"data":"[  26.67 мин] эпоха 1 шаг 264/1389 loss 0.18833 (среднее за эпоху 0.18893) lr 1.21e-04 grad_norm 3.071 батч 16x234 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1642.539556833,"data":"[  26.72 мин] эпоха 1 шаг 265/1389 loss 0.00887 (среднее за эпоху 0.18825) lr 1.21e-04 grad_norm 0.283 батч 16x110 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1646.754684844,"data":"[  26.79 мин] эпоха 1 шаг 266/1389 loss 0.00085 (среднее за эпоху 0.18755) lr 1.20e-04 grad_norm 0.030 батч 16x141 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1651.060614406,"data":"[  26.86 мин] эпоха 1 шаг 267/1389 loss 0.01329 (среднее за эпоху 0.18690) lr 1.20e-04 grad_norm 0.493 батч 16x144 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1655.388351685,"data":"[  26.94 мин] эпоха 1 шаг 268/1389 loss 0.05128 (среднее за эпоху 0.18639) lr 1.20e-04 grad_norm 1.253 батч 16x151 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1659.843535547,"data":"[  27.01 мин] эпоха 1 шаг 269/1389 loss 0.11244 (среднее за эпоху 0.18611) lr 1.19e-04 grad_norm 1.719 батч 16x154 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1663.363829259,"data":"[  27.07 мин] эпоха 1 шаг 270/1389 loss 0.01012 (среднее за эпоху 0.18546) lr 1.19e-04 grad_norm 0.500 батч 16x123 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1666.581256431,"data":"[  27.12 мин] эпоха 1 шаг 271/1389 loss 0.00014 (среднее за эпоху 0.18478) lr 1.19e-04 grad_norm 0.003 батч 16x107 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1669.978669383,"data":"[  27.18 мин] эпоха 1 шаг 272/1389 loss 0.00016 (среднее за эпоху 0.18410) lr 1.18e-04 grad_norm 0.003 батч 16x114 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1677.426393425,"data":"[  27.30 мин] эпоха 1 шаг 273/1389 loss 0.11997 (среднее за эпоху 0.18387) lr 1.18e-04 grad_norm 2.617 батч 14x284 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1684.996877435,"data":"[  27.43 мин] эпоха 1 шаг 274/1389 loss 0.03188 (среднее за эпоху 0.18331) lr 1.18e-04 grad_norm 1.218 батч 9x441 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1688.431992942,"data":"[  27.49 мин] эпоха 1 шаг 275/1389 loss 0.00127 (среднее за эпоху 0.18265) lr 1.17e-04 grad_norm 0.045 батч 16x120 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1694.320024309,"data":"[  27.58 мин] эпоха 1 шаг 276/1389 loss 0.17773 (среднее за эпоху 0.18263) lr 1.17e-04 grad_norm 2.493 батч 16x193 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1698.546007705,"data":"[  27.66 мин] эпоха 1 шаг 277/1389 loss 0.00146 (среднее за эпоху 0.18198) lr 1.17e-04 grad_norm 0.045 батч 16x139 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1703.57355595,"data":"[  27.74 мин] эпоха 1 шаг 278/1389 loss 0.00173 (среднее за эпоху 0.18133) lr 1.16e-04 grad_norm 0.055 батч 16x168 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1707.550504472,"data":"[  27.81 мин] эпоха 1 шаг 279/1389 loss 0.00600 (среднее за эпоху 0.18070) lr 1.16e-04 grad_norm 0.309 батч 16x130 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1715.088553397,"data":"[  27.93 мин] эпоха 1 шаг 280/1389 loss 0.14891 (среднее за эпоху 0.18059) lr 1.16e-04 grad_norm 1.811 батч 12x333 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1724.714700133,"data":"[  28.09 мин] эпоха 1 шаг 281/1389 loss 0.04078 (среднее за эпоху 0.18009) lr 1.15e-04 grad_norm 2.048 батч 3x1026 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1728.792136061,"data":"[  28.16 мин] эпоха 1 шаг 282/1389 loss 0.00582 (среднее за эпоху 0.17947) lr 1.15e-04 grad_norm 0.225 батч 16x135 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1736.152426707,"data":"[  28.28 мин] эпоха 1 шаг 283/1389 loss 0.00175 (среднее за эпоху 0.17884) lr 1.14e-04 grad_norm 0.042 батч 12x322 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1739.403396132,"data":"[  28.34 мин] эпоха 1 шаг 284/1389 loss 0.00355 (среднее за эпоху 0.17823) lr 1.14e-04 grad_norm 0.095 батч 16x108 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1746.535744558,"data":"[  28.45 мин] эпоха 1 шаг 285/1389 loss 0.30892 (среднее за эпоху 0.17868) lr 1.14e-04 grad_norm 4.474 батч 10x373 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1752.852075826,"data":"[  28.56 мин] эпоха 1 шаг 286/1389 loss 0.11398 (среднее за эпоху 0.17846) lr 1.13e-04 grad_norm 1.985 батч 16x214 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1760.534992471,"data":"[  28.69 мин] эпоха 1 шаг 287/1389 loss 0.73801 (среднее за эпоху 0.18041) lr 1.13e-04 grad_norm 7.251 батч 4x916 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1765.467048011,"data":"[  28.77 мин] эпоха 1 шаг 288/1389 loss 0.02466 (среднее за эпоху 0.17987) lr 1.13e-04 grad_norm 0.810 батч 16x161 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1771.853888339,"data":"[  28.88 мин] эпоха 1 шаг 289/1389 loss 0.00883 (среднее за эпоху 0.17927) lr 1.12e-04 grad_norm 0.368 батч 16x209 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1777.06529302,"data":"[  28.96 мин] эпоха 1 шаг 290/1389 loss 0.00195 (среднее за эпоху 0.17866) lr 1.12e-04 grad_norm 0.060 батч 16x174 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1784.257462825,"data":"[  29.08 мин] эпоха 1 шаг 291/1389 loss 0.01399 (среднее за эпоху 0.17810) lr 1.12e-04 grad_norm 0.703 батч 16x244 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1787.366859008,"data":"[  29.14 мин] эпоха 1 шаг 292/1389 loss 0.00375 (среднее за эпоху 0.17750) lr 1.11e-04 grad_norm 0.165 батч 16x104 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1794.692719106,"data":"[  29.26 мин] эпоха 1 шаг 293/1389 loss 0.00666 (среднее за эпоху 0.17692) lr 1.11e-04 grad_norm 0.213 батч 7x527 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1800.145225361,"data":"[  29.35 мин] эпоха 1 шаг 294/1389 loss 0.00172 (среднее за эпоху 0.17632) lr 1.11e-04 grad_norm 0.053 батч 16x184 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1807.619650359,"data":"[  29.47 мин] эпоха 1 шаг 295/1389 loss 0.03531 (среднее за эпоху 0.17584) lr 1.10e-04 grad_norm 2.328 батч 11x358 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1811.173099701,"data":"[  29.53 мин] эпоха 1 шаг 296/1389 loss 0.00107 (среднее за эпоху 0.17525) lr 1.10e-04 grad_norm 0.100 батч 16x124 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1814.729556035,"data":"[  29.59 мин] эпоха 1 шаг 297/1389 loss 0.00086 (среднее за эпоху 0.17467) lr 1.10e-04 grad_norm 0.023 батч 16x124 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1821.230359129,"data":"[  29.70 мин] эпоха 1 шаг 298/1389 loss 0.03578 (среднее за эпоху 0.17420) lr 1.09e-04 grad_norm 1.666 батч 16x223 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1829.237574521,"data":"[  29.83 мин] эпоха 1 шаг 299/1389 loss 0.00356 (среднее за эпоху 0.17363) lr 1.09e-04 grad_norm 0.142 батч 4x957 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1833.764481956,"data":"[  29.91 мин] эпоха 1 шаг 300/1389 loss 0.03254 (среднее за эпоху 0.17316) lr 1.08e-04 grad_norm 1.388 батч 16x156 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1840.01238091,"data":"[  30.01 мин] эпоха 1 шаг 301/1389 loss 0.19777 (среднее за эпоху 0.17324) lr 1.08e-04 grad_norm 2.028 батч 16x203 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1846.968051266,"data":"[  30.13 мин] эпоха 1 шаг 302/1389 loss 0.02892 (среднее за эпоху 0.17276) lr 1.08e-04 grad_norm 1.216 батч 16x233 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":1852.088814855,"data":"[  30.21 мин] эпоха 1 шаг 303/1389 loss 0.01658 (среднее за эпоху 0.17225) lr 1.07e-04 grad_norm 0.886 батч 16x171 память 10.7G/0.0G\n"}
+,{"stream_name":"stdout","time":2112.246741287,"data":"[  34.55 мин] генерация dev-подвыборка: 48/300\n"}
+,{"stream_name":"stdout","time":2157.697230555,"data":"[  35.31 мин] генерация dev-подвыборка: готово, ответы: {'none': 200, 'ok': 100}\n"}
+,{"stream_name":"stdout","time":2158.171522636,"data":"[  35.32 мин] --- оценка на dev, шаг 303: loss 0.06233, макро-F1 0.8944\n"}
+,{"stream_name":"stdout","time":2158.171568967,"data":" vertical  P  T  C     F1\n"}
+,{"stream_name":"stdout","time":2158.171603518,"data":"    Goods 28 26 24 0.8889\n"}
+,{"stream_name":"stdout","time":2158.171609847,"data":"   Realty 21 22 20 0.9302\n"}
+,{"stream_name":"stdout","time":2158.171615681,"data":" Services  4  6  4 0.8000\n"}
+,{"stream_name":"stdout","time":2158.171621412,"data":"Transport 47 49 46 0.9583\n"}
+,{"stream_name":"stdout","time":2158.459264972,"data":"[  35.32 мин] --- новый лучший dev F1 0.8944, веса сохранены\n"}
+,{"stream_name":"stdout","time":2162.765080421,"data":"[  35.39 мин] эпоха 1 шаг 304/1389 loss 0.00470 (среднее за эпоху 0.17170) lr 1.07e-04 grad_norm 0.527 батч 16x145 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2169.152216797,"data":"[  35.50 мин] эпоха 1 шаг 305/1389 loss 0.07282 (среднее за эпоху 0.17137) lr 1.07e-04 grad_norm 2.517 батч 16x209 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2173.313381411,"data":"[  35.57 мин] эпоха 1 шаг 306/1389 loss 0.00218 (среднее за эпоху 0.17082) lr 1.06e-04 grad_norm 0.086 батч 16x138 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2178.259865509,"data":"[  35.65 мин] эпоха 1 шаг 307/1389 loss 0.00639 (среднее за эпоху 0.17028) lr 1.06e-04 grad_norm 0.433 батч 16x164 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2182.471943545,"data":"[  35.72 мин] эпоха 1 шаг 308/1389 loss 0.00104 (среднее за эпоху 0.16973) lr 1.06e-04 grad_norm 0.047 батч 16x139 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2186.802502042,"data":"[  35.79 мин] эпоха 1 шаг 309/1389 loss 0.01466 (среднее за эпоху 0.16923) lr 1.05e-04 grad_norm 0.740 батч 16x148 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2194.147671358,"data":"[  35.91 мин] эпоха 1 шаг 310/1389 loss 0.01600 (среднее за эпоху 0.16874) lr 1.05e-04 grad_norm 0.456 батч 13x300 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2198.174102337,"data":"[  35.98 мин] эпоха 1 шаг 311/1389 loss 0.00495 (среднее за эпоху 0.16821) lr 1.05e-04 grad_norm 0.199 батч 16x133 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2207.759579333,"data":"[  36.14 мин] эпоха 1 шаг 312/1389 loss 0.00005 (среднее за эпоху 0.16767) lr 1.04e-04 grad_norm 0.002 батч 3x1026 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2215.309960271,"data":"[  36.27 мин] эпоха 1 шаг 313/1389 loss 0.10555 (среднее за эпоху 0.16747) lr 1.04e-04 grad_norm 3.099 батч 6x639 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2220.686934617,"data":"[  36.36 мин] эпоха 1 шаг 314/1389 loss 0.00477 (среднее за эпоху 0.16696) lr 1.04e-04 grad_norm 0.382 батч 16x177 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2226.208776445,"data":"[  36.45 мин] эпоха 1 шаг 315/1389 loss 0.00042 (среднее за эпоху 0.16643) lr 1.03e-04 grad_norm 0.013 батч 16x189 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2234.430447091,"data":"[  36.59 мин] эпоха 1 шаг 316/1389 loss 0.26426 (среднее за эпоху 0.16674) lr 1.03e-04 grad_norm 3.282 батч 6x680 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2242.318970126,"data":"[  36.72 мин] эпоха 1 шаг 317/1389 loss 0.03434 (среднее за эпоху 0.16632) lr 1.02e-04 grad_norm 1.100 батч 6x655 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2249.752224619,"data":"[  36.84 мин] эпоха 1 шаг 318/1389 loss 0.00080 (среднее за эпоху 0.16580) lr 1.02e-04 grad_norm 0.019 батч 16x254 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2257.242725285,"data":"[  36.97 мин] эпоха 1 шаг 319/1389 loss 0.14210 (среднее за эпоху 0.16572) lr 1.02e-04 grad_norm 1.539 батч 14x288 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2264.453912976,"data":"[  37.09 мин] эпоха 1 шаг 320/1389 loss 0.00681 (среднее за эпоху 0.16523) lr 1.01e-04 grad_norm 0.342 батч 16x247 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2271.273976669,"data":"[  37.20 мин] эпоха 1 шаг 321/1389 loss 1.18001 (среднее за эпоху 0.16839) lr 1.01e-04 grad_norm 8.624 батч 5x688 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2275.256556444,"data":"[  37.27 мин] эпоха 1 шаг 322/1389 loss 0.04882 (среднее за эпоху 0.16802) lr 1.01e-04 grad_norm 2.176 батч 16x131 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2278.454006591,"data":"[  37.32 мин] эпоха 1 шаг 323/1389 loss 0.00042 (среднее за эпоху 0.16750) lr 1.00e-04 grad_norm 0.011 батч 16x106 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2282.641026577,"data":"[  37.39 мин] эпоха 1 шаг 324/1389 loss 0.01595 (среднее за эпоху 0.16703) lr 1.00e-04 grad_norm 1.246 батч 16x138 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2286.605114265,"data":"[  37.46 мин] эпоха 1 шаг 325/1389 loss 0.11392 (среднее за эпоху 0.16687) lr 9.96e-05 grad_norm 1.112 батч 16x130 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2293.661038986,"data":"[  37.57 мин] эпоха 1 шаг 326/1389 loss 0.17669 (среднее за эпоху 0.16690) lr 9.93e-05 grad_norm 1.878 батч 16x238 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2300.458396791,"data":"[  37.69 мин] эпоха 1 шаг 327/1389 loss 1.08877 (среднее за эпоху 0.16972) lr 9.89e-05 grad_norm 11.652 батч 3x1033 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2305.704926135,"data":"[  37.77 мин] эпоха 1 шаг 328/1389 loss 0.00643 (среднее за эпоху 0.16922) lr 9.86e-05 grad_norm 0.200 батч 16x176 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2312.491266976,"data":"[  37.89 мин] эпоха 1 шаг 329/1389 loss 0.33250 (среднее за эпоху 0.16972) lr 9.82e-05 grad_norm 5.792 батч 3x1030 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2320.887231206,"data":"[  38.03 мин] эпоха 1 шаг 330/1389 loss 0.67605 (среднее за эпоху 0.17125) lr 9.79e-05 grad_norm 4.346 батч 4x1008 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2326.121935422,"data":"[  38.11 мин] эпоха 1 шаг 331/1389 loss 0.03210 (среднее за эпоху 0.17083) lr 9.75e-05 grad_norm 0.843 батч 16x174 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2329.380007409,"data":"[  38.17 мин] эпоха 1 шаг 332/1389 loss 0.00572 (среднее за эпоху 0.17033) lr 9.72e-05 grad_norm 0.100 батч 16x111 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2336.918884499,"data":"[  38.29 мин] эпоха 1 шаг 333/1389 loss 0.04262 (среднее за эпоху 0.16995) lr 9.68e-05 grad_norm 0.927 батч 13x310 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2343.944830105,"data":"[  38.41 мин] эпоха 1 шаг 334/1389 loss 0.11985 (среднее за эпоху 0.16980) lr 9.65e-05 grad_norm 2.381 батч 5x704 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2351.242609231,"data":"[  38.53 мин] эпоха 1 шаг 335/1389 loss 0.23463 (среднее за эпоху 0.16999) lr 9.61e-05 grad_norm 6.212 батч 13x295 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2354.342491424,"data":"[  38.59 мин] эпоха 1 шаг 336/1389 loss 0.13696 (среднее за эпоху 0.16989) lr 9.58e-05 grad_norm 0.875 батч 16x103 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2361.799304747,"data":"[  38.71 мин] эпоха 1 шаг 337/1389 loss 0.20035 (среднее за эпоху 0.16998) lr 9.54e-05 grad_norm 2.514 батч 15x263 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2371.395090879,"data":"[  38.87 мин] эпоха 1 шаг 338/1389 loss 0.05471 (среднее за эпоху 0.16964) lr 9.51e-05 grad_norm 1.836 батч 3x1026 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2376.408051173,"data":"[  38.95 мин] эпоха 1 шаг 339/1389 loss 0.01174 (среднее за эпоху 0.16918) lr 9.47e-05 grad_norm 0.656 батч 16x165 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2379.980875861,"data":"[  39.01 мин] эпоха 1 шаг 340/1389 loss 0.09012 (среднее за эпоху 0.16894) lr 9.43e-05 grad_norm 0.520 батч 16x124 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2387.531519133,"data":"[  39.14 мин] эпоха 1 шаг 341/1389 loss 0.33858 (среднее за эпоху 0.16944) lr 9.40e-05 grad_norm 6.536 батч 5x747 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2394.492252671,"data":"[  39.25 мин] эпоха 1 шаг 342/1389 loss 0.06349 (среднее за эпоху 0.16913) lr 9.36e-05 grad_norm 0.841 батч 16x231 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2402.208166542,"data":"[  39.38 мин] эпоха 1 шаг 343/1389 loss 0.26504 (среднее за эпоху 0.16941) lr 9.33e-05 grad_norm 2.746 батч 4x926 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2409.708983527,"data":"[  39.51 мин] эпоха 1 шаг 344/1389 loss 0.14787 (среднее за эпоху 0.16935) lr 9.29e-05 grad_norm 3.063 батч 9x435 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2417.763803701,"data":"[  39.64 мин] эпоха 1 шаг 345/1389 loss 0.01248 (среднее за эпоху 0.16889) lr 9.26e-05 grad_norm 0.356 батч 5x790 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2425.110409385,"data":"[  39.76 мин] эпоха 1 шаг 346/1389 loss 0.04162 (среднее за эпоху 0.16853) lr 9.22e-05 grad_norm 0.814 батч 6x601 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2428.091335468,"data":"[  39.81 мин] эпоха 1 шаг 347/1389 loss 0.01335 (среднее за эпоху 0.16808) lr 9.19e-05 grad_norm 0.243 батч 16x98 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2432.382864568,"data":"[  39.89 мин] эпоха 1 шаг 348/1389 loss 0.13525 (среднее за эпоху 0.16798) lr 9.15e-05 grad_norm 0.843 батч 16x146 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2439.576014056,"data":"[  40.01 мин] эпоха 1 шаг 349/1389 loss 0.09419 (среднее за эпоху 0.16777) lr 9.12e-05 grad_norm 1.817 батч 9x412 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2444.809486049,"data":"[  40.09 мин] эпоха 1 шаг 350/1389 loss 0.20307 (среднее за эпоху 0.16787) lr 9.08e-05 grad_norm 2.005 батч 16x174 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2448.885923654,"data":"[  40.16 мин] эпоха 1 шаг 351/1389 loss 0.12949 (среднее за эпоху 0.16777) lr 9.05e-05 grad_norm 1.962 батч 16x135 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2456.066279056,"data":"[  40.28 мин] эпоха 1 шаг 352/1389 loss 0.23145 (среднее за эпоху 0.16795) lr 9.01e-05 grad_norm 2.123 батч 10x380 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2460.007646432,"data":"[  40.35 мин] эпоха 1 шаг 353/1389 loss 0.00797 (среднее за эпоху 0.16749) lr 8.98e-05 grad_norm 0.189 батч 16x129 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2467.367389407,"data":"[  40.47 мин] эпоха 1 шаг 354/1389 loss 0.28059 (среднее за эпоху 0.16781) lr 8.94e-05 grad_norm 8.627 батч 6x605 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2474.342410598,"data":"[  40.59 мин] эпоха 1 шаг 355/1389 loss 0.03710 (среднее за эпоху 0.16744) lr 8.90e-05 grad_norm 0.760 батч 16x234 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2478.429788497,"data":"[  40.65 мин] эпоха 1 шаг 356/1389 loss 0.00694 (среднее за эпоху 0.16699) lr 8.87e-05 grad_norm 0.156 батч 16x136 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2486.353972936,"data":"[  40.79 мин] эпоха 1 шаг 357/1389 loss 0.17461 (среднее за эпоху 0.16701) lr 8.83e-05 grad_norm 2.335 батч 7x575 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2490.342619199,"data":"[  40.85 мин] эпоха 1 шаг 358/1389 loss 0.00985 (среднее за эпоху 0.16658) lr 8.80e-05 grad_norm 0.162 батч 16x131 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2494.570643222,"data":"[  40.92 мин] эпоха 1 шаг 359/1389 loss 0.17193 (среднее за эпоху 0.16659) lr 8.76e-05 grad_norm 2.295 батч 16x139 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2498.646089364,"data":"[  40.99 мин] эпоха 1 шаг 360/1389 loss 0.01968 (среднее за эпоху 0.16618) lr 8.73e-05 grad_norm 0.330 батч 16x134 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2505.669963768,"data":"[  41.11 мин] эпоха 1 шаг 361/1389 loss 0.27804 (среднее за эпоху 0.16649) lr 8.69e-05 grad_norm 5.179 батч 4x831 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2510.094927609,"data":"[  41.18 мин] эпоха 1 шаг 362/1389 loss 0.04738 (среднее за эпоху 0.16616) lr 8.66e-05 grad_norm 0.680 батч 16x152 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2513.662019759,"data":"[  41.24 мин] эпоха 1 шаг 363/1389 loss 0.00556 (среднее за эпоху 0.16572) lr 8.62e-05 grad_norm 0.084 батч 16x123 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2517.740363695,"data":"[  41.31 мин] эпоха 1 шаг 364/1389 loss 0.04187 (среднее за эпоху 0.16538) lr 8.59e-05 grad_norm 1.015 батч 16x133 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2521.341030336,"data":"[  41.37 мин] эпоха 1 шаг 365/1389 loss 0.03567 (среднее за эпоху 0.16503) lr 8.55e-05 grad_norm 0.865 батч 16x126 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2528.606754994,"data":"[  41.49 мин] эпоха 1 шаг 366/1389 loss 0.06990 (среднее за эпоху 0.16477) lr 8.52e-05 grad_norm 0.875 батч 13x295 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2532.25809624,"data":"[  41.55 мин] эпоха 1 шаг 367/1389 loss 0.00393 (среднее за эпоху 0.16433) lr 8.48e-05 grad_norm 0.093 батч 16x128 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2541.899161722,"data":"[  41.71 мин] эпоха 1 шаг 368/1389 loss 0.38250 (среднее за эпоху 0.16492) lr 8.45e-05 grad_norm 5.803 батч 3x1026 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2546.214017828,"data":"[  41.78 мин] эпоха 1 шаг 369/1389 loss 0.06142 (среднее за эпоху 0.16464) lr 8.41e-05 grad_norm 1.283 батч 16x143 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2554.201407416,"data":"[  41.92 мин] эпоха 1 шаг 370/1389 loss 0.13064 (среднее за эпоху 0.16455) lr 8.37e-05 grad_norm 3.226 батч 9x454 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2558.704626313,"data":"[  41.99 мин] эпоха 1 шаг 371/1389 loss 0.23306 (среднее за эпоху 0.16473) lr 8.34e-05 grad_norm 3.503 батч 16x155 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2562.165341782,"data":"[  42.05 мин] эпоха 1 шаг 372/1389 loss 0.05191 (среднее за эпоху 0.16443) lr 8.30e-05 grad_norm 2.709 батч 16x120 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2566.401461019,"data":"[  42.12 мин] эпоха 1 шаг 373/1389 loss 0.00353 (среднее за эпоху 0.16400) lr 8.27e-05 grad_norm 0.084 батч 16x140 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2571.024915122,"data":"[  42.20 мин] эпоха 1 шаг 374/1389 loss 0.06946 (среднее за эпоху 0.16374) lr 8.23e-05 grad_norm 1.731 батч 16x159 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2577.794543184,"data":"[  42.31 мин] эпоха 1 шаг 375/1389 loss 0.01346 (среднее за эпоху 0.16334) lr 8.20e-05 grad_norm 0.350 батч 3x1030 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2584.625962571,"data":"[  42.42 мин] эпоха 1 шаг 376/1389 loss 0.03466 (среднее за эпоху 0.16300) lr 8.16e-05 grad_norm 1.509 батч 3x1028 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2588.901866647,"data":"[  42.49 мин] эпоха 1 шаг 377/1389 loss 0.00659 (среднее за эпоху 0.16259) lr 8.13e-05 grad_norm 0.552 батч 16x143 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2596.206450421,"data":"[  42.62 мин] эпоха 1 шаг 378/1389 loss 0.16319 (среднее за эпоху 0.16259) lr 8.09e-05 grad_norm 1.075 батч 11x349 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2601.471446305,"data":"[  42.70 мин] эпоха 1 шаг 379/1389 loss 0.00350 (среднее за эпоху 0.16217) lr 8.06e-05 grad_norm 0.052 батч 16x175 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2609.50274208,"data":"[  42.84 мин] эпоха 1 шаг 380/1389 loss 0.26260 (среднее за эпоху 0.16243) lr 8.02e-05 grad_norm 3.526 батч 6x669 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2617.48653351,"data":"[  42.97 мин] эпоха 1 шаг 381/1389 loss 0.08170 (среднее за эпоху 0.16222) lr 7.99e-05 grad_norm 1.487 батч 10x409 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2620.721640239,"data":"[  43.02 мин] эпоха 1 шаг 382/1389 loss 0.01854 (среднее за эпоху 0.16184) lr 7.95e-05 grad_norm 0.491 батч 16x108 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2625.97431477,"data":"[  43.11 мин] эпоха 1 шаг 383/1389 loss 0.01343 (среднее за эпоху 0.16146) lr 7.92e-05 grad_norm 0.509 батч 16x175 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2633.501481049,"data":"[  43.24 мин] эпоха 1 шаг 384/1389 loss 0.01484 (среднее за эпоху 0.16108) lr 7.88e-05 grad_norm 0.929 батч 8x488 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2638.44404741,"data":"[  43.32 мин] эпоха 1 шаг 385/1389 loss 0.00422 (среднее за эпоху 0.16067) lr 7.84e-05 grad_norm 0.113 батч 16x163 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2642.513366877,"data":"[  43.39 мин] эпоха 1 шаг 386/1389 loss 0.00825 (среднее за эпоху 0.16027) lr 7.81e-05 grad_norm 0.159 батч 16x134 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2646.555363944,"data":"[  43.46 мин] эпоха 1 шаг 387/1389 loss 0.06965 (среднее за эпоху 0.16004) lr 7.77e-05 grad_norm 0.931 батч 16x133 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2653.724084708,"data":"[  43.57 мин] эпоха 1 шаг 388/1389 loss 0.10046 (среднее за эпоху 0.15989) lr 7.74e-05 grad_norm 1.109 батч 10x375 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2658.783794809,"data":"[  43.66 мин] эпоха 1 шаг 389/1389 loss 0.02114 (среднее за эпоху 0.15953) lr 7.70e-05 grad_norm 0.567 батч 16x169 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2663.064845753,"data":"[  43.73 мин] эпоха 1 шаг 390/1389 loss 0.00264 (среднее за эпоху 0.15913) lr 7.67e-05 grad_norm 0.082 батч 16x140 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2669.983601512,"data":"[  43.85 мин] эпоха 1 шаг 391/1389 loss 0.01361 (среднее за эпоху 0.15875) lr 7.63e-05 grad_norm 0.232 батч 16x228 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2676.409633014,"data":"[  43.95 мин] эпоха 1 шаг 392/1389 loss 0.01933 (среднее за эпоху 0.15840) lr 7.60e-05 grad_norm 0.408 батч 16x221 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2681.930823623,"data":"[  44.04 мин] эпоха 1 шаг 393/1389 loss 0.02241 (среднее за эпоху 0.15805) lr 7.56e-05 grad_norm 0.596 батч 16x189 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2687.447583678,"data":"[  44.14 мин] эпоха 1 шаг 394/1389 loss 0.08423 (среднее за эпоху 0.15787) lr 7.53e-05 grad_norm 1.149 батч 16x187 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2693.6710891,"data":"[  44.24 мин] эпоха 1 шаг 395/1389 loss 0.09276 (среднее за эпоху 0.15770) lr 7.49e-05 grad_norm 1.195 батч 16x205 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2700.470151792,"data":"[  44.35 мин] эпоха 1 шаг 396/1389 loss 0.40302 (среднее за эпоху 0.15832) lr 7.46e-05 grad_norm 8.799 батч 3x1028 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2708.07458968,"data":"[  44.48 мин] эпоха 1 шаг 397/1389 loss 0.05658 (среднее за эпоху 0.15806) lr 7.42e-05 grad_norm 1.467 батч 7x550 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2716.010112697,"data":"[  44.61 мин] эпоха 1 шаг 398/1389 loss 0.50755 (среднее за эпоху 0.15894) lr 7.39e-05 grad_norm 7.917 батч 5x779 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2723.449292985,"data":"[  44.74 мин] эпоха 1 шаг 399/1389 loss 0.01821 (среднее за эпоху 0.15859) lr 7.35e-05 grad_norm 0.379 батч 9x429 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2727.495699165,"data":"[  44.80 мин] эпоха 1 шаг 400/1389 loss 0.00130 (среднее за эпоху 0.15820) lr 7.31e-05 grad_norm 0.034 батч 16x136 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2734.897836707,"data":"[  44.93 мин] эпоха 1 шаг 401/1389 loss 0.14842 (среднее за эпоху 0.15817) lr 7.28e-05 grad_norm 1.304 батч 16x251 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2742.014483868,"data":"[  45.05 мин] эпоха 1 шаг 402/1389 loss 0.00493 (среднее за эпоху 0.15779) lr 7.24e-05 grad_norm 0.285 батч 12x319 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2751.599185513,"data":"[  45.21 мин] эпоха 1 шаг 403/1389 loss 0.00708 (среднее за эпоху 0.15742) lr 7.21e-05 grad_norm 0.466 батч 3x1026 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2754.875967931,"data":"[  45.26 мин] эпоха 1 шаг 404/1389 loss 0.00209 (среднее за эпоху 0.15703) lr 7.17e-05 grad_norm 0.047 батч 16x109 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2761.218221929,"data":"[  45.37 мин] эпоха 1 шаг 405/1389 loss 0.02164 (среднее за эпоху 0.15670) lr 7.14e-05 grad_norm 0.610 батч 16x217 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2766.154490853,"data":"[  45.45 мин] эпоха 1 шаг 406/1389 loss 0.00935 (среднее за эпоху 0.15633) lr 7.10e-05 grad_norm 0.316 батч 16x162 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2773.632263745,"data":"[  45.57 мин] эпоха 1 шаг 407/1389 loss 0.07908 (среднее за эпоху 0.15614) lr 7.07e-05 grad_norm 0.905 батч 13x310 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2777.2049098,"data":"[  45.63 мин] эпоха 1 шаг 408/1389 loss 0.00129 (среднее за эпоху 0.15577) lr 7.03e-05 grad_norm 0.036 батч 16x125 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2783.5784186,"data":"[  45.74 мин] эпоха 1 шаг 409/1389 loss 0.00115 (среднее за эпоху 0.15539) lr 7.00e-05 grad_norm 0.059 батч 16x210 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2790.543469249,"data":"[  45.85 мин] эпоха 1 шаг 410/1389 loss 0.00059 (среднее за эпоху 0.15501) lr 6.96e-05 grad_norm 0.018 батч 4x862 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2794.12483645,"data":"[  45.91 мин] эпоха 1 шаг 411/1389 loss 0.03574 (среднее за эпоху 0.15472) lr 6.93e-05 grad_norm 1.761 батч 16x127 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2802.168243683,"data":"[  46.05 мин] эпоха 1 шаг 412/1389 loss 0.00040 (среднее за эпоху 0.15435) lr 6.89e-05 grad_norm 0.014 батч 4x965 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2809.584005578,"data":"[  46.17 мин] эпоха 1 шаг 413/1389 loss 0.20484 (среднее за эпоху 0.15447) lr 6.86e-05 grad_norm 5.412 батч 8x479 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2812.994132229,"data":"[  46.23 мин] эпоха 1 шаг 414/1389 loss 0.07482 (среднее за эпоху 0.15427) lr 6.82e-05 grad_norm 0.922 батч 16x114 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2817.547873185,"data":"[  46.31 мин] эпоха 1 шаг 415/1389 loss 0.00720 (среднее за эпоху 0.15392) lr 6.78e-05 grad_norm 0.181 батч 16x158 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2822.482592806,"data":"[  46.39 мин] эпоха 1 шаг 416/1389 loss 0.01700 (среднее за эпоху 0.15359) lr 6.75e-05 grad_norm 0.552 батч 16x161 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2826.404108568,"data":"[  46.45 мин] эпоха 1 шаг 417/1389 loss 0.00769 (среднее за эпоху 0.15324) lr 6.71e-05 grad_norm 0.213 батч 16x129 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2829.988863212,"data":"[  46.51 мин] эпоха 1 шаг 418/1389 loss 0.02195 (среднее за эпоху 0.15293) lr 6.68e-05 grad_norm 0.669 батч 16x125 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2836.324388844,"data":"[  46.62 мин] эпоха 1 шаг 419/1389 loss 0.07709 (среднее за эпоху 0.15275) lr 6.64e-05 grad_norm 0.813 батч 16x209 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2839.576627525,"data":"[  46.67 мин] эпоха 1 шаг 420/1389 loss 0.39046 (среднее за эпоху 0.15331) lr 6.61e-05 grad_norm 2.413 батч 16x110 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2842.892968918,"data":"[  46.73 мин] эпоха 1 шаг 421/1389 loss 0.12735 (среднее за эпоху 0.15325) lr 6.57e-05 grad_norm 1.305 батч 16x115 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2850.077439529,"data":"[  46.85 мин] эпоха 1 шаг 422/1389 loss 0.03496 (среднее за эпоху 0.15297) lr 6.54e-05 grad_norm 1.834 батч 8x456 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2857.376377171,"data":"[  46.97 мин] эпоха 1 шаг 423/1389 loss 0.02848 (среднее за эпоху 0.15268) lr 6.50e-05 grad_norm 0.640 батч 14x276 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2864.769680329,"data":"[  47.09 мин] эпоха 1 шаг 424/1389 loss 0.02743 (среднее за эпоху 0.15238) lr 6.47e-05 grad_norm 0.677 батч 16x253 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2871.559212044,"data":"[  47.21 мин] эпоха 1 шаг 425/1389 loss 0.17685 (среднее за эпоху 0.15244) lr 6.43e-05 grad_norm 4.127 батч 3x1032 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2878.721686754,"data":"[  47.32 мин] эпоха 1 шаг 426/1389 loss 0.12535 (среднее за эпоху 0.15237) lr 6.40e-05 grad_norm 3.299 батч 11x345 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2883.968310422,"data":"[  47.41 мин] эпоха 1 шаг 427/1389 loss 0.03951 (среднее за эпоху 0.15211) lr 6.36e-05 grad_norm 0.791 батч 16x176 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2890.796042701,"data":"[  47.53 мин] эпоха 1 шаг 428/1389 loss 0.05313 (среднее за эпоху 0.15188) lr 6.33e-05 grad_norm 2.040 батч 3x1030 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2898.110802326,"data":"[  47.65 мин] эпоха 1 шаг 429/1389 loss 0.36605 (среднее за эпоху 0.15238) lr 6.29e-05 grad_norm 5.871 батч 9x423 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2905.509862669,"data":"[  47.77 мин] эпоха 1 шаг 430/1389 loss 0.03821 (среднее за эпоху 0.15211) lr 6.25e-05 grad_norm 1.204 батч 7x544 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2911.533466146,"data":"[  47.87 мин] эпоха 1 шаг 431/1389 loss 0.05260 (среднее за эпоху 0.15188) lr 6.22e-05 grad_norm 0.776 батч 16x200 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2919.476666782,"data":"[  48.00 мин] эпоха 1 шаг 432/1389 loss 0.00786 (среднее за эпоху 0.15155) lr 6.18e-05 grad_norm 0.199 батч 6x663 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2922.916992213,"data":"[  48.06 мин] эпоха 1 шаг 433/1389 loss 0.00615 (среднее за эпоху 0.15121) lr 6.15e-05 grad_norm 0.191 батч 16x118 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2930.426289991,"data":"[  48.19 мин] эпоха 1 шаг 434/1389 loss 0.00160 (среднее за эпоху 0.15087) lr 6.11e-05 grad_norm 0.058 батч 6x637 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2934.054993268,"data":"[  48.25 мин] эпоха 1 шаг 435/1389 loss 0.02117 (среднее за эпоху 0.15057) lr 6.08e-05 grad_norm 0.511 батч 16x127 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2940.880354096,"data":"[  48.36 мин] эпоха 1 шаг 436/1389 loss 0.02620 (среднее за эпоху 0.15028) lr 6.04e-05 grad_norm 1.341 батч 3x1032 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2944.283550412,"data":"[  48.42 мин] эпоха 1 шаг 437/1389 loss 0.00136 (среднее за эпоху 0.14994) lr 6.01e-05 grad_norm 0.025 батч 16x117 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2951.612230263,"data":"[  48.54 мин] эпоха 1 шаг 438/1389 loss 0.00471 (среднее за эпоху 0.14961) lr 5.97e-05 grad_norm 0.260 батч 8x474 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2961.25940916,"data":"[  48.70 мин] эпоха 1 шаг 439/1389 loss 1.38962 (среднее за эпоху 0.15244) lr 5.94e-05 grad_norm 15.758 батч 3x1026 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2965.204693254,"data":"[  48.77 мин] эпоха 1 шаг 440/1389 loss 0.00428 (среднее за эпоху 0.15210) lr 5.90e-05 grad_norm 0.592 батч 16x129 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2970.60059622,"data":"[  48.86 мин] эпоха 1 шаг 441/1389 loss 0.00175 (среднее за эпоху 0.15176) lr 5.87e-05 grad_norm 0.056 батч 16x177 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2974.910843752,"data":"[  48.93 мин] эпоха 1 шаг 442/1389 loss 0.13472 (среднее за эпоху 0.15172) lr 5.83e-05 grad_norm 0.742 батч 16x145 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2982.355643644,"data":"[  49.05 мин] эпоха 1 шаг 443/1389 loss 0.29219 (среднее за эпоху 0.15204) lr 5.80e-05 grad_norm 2.589 батч 11x355 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2989.657639362,"data":"[  49.17 мин] эпоха 1 шаг 444/1389 loss 0.23564 (среднее за эпоху 0.15223) lr 5.76e-05 grad_norm 3.131 батч 6x610 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2994.237457649,"data":"[  49.25 мин] эпоха 1 шаг 445/1389 loss 0.04740 (среднее за эпоху 0.15199) lr 5.72e-05 grad_norm 1.567 батч 16x157 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":2997.82053645,"data":"[  49.31 мин] эпоха 1 шаг 446/1389 loss 0.00487 (среднее за эпоху 0.15166) lr 5.69e-05 grad_norm 0.095 батч 16x126 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3001.073288589,"data":"[  49.36 мин] эпоха 1 шаг 447/1389 loss 0.03606 (среднее за эпоху 0.15140) lr 5.65e-05 grad_norm 0.651 батч 16x107 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3004.346126687,"data":"[  49.42 мин] эпоха 1 шаг 448/1389 loss 0.00709 (среднее за эпоху 0.15108) lr 5.62e-05 grad_norm 0.133 батч 16x109 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3011.754404111,"data":"[  49.54 мин] эпоха 1 шаг 449/1389 loss 0.00402 (среднее за эпоху 0.15075) lr 5.58e-05 grad_norm 0.086 батч 5x739 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3016.074205235,"data":"[  49.61 мин] эпоха 1 шаг 450/1389 loss 0.00158 (среднее за эпоху 0.15042) lr 5.55e-05 grad_norm 0.030 батч 16x147 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3019.686673196,"data":"[  49.67 мин] эпоха 1 шаг 451/1389 loss 0.04813 (среднее за эпоху 0.15019) lr 5.51e-05 grad_norm 1.382 батч 16x126 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3024.227875621,"data":"[  49.75 мин] эпоха 1 шаг 452/1389 loss 0.00750 (среднее за эпоху 0.14988) lr 5.48e-05 grad_norm 0.174 батч 16x156 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3029.499196322,"data":"[  49.84 мин] эпоха 1 шаг 453/1389 loss 0.02371 (среднее за эпоху 0.14960) lr 5.44e-05 grad_norm 0.514 батч 16x176 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3037.162493927,"data":"[  49.97 мин] эпоха 1 шаг 454/1389 loss 0.00201 (среднее за эпоху 0.14927) lr 5.41e-05 grad_norm 0.065 батч 7x564 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3040.546402187,"data":"[  50.02 мин] эпоха 1 шаг 455/1389 loss 0.03590 (среднее за эпоху 0.14903) lr 5.37e-05 grad_norm 0.696 батч 16x116 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3047.694328361,"data":"[  50.14 мин] эпоха 1 шаг 456/1389 loss 0.14719 (среднее за эпоху 0.14902) lr 5.34e-05 grad_norm 1.382 батч 16x242 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3052.843497122,"data":"[  50.23 мин] эпоха 1 шаг 457/1389 loss 0.03539 (среднее за эпоху 0.14877) lr 5.30e-05 grad_norm 0.477 батч 16x171 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3060.354757543,"data":"[  50.35 мин] эпоха 1 шаг 458/1389 loss 0.00023 (среднее за эпоху 0.14845) lr 5.27e-05 grad_norm 0.004 батч 5x752 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3068.061651558,"data":"[  50.48 мин] эпоха 1 шаг 459/1389 loss 0.05781 (среднее за эпоху 0.14825) lr 5.23e-05 grad_norm 1.146 батч 12x340 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3075.403764278,"data":"[  50.60 мин] эпоха 1 шаг 460/1389 loss 0.01207 (среднее за эпоху 0.14796) lr 5.19e-05 grad_norm 0.248 батч 15x260 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3080.791513445,"data":"[  50.69 мин] эпоха 1 шаг 461/1389 loss 0.02956 (среднее за эпоху 0.14770) lr 5.16e-05 grad_norm 0.781 батч 16x178 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3087.890400456,"data":"[  50.81 мин] эпоха 1 шаг 462/1389 loss 0.27642 (среднее за эпоху 0.14798) lr 5.12e-05 grad_norm 3.108 батч 8x457 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3093.884343456,"data":"[  50.91 мин] эпоха 1 шаг 463/1389 loss 0.00891 (среднее за эпоху 0.14768) lr 5.09e-05 grad_norm 0.131 батч 16x200 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3102.143389352,"data":"[  51.05 мин] эпоха 1 шаг 464/1389 loss 0.21117 (среднее за эпоху 0.14781) lr 5.05e-05 grad_norm 25.531 батч 4x982 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3106.447729556,"data":"[  51.12 мин] эпоха 1 шаг 465/1389 loss 0.00179 (среднее за эпоху 0.14750) lr 5.02e-05 grad_norm 0.030 батч 16x147 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3109.547560176,"data":"[  51.17 мин] эпоха 1 шаг 466/1389 loss 0.00270 (среднее за эпоху 0.14719) lr 4.98e-05 grad_norm 0.053 батч 16x104 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3114.687656078,"data":"[  51.26 мин] эпоха 1 шаг 467/1389 loss 0.02334 (среднее за эпоху 0.14692) lr 4.95e-05 grad_norm 0.516 батч 16x171 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3119.007454899,"data":"[  51.33 мин] эпоха 1 шаг 468/1389 loss 0.00182 (среднее за эпоху 0.14661) lr 4.91e-05 grad_norm 0.030 батч 16x148 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3125.457804147,"data":"[  51.44 мин] эпоха 1 шаг 469/1389 loss 0.15821 (среднее за эпоху 0.14664) lr 4.88e-05 grad_norm 2.225 батч 16x211 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3130.426244284,"data":"[  51.52 мин] эпоха 1 шаг 470/1389 loss 0.00824 (среднее за эпоху 0.14634) lr 4.84e-05 grad_norm 0.132 батч 16x165 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3137.211560689,"data":"[  51.63 мин] эпоха 1 шаг 471/1389 loss 0.14444 (среднее за эпоху 0.14634) lr 4.81e-05 grad_norm 8.739 батч 3x1028 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3146.779203585,"data":"[  51.79 мин] эпоха 1 шаг 472/1389 loss 0.00182 (среднее за эпоху 0.14603) lr 4.77e-05 grad_norm 0.109 батч 3x1026 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3154.140571741,"data":"[  51.92 мин] эпоха 1 шаг 473/1389 loss 0.00486 (среднее за эпоху 0.14573) lr 4.73e-05 grad_norm 0.103 батч 5x721 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3161.416157804,"data":"[  52.04 мин] эпоха 1 шаг 474/1389 loss 0.21739 (среднее за эпоху 0.14589) lr 4.70e-05 grad_norm 1.683 батч 13x296 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3167.751657452,"data":"[  52.14 мин] эпоха 1 шаг 475/1389 loss 0.16367 (среднее за эпоху 0.14592) lr 4.66e-05 grad_norm 1.032 батч 16x207 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3175.229169943,"data":"[  52.27 мин] эпоха 1 шаг 476/1389 loss 0.05380 (среднее за эпоху 0.14573) lr 4.63e-05 grad_norm 0.931 батч 14x288 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3180.204995837,"data":"[  52.35 мин] эпоха 1 шаг 477/1389 loss 0.03825 (среднее за эпоху 0.14550) lr 4.59e-05 grad_norm 0.705 батч 16x163 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3187.115628782,"data":"[  52.46 мин] эпоха 1 шаг 478/1389 loss 0.24154 (среднее за эпоху 0.14571) lr 4.56e-05 grad_norm 3.292 батч 5x693 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3190.375268064,"data":"[  52.52 мин] эпоха 1 шаг 479/1389 loss 0.05536 (среднее за эпоху 0.14552) lr 4.52e-05 grad_norm 0.431 батч 16x108 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3193.646777039,"data":"[  52.57 мин] эпоха 1 шаг 480/1389 loss 0.00784 (среднее за эпоху 0.14523) lr 4.49e-05 grad_norm 0.139 батч 16x108 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3200.818413311,"data":"[  52.69 мин] эпоха 1 шаг 481/1389 loss 0.04288 (среднее за эпоху 0.14502) lr 4.45e-05 grad_norm 0.870 батч 16x244 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3207.974806453,"data":"[  52.81 мин] эпоха 1 шаг 482/1389 loss 0.00678 (среднее за эпоху 0.14473) lr 4.42e-05 grad_norm 0.270 батч 8x460 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3214.385836325,"data":"[  52.92 мин] эпоха 1 шаг 483/1389 loss 0.02340 (среднее за эпоху 0.14448) lr 4.38e-05 grad_norm 0.522 батч 16x217 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3221.881457149,"data":"[  53.04 мин] эпоха 1 шаг 484/1389 loss 0.14950 (среднее за эпоху 0.14449) lr 4.35e-05 grad_norm 1.446 батч 15x267 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3229.103944766,"data":"[  53.16 мин] эпоха 1 шаг 485/1389 loss 0.02655 (среднее за эпоху 0.14425) lr 4.31e-05 grad_norm 0.598 батч 12x319 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3234.232423653,"data":"[  53.25 мин] эпоха 1 шаг 486/1389 loss 0.01604 (среднее за эпоху 0.14398) lr 4.28e-05 grad_norm 0.341 батч 16x170 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3241.477474223,"data":"[  53.37 мин] эпоха 1 шаг 487/1389 loss 0.10514 (среднее за эпоху 0.14390) lr 4.24e-05 grad_norm 1.387 батч 14x274 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3245.05580485,"data":"[  53.43 мин] эпоха 1 шаг 488/1389 loss 0.02260 (среднее за эпоху 0.14365) lr 4.20e-05 grad_norm 0.374 батч 16x124 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3248.563213155,"data":"[  53.49 мин] эпоха 1 шаг 489/1389 loss 0.00271 (среднее за эпоху 0.14337) lr 4.17e-05 grad_norm 0.058 батч 16x121 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3251.996562262,"data":"[  53.55 мин] эпоха 1 шаг 490/1389 loss 0.00360 (среднее за эпоху 0.14308) lr 4.13e-05 grad_norm 0.073 батч 16x118 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3257.439002002,"data":"[  53.64 мин] эпоха 1 шаг 491/1389 loss 0.00309 (среднее за эпоху 0.14280) lr 4.10e-05 grad_norm 0.054 батч 16x184 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3261.080484569,"data":"[  53.70 мин] эпоха 1 шаг 492/1389 loss 0.04836 (среднее за эпоху 0.14260) lr 4.06e-05 grad_norm 1.000 батч 16x126 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3268.484395545,"data":"[  53.82 мин] эпоха 1 шаг 493/1389 loss 0.20571 (среднее за эпоху 0.14273) lr 4.03e-05 grad_norm 3.328 батч 9x425 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3275.888279929,"data":"[  53.94 мин] эпоха 1 шаг 494/1389 loss 0.09564 (среднее за эпоху 0.14264) lr 3.99e-05 grad_norm 1.870 батч 9x426 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3283.633238245,"data":"[  54.07 мин] эпоха 1 шаг 495/1389 loss 0.02380 (среднее за эпоху 0.14240) lr 3.96e-05 grad_norm 0.438 батч 8x502 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3286.986092301,"data":"[  54.13 мин] эпоха 1 шаг 496/1389 loss 0.00731 (среднее за эпоху 0.14212) lr 3.92e-05 grad_norm 0.159 батч 16x115 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3294.428067938,"data":"[  54.25 мин] эпоха 1 шаг 497/1389 loss 0.14753 (среднее за эпоху 0.14214) lr 3.89e-05 grad_norm 1.889 батч 15x261 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3302.009007998,"data":"[  54.38 мин] эпоха 1 шаг 498/1389 loss 0.22911 (среднее за эпоху 0.14231) lr 3.85e-05 grad_norm 2.546 батч 5x751 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3305.29965168,"data":"[  54.43 мин] эпоха 1 шаг 499/1389 loss 0.00384 (среднее за эпоху 0.14203) lr 3.82e-05 grad_norm 0.079 батч 16x112 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3312.64212186,"data":"[  54.56 мин] эпоха 1 шаг 500/1389 loss 0.30537 (среднее за эпоху 0.14236) lr 3.78e-05 grad_norm 4.127 батч 7x527 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3316.035817193,"data":"[  54.61 мин] эпоха 1 шаг 501/1389 loss 0.00260 (среднее за эпоху 0.14208) lr 3.75e-05 grad_norm 0.048 батч 16x117 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3319.550087273,"data":"[  54.67 мин] эпоха 1 шаг 502/1389 loss 0.04026 (среднее за эпоху 0.14188) lr 3.71e-05 grad_norm 0.864 батч 16x121 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3326.907055831,"data":"[  54.79 мин] эпоха 1 шаг 503/1389 loss 0.13348 (среднее за эпоху 0.14186) lr 3.67e-05 grad_norm 2.634 батч 6x602 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3330.898514744,"data":"[  54.86 мин] эпоха 1 шаг 504/1389 loss 0.00162 (среднее за эпоху 0.14158) lr 3.64e-05 grad_norm 0.024 батч 16x132 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3336.330080633,"data":"[  54.95 мин] эпоха 1 шаг 505/1389 loss 0.03669 (среднее за эпоху 0.14137) lr 3.60e-05 grad_norm 0.937 батч 16x182 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3344.982676747,"data":"[  55.10 мин] эпоха 1 шаг 506/1389 loss 0.01796 (среднее за эпоху 0.14113) lr 3.57e-05 grad_norm 0.353 батч 4x1019 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3349.986784009,"data":"[  55.18 мин] эпоха 1 шаг 507/1389 loss 0.01214 (среднее за эпоху 0.14088) lr 3.53e-05 grad_norm 0.538 батч 16x166 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3354.365088416,"data":"[  55.25 мин] эпоха 1 шаг 508/1389 loss 0.00139 (среднее за эпоху 0.14060) lr 3.50e-05 grad_norm 0.037 батч 16x151 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3357.683798413,"data":"[  55.31 мин] эпоха 1 шаг 509/1389 loss 0.00266 (среднее за эпоху 0.14033) lr 3.46e-05 grad_norm 0.048 батч 16x111 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3361.163772339,"data":"[  55.37 мин] эпоха 1 шаг 510/1389 loss 0.00233 (среднее за эпоху 0.14006) lr 3.43e-05 grad_norm 0.044 батч 16x121 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3369.075021789,"data":"[  55.50 мин] эпоха 1 шаг 511/1389 loss 0.00378 (среднее за эпоху 0.13979) lr 3.39e-05 grad_norm 0.084 батч 7x577 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3372.442645422,"data":"[  55.55 мин] эпоха 1 шаг 512/1389 loss 0.10003 (среднее за эпоху 0.13972) lr 3.36e-05 grad_norm 1.627 батч 16x116 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3379.89273214,"data":"[  55.68 мин] эпоха 1 шаг 513/1389 loss 0.24739 (среднее за эпоху 0.13993) lr 3.32e-05 grad_norm 2.541 батч 10x386 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3384.505269975,"data":"[  55.75 мин] эпоха 1 шаг 514/1389 loss 0.01409 (среднее за эпоху 0.13968) lr 3.29e-05 grad_norm 0.232 батч 16x160 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3388.815941821,"data":"[  55.83 мин] эпоха 1 шаг 515/1389 loss 0.02132 (среднее за эпоху 0.13945) lr 3.25e-05 grad_norm 0.561 батч 16x141 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3396.13349453,"data":"[  55.95 мин] эпоха 1 шаг 516/1389 loss 0.06918 (среднее за эпоху 0.13931) lr 3.22e-05 grad_norm 1.904 батч 4x894 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3399.56819975,"data":"[  56.01 мин] эпоха 1 шаг 517/1389 loss 0.00280 (среднее за эпоху 0.13905) lr 3.18e-05 grad_norm 0.168 батч 16x119 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3404.973329942,"data":"[  56.10 мин] эпоха 1 шаг 518/1389 loss 0.10199 (среднее за эпоху 0.13898) lr 3.14e-05 grad_norm 1.213 батч 16x178 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3409.552645971,"data":"[  56.17 мин] эпоха 1 шаг 519/1389 loss 0.00198 (среднее за эпоху 0.13872) lr 3.11e-05 grad_norm 0.034 батч 16x158 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3413.902572575,"data":"[  56.24 мин] эпоха 1 шаг 520/1389 loss 0.02278 (среднее за эпоху 0.13849) lr 3.07e-05 grad_norm 0.490 батч 16x149 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3417.177510654,"data":"[  56.30 мин] эпоха 1 шаг 521/1389 loss 0.00307 (среднее за эпоху 0.13823) lr 3.04e-05 grad_norm 0.111 батч 16x112 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3422.185313058,"data":"[  56.38 мин] эпоха 1 шаг 522/1389 loss 0.05129 (среднее за эпоху 0.13807) lr 3.00e-05 grad_norm 1.442 батч 16x165 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3429.623218022,"data":"[  56.51 мин] эпоха 1 шаг 523/1389 loss 0.03337 (среднее за эпоху 0.13787) lr 2.97e-05 grad_norm 0.741 батч 8x485 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3434.093993433,"data":"[  56.58 мин] эпоха 1 шаг 524/1389 loss 0.14038 (среднее за эпоху 0.13787) lr 2.93e-05 grad_norm 1.010 батч 16x153 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3437.618595462,"data":"[  56.64 мин] эпоха 1 шаг 525/1389 loss 0.00614 (среднее за эпоху 0.13762) lr 2.90e-05 grad_norm 0.317 батч 16x122 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3445.068732399,"data":"[  56.76 мин] эпоха 1 шаг 526/1389 loss 0.05163 (среднее за эпоху 0.13746) lr 2.86e-05 grad_norm 1.629 батч 15x266 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3448.16164343,"data":"[  56.82 мин] эпоха 1 шаг 527/1389 loss 0.00417 (среднее за эпоху 0.13720) lr 2.83e-05 grad_norm 0.123 батч 16x103 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3455.520573168,"data":"[  56.94 мин] эпоха 1 шаг 528/1389 loss 0.00845 (среднее за эпоху 0.13696) lr 2.79e-05 grad_norm 0.201 батч 7x521 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3459.779357855,"data":"[  57.01 мин] эпоха 1 шаг 529/1389 loss 0.00329 (среднее за эпоху 0.13671) lr 2.76e-05 grad_norm 0.115 батч 16x142 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3465.411194188,"data":"[  57.10 мин] эпоха 1 шаг 530/1389 loss 0.00653 (среднее за эпоху 0.13646) lr 2.72e-05 grad_norm 0.167 батч 16x192 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3471.754566359,"data":"[  57.21 мин] эпоха 1 шаг 531/1389 loss 0.01920 (среднее за эпоху 0.13624) lr 2.69e-05 grad_norm 0.515 батч 16x216 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3479.662615,"data":"[  57.34 мин] эпоха 1 шаг 532/1389 loss 0.02600 (среднее за эпоху 0.13603) lr 2.65e-05 grad_norm 1.475 батч 9x453 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3483.736483963,"data":"[  57.41 мин] эпоха 1 шаг 533/1389 loss 0.00564 (среднее за эпоху 0.13579) lr 2.61e-05 grad_norm 0.169 батч 16x135 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3491.694835981,"data":"[  57.54 мин] эпоха 1 шаг 534/1389 loss 0.01891 (среднее за эпоху 0.13557) lr 2.58e-05 grad_norm 0.560 батч 6x663 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3498.966910547,"data":"[  57.66 мин] эпоха 1 шаг 535/1389 loss 0.32469 (среднее за эпоху 0.13592) lr 2.54e-05 grad_norm 1.498 батч 9x420 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3506.458723946,"data":"[  57.79 мин] эпоха 1 шаг 536/1389 loss 0.12322 (среднее за эпоху 0.13590) lr 2.51e-05 grad_norm 4.216 батч 7x545 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3513.812686261,"data":"[  57.91 мин] эпоха 1 шаг 537/1389 loss 0.25059 (среднее за эпоху 0.13611) lr 2.47e-05 grad_norm 3.062 батч 7x539 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3518.832033954,"data":"[  57.99 мин] эпоха 1 шаг 538/1389 loss 0.10323 (среднее за эпоху 0.13605) lr 2.44e-05 grad_norm 2.182 батч 16x166 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3523.794680047,"data":"[  58.08 мин] эпоха 1 шаг 539/1389 loss 0.00168 (среднее за эпоху 0.13580) lr 2.40e-05 grad_norm 0.044 батч 16x163 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3528.404712044,"data":"[  58.15 мин] эпоха 1 шаг 540/1389 loss 0.14314 (среднее за эпоху 0.13582) lr 2.37e-05 grad_norm 1.391 батч 16x160 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3533.991341998,"data":"[  58.25 мин] эпоха 1 шаг 541/1389 loss 0.00468 (среднее за эпоху 0.13557) lr 2.33e-05 grad_norm 0.107 батч 16x191 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3538.525889383,"data":"[  58.32 мин] эпоха 1 шаг 542/1389 loss 0.01315 (среднее за эпоху 0.13535) lr 2.30e-05 grad_norm 0.485 батч 16x156 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3544.964127576,"data":"[  58.43 мин] эпоха 1 шаг 543/1389 loss 0.03340 (среднее за эпоху 0.13516) lr 2.26e-05 grad_norm 0.710 батч 16x212 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3549.26454894,"data":"[  58.50 мин] эпоха 1 шаг 544/1389 loss 0.00078 (среднее за эпоху 0.13491) lr 2.23e-05 grad_norm 0.015 батч 16x143 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3556.642341096,"data":"[  58.62 мин] эпоха 1 шаг 545/1389 loss 0.17521 (среднее за эпоху 0.13499) lr 2.19e-05 grad_norm 1.481 батч 13x299 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3560.855984805,"data":"[  58.69 мин] эпоха 1 шаг 546/1389 loss 0.00068 (среднее за эпоху 0.13474) lr 2.16e-05 grad_norm 0.013 батч 16x140 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3563.920987467,"data":"[  58.74 мин] эпоха 1 шаг 547/1389 loss 0.00179 (среднее за эпоху 0.13450) lr 2.12e-05 grad_norm 0.028 батч 16x101 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3572.216315376,"data":"[  58.88 мин] эпоха 1 шаг 548/1389 loss 0.34985 (среднее за эпоху 0.13489) lr 2.08e-05 grad_norm 5.898 батч 6x679 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3575.835694036,"data":"[  58.94 мин] эпоха 1 шаг 549/1389 loss 0.02876 (среднее за эпоху 0.13470) lr 2.05e-05 grad_norm 1.072 батч 16x127 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3585.418045671,"data":"[  59.10 мин] эпоха 1 шаг 550/1389 loss 0.00029 (среднее за эпоху 0.13445) lr 2.01e-05 grad_norm 0.007 батч 3x1026 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3592.41835375,"data":"[  59.22 мин] эпоха 1 шаг 551/1389 loss 0.00751 (среднее за эпоху 0.13422) lr 1.98e-05 grad_norm 0.263 батч 4x826 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3595.796039077,"data":"[  59.28 мин] эпоха 1 шаг 552/1389 loss 0.00108 (среднее за эпоху 0.13398) lr 1.94e-05 grad_norm 0.023 батч 16x113 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3599.76361293,"data":"[  59.34 мин] эпоха 1 шаг 553/1389 loss 0.03618 (среднее за эпоху 0.13380) lr 1.91e-05 grad_norm 0.655 батч 16x129 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3602.998546468,"data":"[  59.40 мин] эпоха 1 шаг 554/1389 loss 0.00143 (среднее за эпоху 0.13357) lr 1.87e-05 grad_norm 0.024 батч 16x107 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3610.461616236,"data":"[  59.52 мин] эпоха 1 шаг 555/1389 loss 0.19560 (среднее за эпоху 0.13368) lr 1.84e-05 grad_norm 2.212 батч 12x328 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3614.044691331,"data":"[  59.58 мин] эпоха 1 шаг 556/1389 loss 0.00101 (среднее за эпоху 0.13344) lr 1.80e-05 grad_norm 0.017 батч 16x125 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3619.519952249,"data":"[  59.67 мин] эпоха 1 шаг 557/1389 loss 0.02119 (среднее за эпоху 0.13324) lr 1.77e-05 grad_norm 0.582 батч 16x186 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3622.89822581,"data":"[  59.73 мин] эпоха 1 шаг 558/1389 loss 0.00084 (среднее за эпоху 0.13300) lr 1.73e-05 grad_norm 0.016 батч 16x115 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3629.125464756,"data":"[  59.83 мин] эпоха 1 шаг 559/1389 loss 0.00172 (среднее за эпоху 0.13277) lr 1.70e-05 grad_norm 0.062 батч 16x204 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3632.757940131,"data":"[  59.89 мин] эпоха 1 шаг 560/1389 loss 0.04032 (среднее за эпоху 0.13260) lr 1.66e-05 grad_norm 0.969 батч 16x127 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3639.176336756,"data":"[  60.00 мин] эпоха 1 шаг 561/1389 loss 0.00499 (среднее за эпоху 0.13237) lr 1.63e-05 grad_norm 0.136 батч 16x219 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3644.606873141,"data":"[  60.09 мин] эпоха 1 шаг 562/1389 loss 0.01468 (среднее за эпоху 0.13216) lr 1.59e-05 grad_norm 0.368 батч 16x180 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3651.839704387,"data":"[  60.21 мин] эпоха 1 шаг 563/1389 loss 0.16049 (среднее за эпоху 0.13221) lr 1.55e-05 grad_norm 7.896 батч 4x882 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3656.368927619,"data":"[  60.29 мин] эпоха 1 шаг 564/1389 loss 0.00112 (среднее за эпоху 0.13198) lr 1.52e-05 grad_norm 0.027 батч 16x155 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3664.061005213,"data":"[  60.41 мин] эпоха 1 шаг 565/1389 loss 0.05530 (среднее за эпоху 0.13185) lr 1.48e-05 grad_norm 1.865 батч 4x905 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3671.612431448,"data":"[  60.54 мин] эпоха 1 шаг 566/1389 loss 0.19451 (среднее за эпоху 0.13196) lr 1.45e-05 grad_norm 3.102 батч 6x639 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3678.742545995,"data":"[  60.66 мин] эпоха 1 шаг 567/1389 loss 0.00251 (среднее за эпоху 0.13173) lr 1.41e-05 grad_norm 0.050 батч 9x412 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3685.916280498,"data":"[  60.78 мин] эпоха 1 шаг 568/1389 loss 0.03407 (среднее за эпоху 0.13156) lr 1.38e-05 grad_norm 1.054 батч 11x344 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3691.367707477,"data":"[  60.87 мин] эпоха 1 шаг 569/1389 loss 0.14147 (среднее за эпоху 0.13157) lr 1.34e-05 grad_norm 1.711 батч 16x181 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3698.558347335,"data":"[  60.99 мин] эпоха 1 шаг 570/1389 loss 0.14553 (среднее за эпоху 0.13160) lr 1.31e-05 grad_norm 2.711 батч 8x456 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3705.383367903,"data":"[  61.10 мин] эпоха 1 шаг 571/1389 loss 0.02654 (среднее за эпоху 0.13141) lr 1.27e-05 grad_norm 1.041 батч 5x686 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3711.794288472,"data":"[  61.21 мин] эпоха 1 шаг 572/1389 loss 0.03779 (среднее за эпоху 0.13125) lr 1.24e-05 grad_norm 0.975 батч 16x210 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3715.067861461,"data":"[  61.26 мин] эпоха 1 шаг 573/1389 loss 0.00165 (среднее за эпоху 0.13102) lr 1.20e-05 grad_norm 0.035 батч 16x110 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3723.000632995,"data":"[  61.40 мин] эпоха 1 шаг 574/1389 loss 0.00173 (среднее за эпоху 0.13080) lr 1.17e-05 grad_norm 0.038 батч 7x577 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3731.534854449,"data":"[  61.54 мин] эпоха 1 шаг 575/1389 loss 0.13292 (среднее за эпоху 0.13080) lr 1.13e-05 grad_norm 2.185 батч 4x1017 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3735.486873617,"data":"[  61.60 мин] эпоха 1 шаг 576/1389 loss 0.00173 (среднее за эпоху 0.13058) lr 1.10e-05 grad_norm 0.034 батч 16x129 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3745.016503822,"data":"[  61.76 мин] эпоха 1 шаг 577/1389 loss 0.00298 (среднее за эпоху 0.13036) lr 1.06e-05 grad_norm 0.209 батч 3x1026 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3749.318457223,"data":"[  61.83 мин] эпоха 1 шаг 578/1389 loss 0.00357 (среднее за эпоху 0.13014) lr 1.02e-05 grad_norm 0.094 батч 16x144 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3754.446450708,"data":"[  61.92 мин] эпоха 1 шаг 579/1389 loss 0.01504 (среднее за эпоху 0.12994) lr 9.89e-06 grad_norm 0.253 батч 16x169 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3762.146722139,"data":"[  62.05 мин] эпоха 1 шаг 580/1389 loss 0.28409 (среднее за эпоху 0.13020) lr 9.54e-06 grad_norm 3.304 батч 8x507 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3769.798302501,"data":"[  62.18 мин] эпоха 1 шаг 581/1389 loss 0.04991 (среднее за эпоху 0.13007) lr 9.19e-06 grad_norm 1.009 батч 10x401 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3772.814547737,"data":"[  62.23 мин] эпоха 1 шаг 582/1389 loss 0.00275 (среднее за эпоху 0.12985) lr 8.83e-06 grad_norm 0.053 батч 16x98 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3779.968778064,"data":"[  62.35 мин] эпоха 1 шаг 583/1389 loss 0.18194 (среднее за эпоху 0.12994) lr 8.48e-06 grad_norm 1.505 батч 10x380 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3787.121328711,"data":"[  62.46 мин] эпоха 1 шаг 584/1389 loss 0.04594 (среднее за эпоху 0.12979) lr 8.13e-06 grad_norm 1.021 батч 16x243 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3790.608380563,"data":"[  62.52 мин] эпоха 1 шаг 585/1389 loss 0.00574 (среднее за эпоху 0.12958) lr 7.77e-06 grad_norm 0.112 батч 16x122 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3794.156272061,"data":"[  62.58 мин] эпоха 1 шаг 586/1389 loss 0.00928 (среднее за эпоху 0.12938) lr 7.42e-06 grad_norm 0.270 батч 16x123 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3799.58791114,"data":"[  62.67 мин] эпоха 1 шаг 587/1389 loss 0.08274 (среднее за эпоху 0.12930) lr 7.07e-06 grad_norm 0.917 батч 16x186 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3804.093709082,"data":"[  62.75 мин] эпоха 1 шаг 588/1389 loss 0.05703 (среднее за эпоху 0.12917) lr 6.71e-06 grad_norm 0.881 батч 16x155 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3808.277933213,"data":"[  62.82 мин] эпоха 1 шаг 589/1389 loss 0.10275 (среднее за эпоху 0.12913) lr 6.36e-06 grad_norm 0.836 батч 16x138 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3812.552250422,"data":"[  62.89 мин] эпоха 1 шаг 590/1389 loss 0.11013 (среднее за эпоху 0.12910) lr 6.01e-06 grad_norm 1.088 батч 16x142 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3820.089291845,"data":"[  63.01 мин] эпоха 1 шаг 591/1389 loss 0.00599 (среднее за эпоху 0.12889) lr 5.65e-06 grad_norm 0.187 батч 9x440 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3823.162084452,"data":"[  63.07 мин] эпоха 1 шаг 592/1389 loss 0.11680 (среднее за эпоху 0.12887) lr 5.30e-06 grad_norm 1.735 батч 16x104 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3830.059722937,"data":"[  63.18 мин] эпоха 1 шаг 593/1389 loss 0.07328 (среднее за эпоху 0.12877) lr 4.95e-06 grad_norm 1.090 батч 16x231 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3837.314253471,"data":"[  63.30 мин] эпоха 1 шаг 594/1389 loss 0.11067 (среднее за эпоху 0.12874) lr 4.59e-06 grad_norm 1.208 батч 8x468 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3844.316978907,"data":"[  63.42 мин] эпоха 1 шаг 595/1389 loss 0.00289 (среднее за эпоху 0.12853) lr 4.24e-06 grad_norm 0.051 батч 16x236 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3848.922873174,"data":"[  63.49 мин] эпоха 1 шаг 596/1389 loss 0.12689 (среднее за эпоху 0.12853) lr 3.89e-06 grad_norm 2.470 батч 16x159 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3858.550516745,"data":"[  63.65 мин] эпоха 1 шаг 597/1389 loss 0.08782 (среднее за эпоху 0.12846) lr 3.53e-06 grad_norm 4.061 батч 3x1026 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3865.887588282,"data":"[  63.78 мин] эпоха 1 шаг 598/1389 loss 0.06927 (среднее за эпоху 0.12836) lr 3.18e-06 grad_norm 1.587 батч 11x353 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3872.167257401,"data":"[  63.88 мин] эпоха 1 шаг 599/1389 loss 0.00565 (среднее за эпоху 0.12816) lr 2.83e-06 grad_norm 0.109 батч 16x213 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3875.264245166,"data":"[  63.93 мин] эпоха 1 шаг 600/1389 loss 0.00154 (среднее за эпоху 0.12795) lr 2.47e-06 grad_norm 0.025 батч 16x103 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3879.85157336,"data":"[  64.01 мин] эпоха 1 шаг 601/1389 loss 0.03765 (среднее за эпоху 0.12780) lr 2.12e-06 grad_norm 0.901 батч 16x158 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3887.038840038,"data":"[  64.13 мин] эпоха 1 шаг 602/1389 loss 0.03766 (среднее за эпоху 0.12765) lr 1.77e-06 grad_norm 1.236 батч 10x384 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3894.217244493,"data":"[  64.25 мин] эпоха 1 шаг 603/1389 loss 0.03455 (среднее за эпоху 0.12749) lr 1.41e-06 grad_norm 1.445 батч 9x411 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3898.720626245,"data":"[  64.32 мин] эпоха 1 шаг 604/1389 loss 0.00749 (среднее за эпоху 0.12729) lr 1.06e-06 grad_norm 0.245 батч 16x156 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3902.993898743,"data":"[  64.40 мин] эпоха 1 шаг 605/1389 loss 0.02971 (среднее за эпоху 0.12713) lr 7.07e-07 grad_norm 0.779 батч 16x141 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3908.434402817,"data":"[  64.49 мин] эпоха 1 шаг 606/1389 loss 0.05296 (среднее за эпоху 0.12701) lr 3.53e-07 grad_norm 0.667 батч 16x184 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":3913.677649462,"data":"[  64.57 мин] эпоха 1 шаг 607/1389 loss 0.12158 (среднее за эпоху 0.12700) lr 0.00e+00 grad_norm 2.535 батч 16x175 память 11.8G/0.0G\n"}
+,{"stream_name":"stdout","time":4173.994969296,"data":"[  68.91 мин] генерация dev-подвыборка: 48/300\n"}
+,{"stream_name":"stdout","time":4219.022587409,"data":"[  69.66 мин] генерация dev-подвыборка: готово, ответы: {'none': 197, 'ok': 103}\n"}
+,{"stream_name":"stdout","time":4219.479431457,"data":"[  69.67 мин] --- оценка на dev, шаг 607: loss 0.03987, макро-F1 0.9208\n"}
+,{"stream_name":"stdout","time":4219.479464575,"data":" vertical  P  T  C     F1\n"}
+,{"stream_name":"stdout","time":4219.479488461,"data":"    Goods 27 26 24 0.9057\n"}
+,{"stream_name":"stdout","time":4219.479493133,"data":"   Realty 22 22 20 0.9091\n"}
+,{"stream_name":"stdout","time":4219.479497144,"data":" Services  5  6  5 0.9091\n"}
+,{"stream_name":"stdout","time":4219.479501246,"data":"Transport 49 49 47 0.9592\n"}
+,{"stream_name":"stdout","time":4219.635665383,"data":"[  69.67 мин] --- новый лучший dev F1 0.9208, веса сохранены\n"}
+,{"stream_name":"stdout","time":4219.636402427,"data":"[  69.67 мин] план выполнен: 607 шагов\n"}
+,{"stream_name":"stdout","time":4219.639643048,"data":"[  69.67 мин] эпоха 1 закончена, средний loss 0.12700\n"}
+,{"stream_name":"stdout","time":4219.751075593,"data":"[  69.68 мин] загружены лучшие веса, dev F1 0.9208\n"}
+,{"stream_name":"stdout","time":4224.521625398,"data":"[  69.75 мин] генерация dev: 48/1984\n"}
+,{"stream_name":"stdout","time":4317.390507674,"data":"[  71.30 мин] генерация dev: 1008/1984\n"}
+,{"stream_name":"stdout","time":4427.608846311,"data":"[  73.14 мин] генерация dev: 1703/1984\n"}
+,{"stream_name":"stdout","time":4533.77998314,"data":"[  74.91 мин] генерация dev: 1984/1984\n"}
+,{"stream_name":"stdout","time":4533.781011523,"data":"[  74.91 мин] генерация dev: готово, ответы: {'none': 1306, 'ok': 677, 'not_in_buyer_text': 1}\n"}
+,{"stream_name":"stdout","time":4534.680387259,"data":"[  74.92 мин] порог по dev: 0.0002, макро-F1 на dev 0.8997\n"}
+,{"stream_name":"stdout","time":4534.680448108,"data":" vertical   P   T   C     F1\n"}
+,{"stream_name":"stdout","time":4534.68045761,"data":"    Goods 189 191 176 0.9263\n"}
+,{"stream_name":"stdout","time":4534.680462985,"data":"   Realty 137 133 125 0.9259\n"}
+,{"stream_name":"stdout","time":4534.680467727,"data":" Services  52  55  43 0.8037\n"}
+,{"stream_name":"stdout","time":4534.680472438,"data":"Transport 299 295 280 0.9428\n"}
+,{"stream_name":"stdout","time":4539.543869876,"data":"[  75.01 мин] генерация val: 48/3612\n"}
+,{"stream_name":"stdout","time":4622.19079948,"data":"[  76.38 мин] генерация val: 1008/3612\n"}
+,{"stream_name":"stdout","time":4722.737239115,"data":"[  78.06 мин] генерация val: 1968/3612\n"}
+,{"stream_name":"stdout","time":4834.749175325,"data":"[  79.92 мин] генерация val: 2771/3612\n"}
+,{"stream_name":"stdout","time":4942.221764076,"data":"[  81.72 мин] генерация val: 3274/3612\n"}
+,{"stream_name":"stdout","time":5045.279433076,"data":"[  83.43 мин] генерация val: 3550/3612\n"}
+,{"stream_name":"stdout","time":5092.274262541,"data":"[  84.22 мин] генерация val: готово, ответы: {'ok': 1270, 'none': 2340, 'not_in_buyer_text': 2}\n"}
+,{"stream_name":"stdout","time":5092.275534585,"data":"[  84.22 мин] ======================================================================\n"}
+,{"stream_name":"stdout","time":5092.276625432,"data":"[  84.22 мин] ИТОГ: макро-F1 на VAL = 0.9009 (порог 0.0002, выбран на dev)\n"}
+,{"stream_name":"stdout","time":5092.276645659,"data":" vertical   P   T   C     F1\n"}
+,{"stream_name":"stdout","time":5092.276653073,"data":"    Goods 318 314 297 0.9399\n"}
+,{"stream_name":"stdout","time":5092.276658337,"data":"   Realty 154 155 141 0.9126\n"}
+,{"stream_name":"stdout","time":5092.276663954,"data":" Services  42  45  35 0.8046\n"}
+,{"stream_name":"stdout","time":5092.276668996,"data":"Transport 756 742 709 0.9466\n"}
+,{"stream_name":"stdout","time":5092.277641804,"data":"[  84.22 мин] ======================================================================\n"}
+,{"stream_name":"stdout","time":5097.005510409,"data":"[  84.30 мин] генерация test: 48/3349\n"}
+,{"stream_name":"stdout","time":5179.97855308,"data":"[  85.68 мин] генерация test: 1008/3349\n"}
+,{"stream_name":"stdout","time":5283.996870746,"data":"[  87.41 мин] генерация test: 1966/3349\n"}
+,{"stream_name":"stdout","time":5395.226362393,"data":"[  89.27 мин] генерация test: 2704/3349\n"}
+,{"stream_name":"stdout","time":5503.515265816,"data":"[  91.07 мин] генерация test: 3145/3349\n"}
+,{"stream_name":"stdout","time":5608.536968172,"data":"[  92.82 мин] генерация test: готово, ответы: {'none': 2140, 'ok': 1208, 'not_in_buyer_text': 1}\n"}
+,{"stream_name":"stdout","time":5608.540380166,"data":"[  92.82 мин] answer.csv: 3349 строк, из них с ценой 1208\n"}
+,{"stream_name":"stderr","time":5609.951714663,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/config.json\n"}
+,{"stream_name":"stderr","time":5609.95174792,"data":"\n"}
+,{"stream_name":"stderr","time":5609.951754491,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/config.json\n"}
+,{"stream_name":"stderr","time":5609.952831679,"data":"[transformers] Model config Qwen3Config {\n"}
+,{"stream_name":"stderr","time":5609.952859013,"data":"  \"architectures\": [\n"}
+,{"stream_name":"stderr","time":5609.952865517,"data":"    \"Qwen3ForCausalLM\"\n"}
+,{"stream_name":"stderr","time":5609.952870779,"data":"  ],\n"}
+,{"stream_name":"stderr","time":5609.952875853,"data":"  \"attention_bias\": false,\n"}
+,{"stream_name":"stderr","time":5609.952881843,"data":"  \"attention_dropout\": 0.0,\n"}
+,{"stream_name":"stderr","time":5609.952887158,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":5609.952912142,"data":"  \"dtype\": \"bfloat16\",\n"}
+,{"stream_name":"stderr","time":5609.95291973,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":5609.952927062,"data":"  \"head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":5609.9529325,"data":"  \"hidden_act\": \"silu\",\n"}
+,{"stream_name":"stderr","time":5609.952938223,"data":"  \"hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":5609.95294309,"data":"  \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":5609.952947948,"data":"  \"intermediate_size\": 9728,\n"}
+,{"stream_name":"stderr","time":5609.95295275,"data":"  \"layer_types\": [\n"}
+,{"stream_name":"stderr","time":5609.952959026,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.952964924,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.95297063,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.952976196,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.952980804,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.952985521,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.952990168,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.952995115,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953000327,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953005037,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953009908,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953028311,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953033664,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953038742,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953043173,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953064482,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953068444,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.95307249,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953076731,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953080966,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953085333,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.95308962,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953093726,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953112906,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953118097,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953122599,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953132385,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953136928,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953141565,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953145342,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953148613,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953152879,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.95317917,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953193596,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953198229,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953202652,"data":"    \"full_attention\"\n"}
+,{"stream_name":"stderr","time":5609.953206964,"data":"  ],\n"}
+,{"stream_name":"stderr","time":5609.953225724,"data":"  \"max_position_embeddings\": 32768,\n"}
+,{"stream_name":"stderr","time":5609.953229676,"data":"  \"max_window_layers\": 36,\n"}
+,{"stream_name":"stderr","time":5609.95323328,"data":"  \"model_type\": \"qwen3\",\n"}
+,{"stream_name":"stderr","time":5609.953237616,"data":"  \"num_attention_heads\": 32,\n"}
+,{"stream_name":"stderr","time":5609.953242387,"data":"  \"num_hidden_layers\": 36,\n"}
+,{"stream_name":"stderr","time":5609.953246953,"data":"  \"num_key_value_heads\": 8,\n"}
+,{"stream_name":"stderr","time":5609.953251391,"data":"  \"pad_token_id\": null,\n"}
+,{"stream_name":"stderr","time":5609.953255361,"data":"  \"rms_norm_eps\": 1e-06,\n"}
+,{"stream_name":"stderr","time":5609.953259724,"data":"  \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":5609.95326369,"data":"    \"rope_theta\": 1000000,\n"}
+,{"stream_name":"stderr","time":5609.953290126,"data":"    \"rope_type\": \"default\"\n"}
+,{"stream_name":"stderr","time":5609.953309062,"data":"  },\n"}
+,{"stream_name":"stderr","time":5609.953313801,"data":"  \"sliding_window\": null,\n"}
+,{"stream_name":"stderr","time":5609.953318157,"data":"  \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":5609.953322674,"data":"  \"transformers_version\": \"5.20.2\",\n"}
+,{"stream_name":"stderr","time":5609.953326821,"data":"  \"use_cache\": true,\n"}
+,{"stream_name":"stderr","time":5609.953330728,"data":"  \"use_sliding_window\": false,\n"}
+,{"stream_name":"stderr","time":5609.953342576,"data":"  \"vocab_size\": 151936\n"}
+,{"stream_name":"stderr","time":5609.953347409,"data":"}\n"}
+,{"stream_name":"stderr","time":5609.953351144,"data":"\n"}
+,{"stream_name":"stderr","time":5609.953378442,"data":"\n"}
+,{"stream_name":"stderr","time":5609.953383553,"data":"[transformers] Model config Qwen3Config {\n"}
+,{"stream_name":"stderr","time":5609.953387771,"data":"  \"architectures\": [\n"}
+,{"stream_name":"stderr","time":5609.953392484,"data":"    \"Qwen3ForCausalLM\"\n"}
+,{"stream_name":"stderr","time":5609.95339703,"data":"  ],\n"}
+,{"stream_name":"stderr","time":5609.953401027,"data":"  \"attention_bias\": false,\n"}
+,{"stream_name":"stderr","time":5609.953405273,"data":"  \"attention_dropout\": 0.0,\n"}
+,{"stream_name":"stderr","time":5609.953409728,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":5609.953413882,"data":"  \"dtype\": \"bfloat16\",\n"}
+,{"stream_name":"stderr","time":5609.953418648,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":5609.953422969,"data":"  \"head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":5609.953448253,"data":"  \"hidden_act\": \"silu\",\n"}
+,{"stream_name":"stderr","time":5609.953453285,"data":"  \"hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":5609.953457456,"data":"  \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":5609.953461466,"data":"  \"intermediate_size\": 9728,\n"}
+,{"stream_name":"stderr","time":5609.953466032,"data":"  \"layer_types\": [\n"}
+,{"stream_name":"stderr","time":5609.953470494,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953474876,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953481719,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953486386,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953506986,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953526591,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.9535316,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953535615,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953540115,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953544644,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.9535492,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953553725,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953557713,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953561865,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953565907,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953570356,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953599055,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953603423,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953607726,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953611897,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953616564,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953621038,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.95362501,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953629299,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953633507,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953660574,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953678732,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953684001,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953695566,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953700564,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953704925,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953709318,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953713404,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953717957,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953722301,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":5609.953757539,"data":"    \"full_attention\"\n"}
+,{"stream_name":"stderr","time":5609.953764512,"data":"  ],\n"}
+,{"stream_name":"stderr","time":5609.95376886,"data":"  \"max_position_embeddings\": 32768,\n"}
+,{"stream_name":"stderr","time":5609.953773188,"data":"  \"max_window_layers\": 36,\n"}
+,{"stream_name":"stderr","time":5609.95377788,"data":"  \"model_type\": \"qwen3\",\n"}
+,{"stream_name":"stderr","time":5609.953782406,"data":"  \"num_attention_heads\": 32,\n"}
+,{"stream_name":"stderr","time":5609.95378662,"data":"  \"num_hidden_layers\": 36,\n"}
+,{"stream_name":"stderr","time":5609.95379128,"data":"  \"num_key_value_heads\": 8,\n"}
+,{"stream_name":"stderr","time":5609.953795872,"data":"  \"pad_token_id\": null,\n"}
+,{"stream_name":"stderr","time":5609.953826899,"data":"  \"rms_norm_eps\": 1e-06,\n"}
+,{"stream_name":"stderr","time":5609.95383296,"data":"  \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":5609.953837707,"data":"    \"rope_theta\": 1000000,\n"}
+,{"stream_name":"stderr","time":5609.953841856,"data":"    \"rope_type\": \"default\"\n"}
+,{"stream_name":"stderr","time":5609.953845812,"data":"  },\n"}
+,{"stream_name":"stderr","time":5609.953849463,"data":"  \"sliding_window\": null,\n"}
+,{"stream_name":"stderr","time":5609.953853313,"data":"  \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":5609.953857154,"data":"  \"transformers_version\": \"5.20.2\",\n"}
+,{"stream_name":"stderr","time":5609.95386119,"data":"  \"use_cache\": true,\n"}
+,{"stream_name":"stderr","time":5609.953864973,"data":"  \"use_sliding_window\": false,\n"}
+,{"stream_name":"stderr","time":5609.95386879,"data":"  \"vocab_size\": 151936\n"}
+,{"stream_name":"stderr","time":5609.953872573,"data":"}\n"}
+,{"stream_name":"stderr","time":5609.9538763,"data":"\n"}
+,{"stream_name":"stderr","time":5610.120286718,"data":"[transformers] chat template saved in /kaggle/working/model/chat_template.jinja\n"}
+,{"stream_name":"stderr","time":5610.120358531,"data":"\n"}
+,{"stream_name":"stderr","time":5610.120365078,"data":"[transformers] chat template saved in /kaggle/working/model/chat_template.jinja\n"}
+,{"stream_name":"stderr","time":5610.120369758,"data":"[transformers] tokenizer config file saved in /kaggle/working/model/tokenizer_config.json\n"}
+,{"stream_name":"stderr","time":5610.120373747,"data":"\n"}
+,{"stream_name":"stderr","time":5610.120377428,"data":"[transformers] tokenizer config file saved in /kaggle/working/model/tokenizer_config.json\n"}
+,{"stream_name":"stdout","time":5610.226549088,"data":"[  92.85 мин] сохранено в /kaggle/working : ['__notebook__.ipynb', 'answer.csv', 'log_history.json', 'loss_curve.png', 'metrics.json', 'model', 'requirements.txt', 'train_log.txt', 'val_predictions.csv']\n"}
+,{"stream_name":"stdout","time":5610.227599097,"data":"[  92.85 мин] готово, макро-F1 на val: 0.9009\n"}
+,{"stream_name":"stderr","time":5616.91058605,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5616.910629264,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5617.076979675,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5617.077017947,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5617.89775069,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":5618.101939759,"data":"[NbConvertApp] Writing 426807 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":5620.887436221,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5621.674770119,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":5621.674800499,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":5621.675327091,"data":"[NbConvertApp] Writing 671363 bytes to __results__.html\n"}
+]

@@ -1,0 +1,86 @@
+{
+  "model": "ai-forever/ruRoberta-large",
+  "threshold": 0.6962955760955809,
+  "dev_macro_f1": 0.88545,
+  "val_macro_f1": 0.888125,
+  "val_by_vertical": [
+    {
+      "vertical": "Goods",
+      "P": 315,
+      "T": 314,
+      "C": 290,
+      "F1": 0.9221
+    },
+    {
+      "vertical": "Realty",
+      "P": 155,
+      "T": 155,
+      "C": 142,
+      "F1": 0.9161
+    },
+    {
+      "vertical": "Services",
+      "P": 43,
+      "T": 45,
+      "C": 34,
+      "F1": 0.7727
+    },
+    {
+      "vertical": "Transport",
+      "P": 747,
+      "T": 742,
+      "C": 701,
+      "F1": 0.9416
+    }
+  ],
+  "dev_by_vertical": [
+    {
+      "vertical": "Goods",
+      "P": 188,
+      "T": 191,
+      "C": 172,
+      "F1": 0.9077
+    },
+    {
+      "vertical": "Realty",
+      "P": 135,
+      "T": 133,
+      "C": 117,
+      "F1": 0.8731
+    },
+    {
+      "vertical": "Services",
+      "P": 51,
+      "T": 55,
+      "C": 43,
+      "F1": 0.8113
+    },
+    {
+      "vertical": "Transport",
+      "P": 301,
+      "T": 295,
+      "C": 283,
+      "F1": 0.9497
+    }
+  ],
+  "config": {
+    "model_name": "ai-forever/ruRoberta-large",
+    "max_len": 512,
+    "strict_cleanup": false,
+    "stride": 128,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "epochs": 3,
+    "max_tokens": 8192,
+    "max_batch": 32,
+    "max_grad_norm": 1.0,
+    "evals_per_epoch": 2,
+    "patience": 3,
+    "train_time_limit_min": 90,
+    "dev_share": 0.1,
+    "seed": 42,
+    "smoke": false,
+    "smoke_rows": 120
+  }
+}

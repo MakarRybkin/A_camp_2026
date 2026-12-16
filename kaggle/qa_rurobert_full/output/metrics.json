@@ -1,0 +1,31 @@
+{
+  "model": "ai-forever/ruRoberta-large",
+  "mode": "train + val, без валидации",
+  "threshold": 8.719726562500032,
+  "train_dialogs": 23458,
+  "config": {
+    "model_name": "ai-forever/ruRoberta-large",
+    "question": "Какую максимальную цену покупатель готов заплатить?",
+    "max_len": 512,
+    "stride": 128,
+    "max_answer_tokens": 30,
+    "strict_cleanup": false,
+    "top_k": 20,
+    "lr": 1.5e-05,
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "epochs": 3,
+    "max_tokens": 8192,
+    "max_batch": 32,
+    "max_grad_norm": 1.0,
+    "evals_per_epoch": 0,
+    "patience": 3,
+    "train_time_limit_min": 90,
+    "dev_share": 0.1,
+    "seed": 42,
+    "full_data": true,
+    "fixed_threshold": 8.719726562500032,
+    "smoke": false,
+    "smoke_rows": 120
+  }
+}

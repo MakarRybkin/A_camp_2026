@@ -1,0 +1,95 @@
+{
+  "model": "Qwen/Qwen3-4B-Base",
+  "threshold": 0.00015461444854736328,
+  "dev_macro_f1": 0.899675,
+  "val_macro_f1": 0.900925,
+  "val_by_vertical": [
+    {
+      "vertical": "Goods",
+      "P": 318,
+      "T": 314,
+      "C": 297,
+      "F1": 0.9399
+    },
+    {
+      "vertical": "Realty",
+      "P": 154,
+      "T": 155,
+      "C": 141,
+      "F1": 0.9126
+    },
+    {
+      "vertical": "Services",
+      "P": 42,
+      "T": 45,
+      "C": 35,
+      "F1": 0.8046
+    },
+    {
+      "vertical": "Transport",
+      "P": 756,
+      "T": 742,
+      "C": 709,
+      "F1": 0.9466
+    }
+  ],
+  "dev_by_vertical": [
+    {
+      "vertical": "Goods",
+      "P": 189,
+      "T": 191,
+      "C": 176,
+      "F1": 0.9263
+    },
+    {
+      "vertical": "Realty",
+      "P": 137,
+      "T": 133,
+      "C": 125,
+      "F1": 0.9259
+    },
+    {
+      "vertical": "Services",
+      "P": 52,
+      "T": 55,
+      "C": 43,
+      "F1": 0.8037
+    },
+    {
+      "vertical": "Transport",
+      "P": 299,
+      "T": 295,
+      "C": 280,
+      "F1": 0.9428
+    }
+  ],
+  "config": {
+    "model_name": "Qwen/Qwen3-4B-Base",
+    "max_prompt_tokens": 1024,
+    "max_answer_tokens": 16,
+    "lora_r": 32,
+    "lora_alpha": 16,
+    "lora_dropout": 0.05,
+    "use_rslora": true,
+    "lr": 0.0002,
+    "weight_decay": 0.0,
+    "warmup": 0.03,
+    "epochs": 1,
+    "max_tokens": 4096,
+    "max_batch": 16,
+    "max_grad_norm": 1.0,
+    "evals_per_epoch": 2,
+    "patience": 3,
+    "dev_eval_rows": 300,
+    "gen_batch": 48,
+    "gen_max_tokens": 8192,
+    "train_time_limit_min": 70,
+    "plan_after_steps": 20,
+    "plan_safety": 0.85,
+    "dev_share": 0.1,
+    "seed": 42,
+    "smoke": false,
+    "smoke_rows": 120,
+    "strict_cleanup": false
+  }
+}

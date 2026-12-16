@@ -1,0 +1,60 @@
+{
+  "model": "FacebookAI/xlm-roberta-large",
+  "mode": "train + val, dev 10% для ранней остановки и порога",
+  "threshold": -3.059082031249989,
+  "dev_macro_f1": 0.913325,
+  "dev_by_vertical": [
+    {
+      "vertical": "Goods",
+      "P": 231,
+      "T": 223,
+      "C": 210,
+      "F1": 0.9251
+    },
+    {
+      "vertical": "Realty",
+      "P": 152,
+      "T": 149,
+      "C": 142,
+      "F1": 0.9435
+    },
+    {
+      "vertical": "Services",
+      "P": 65,
+      "T": 60,
+      "C": 53,
+      "F1": 0.848
+    },
+    {
+      "vertical": "Transport",
+      "P": 374,
+      "T": 369,
+      "C": 348,
+      "F1": 0.9367
+    }
+  ],
+  "config": {
+    "model_name": "FacebookAI/xlm-roberta-large",
+    "question": "Какую максимальную цену покупатель готов заплатить?",
+    "max_len": 512,
+    "stride": 128,
+    "max_answer_tokens": 30,
+    "strict_cleanup": true,
+    "top_k": 20,
+    "lr": 1.5e-05,
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "epochs": 3,
+    "max_tokens": 8192,
+    "max_batch": 32,
+    "max_grad_norm": 1.0,
+    "evals_per_epoch": 2,
+    "patience": 3,
+    "train_time_limit_min": 90,
+    "dev_share": 0.1,
+    "seed": 42,
+    "train_plus_val": true,
+    "smoke": false,
+    "smoke_rows": 120
+  }
+}

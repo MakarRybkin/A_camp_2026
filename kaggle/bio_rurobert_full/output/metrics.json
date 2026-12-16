@@ -1,0 +1,28 @@
+{
+  "model": "ai-forever/ruRoberta-large",
+  "mode": "train + val, без валидации",
+  "threshold": 0.6962955760955809,
+  "train_dialogs": 23458,
+  "config": {
+    "model_name": "ai-forever/ruRoberta-large",
+    "max_len": 512,
+    "strict_cleanup": false,
+    "stride": 128,
+    "lr": 2e-05,
+    "weight_decay": 0.01,
+    "warmup": 0.1,
+    "epochs": 3,
+    "max_tokens": 8192,
+    "max_batch": 32,
+    "max_grad_norm": 1.0,
+    "evals_per_epoch": 0,
+    "patience": 3,
+    "train_time_limit_min": 90,
+    "dev_share": 0.1,
+    "seed": 42,
+    "full_data": true,
+    "fixed_threshold": 0.6962955760955809,
+    "smoke": false,
+    "smoke_rows": 120
+  }
+}

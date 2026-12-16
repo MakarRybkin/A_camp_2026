@@ -1,0 +1,631 @@
+[{"stream_name":"stderr","time":6.59338589,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.593444079,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.593450418,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.59345407,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.151769726,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.151802506,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.151805846,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.151808745,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":32.828018072,"data":"[   0.00 мин] ON_KAGGLE: True | python 3.13.16 | torch 2.11.0+cu130 | transformers 5.20.2\n"}
+,{"stream_name":"stdout","time":32.833838099,"data":"[   0.00 мин] GPU 0: Tesla T4, 14.6 GB\n"}
+,{"stream_name":"stdout","time":32.834764148,"data":"[   0.00 мин] GPU 1: Tesla T4, 14.6 GB\n"}
+,{"stream_name":"stdout","time":32.876723233,"data":"[   0.01 мин] requirements.txt:\n"}
+,{"stream_name":"stdout","time":32.8767438,"data":"# Python 3.13.16; среда, где обучалась модель: Kaggle, Tesla T4, Tesla T4\n"}
+,{"stream_name":"stdout","time":32.876748678,"data":"--extra-index-url https://download.pytorch.org/whl/cu130\n"}
+,{"stream_name":"stdout","time":32.876752233,"data":"torch==2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":32.876755481000004,"data":"transformers==5.20.2\n"}
+,{"stream_name":"stdout","time":32.876758861,"data":"tokenizers==0.23.3\n"}
+,{"stream_name":"stdout","time":32.876788265,"data":"safetensors==0.8.0\n"}
+,{"stream_name":"stdout","time":32.876792551,"data":"huggingface-hub==1.33.0\n"}
+,{"stream_name":"stdout","time":32.876795605,"data":"peft==0.21.2\n"}
+,{"stream_name":"stdout","time":32.876798775,"data":"numpy==2.1.3\n"}
+,{"stream_name":"stdout","time":32.87680177,"data":"pandas==2.3.3\n"}
+,{"stream_name":"stdout","time":32.876805065,"data":"matplotlib==3.10.0\n"}
+,{"stream_name":"stdout","time":32.876808162,"data":"sentencepiece==0.2.2\n"}
+,{"stream_name":"stdout","time":32.876811777,"data":"protobuf==7.36.2\n"}
+,{"stream_name":"stdout","time":32.87681492,"data":"ipykernel==6.17.1\n"}
+,{"stream_name":"stdout","time":32.901469618,"data":"[   0.01 мин] CFG: {\"model_name\": \"Qwen/Qwen3.5-4B\", \"max_prompt_tokens\": 1024, \"max_answer_tokens\": 16, \"lora_r\": 32, \"lora_alpha\": 16, \"lora_dropout\": 0.05, \"use_rslora\": true, \"lr\": 0.0002, \"weight_decay\": 0.0, \"warmup\": 0.03, \"epochs\": 1, \"max_tokens\": 4096, \"max_batch\": 16, \"max_grad_norm\": 1.0, \"evals_per_epoch\": 2, \"patience\": 3, \"dev_eval_rows\": 300, \"gen_batch\": 48, \"train_time_limit_min\": 70, \"plan_after_steps\": 20, \"plan_safety\": 0.85, \"dev_share\": 0.1, \"seed\": 42, \"smoke\": false, \"smoke_rows\": 120, \"strict_cleanup\": false}\n"}
+,{"stream_name":"stdout","time":35.02582639,"data":"[   0.04 мин] train: 17862 диалогов, с ценой 6077\n"}
+,{"stream_name":"stdout","time":35.026802178,"data":"[   0.04 мин] dev: 1984 диалогов, с ценой 674\n"}
+,{"stream_name":"stdout","time":35.027669678,"data":"[   0.04 мин] val: 3612 диалогов, с ценой 1256\n"}
+,{"stream_name":"stdout","time":35.028615034,"data":"[   0.04 мин] test: 3349 диалогов, с ценой 0\n"}
+,{"stream_name":"stdout","time":35.036105191,"data":"[   0.04 мин] диалогов с ценой, где target не нашёлся у покупателя (должно быть 0): 0\n"}
+,{"stream_name":"stdout","time":35.037174827,"data":"[   0.04 мин] пример текста диалога:\n"}
+,{"stream_name":"stdout","time":35.037205712,"data":"Покупатель: Добрый день,\u003cPERSON_NAME-#0\u003e!)\n"}
+,{"stream_name":"stdout","time":35.037213196,"data":"За 500 отдадите?\n"}
+,{"stream_name":"stdout","time":35.037218108,"data":"Продавец: Добрый день! 1000 отличная цена\n"}
+,{"stream_name":"stderr","time":35.491656296,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":35.491694133,"data":"\n"}
+,{"stream_name":"stderr","time":35.491697624,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":35.532505848,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/config.json\n"}
+,{"stream_name":"stderr","time":35.53253401,"data":"\n"}
+,{"stream_name":"stderr","time":35.532537665,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/config.json\n"}
+,{"stream_name":"stderr","time":35.54402488,"data":"[transformers] Model config Qwen3_5Config {\n"}
+,{"stream_name":"stderr","time":35.544043191,"data":"  \"architectures\": [\n"}
+,{"stream_name":"stderr","time":35.544047813,"data":"    \"Qwen3_5ForConditionalGeneration\"\n"}
+,{"stream_name":"stderr","time":35.544051848,"data":"  ],\n"}
+,{"stream_name":"stderr","time":35.544055561,"data":"  \"image_token_id\": 248056,\n"}
+,{"stream_name":"stderr","time":35.544059372,"data":"  \"model_type\": \"qwen3_5\",\n"}
+,{"stream_name":"stderr","time":35.544079137,"data":"  \"text_config\": {\n"}
+,{"stream_name":"stderr","time":35.544082863,"data":"    \"attention_bias\": false,\n"}
+,{"stream_name":"stderr","time":35.544086402,"data":"    \"attention_dropout\": 0.0,\n"}
+,{"stream_name":"stderr","time":35.544090328,"data":"    \"attn_output_gate\": true,\n"}
+,{"stream_name":"stderr","time":35.544096536,"data":"    \"bos_token_id\": null,\n"}
+,{"stream_name":"stderr","time":35.544100755,"data":"    \"dtype\": \"bfloat16\",\n"}
+,{"stream_name":"stderr","time":35.544105144,"data":"    \"eos_token_id\": 248044,\n"}
+,{"stream_name":"stderr","time":35.544109523,"data":"    \"full_attention_interval\": 4,\n"}
+,{"stream_name":"stderr","time":35.544113237,"data":"    \"head_dim\": 256,\n"}
+,{"stream_name":"stderr","time":35.544116817,"data":"    \"hidden_act\": \"silu\",\n"}
+,{"stream_name":"stderr","time":35.544120434,"data":"    \"hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":35.544124303,"data":"    \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":35.544128043,"data":"    \"intermediate_size\": 9216,\n"}
+,{"stream_name":"stderr","time":35.544132057,"data":"    \"layer_types\": [\n"}
+,{"stream_name":"stderr","time":35.544135721,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544139359,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544143215,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544155693,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":35.544159628,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544163193,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544166483,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544169984,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":35.544173399,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544177134,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544180856,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.54418443,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":35.544188108,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544191769,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544195415,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544198983,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":35.544202753,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544206728,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544210311,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544213927,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":35.544217619,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544221342,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544225118,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544228628,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":35.544232114,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544235701,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544239587,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544243217,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":35.544246824,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544250219,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544253809,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544257379,"data":"      \"full_attention\"\n"}
+,{"stream_name":"stderr","time":35.544261109,"data":"    ],\n"}
+,{"stream_name":"stderr","time":35.544264811,"data":"    \"linear_conv_kernel_dim\": 4,\n"}
+,{"stream_name":"stderr","time":35.544268362,"data":"    \"linear_key_head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":35.544271879,"data":"    \"linear_num_key_heads\": 16,\n"}
+,{"stream_name":"stderr","time":35.544276688,"data":"    \"linear_num_value_heads\": 32,\n"}
+,{"stream_name":"stderr","time":35.544280334,"data":"    \"linear_value_head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":35.544286679,"data":"    \"mamba_ssm_dtype\": \"float32\",\n"}
+,{"stream_name":"stderr","time":35.544290411,"data":"    \"max_position_embeddings\": 262144,\n"}
+,{"stream_name":"stderr","time":35.544294046,"data":"    \"mlp_only_layers\": [],\n"}
+,{"stream_name":"stderr","time":35.544297749,"data":"    \"model_type\": \"qwen3_5_text\",\n"}
+,{"stream_name":"stderr","time":35.544302002,"data":"    \"mtp_num_hidden_layers\": 1,\n"}
+,{"stream_name":"stderr","time":35.544305644,"data":"    \"mtp_use_dedicated_embeddings\": false,\n"}
+,{"stream_name":"stderr","time":35.544314987999996,"data":"    \"num_attention_heads\": 16,\n"}
+,{"stream_name":"stderr","time":35.544318817,"data":"    \"num_hidden_layers\": 32,\n"}
+,{"stream_name":"stderr","time":35.544322258,"data":"    \"num_key_value_heads\": 4,\n"}
+,{"stream_name":"stderr","time":35.544325883,"data":"    \"pad_token_id\": null,\n"}
+,{"stream_name":"stderr","time":35.544329446,"data":"    \"rms_norm_eps\": 1e-06,\n"}
+,{"stream_name":"stderr","time":35.544333377,"data":"    \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":35.544337533,"data":"      \"mrope_interleaved\": true,\n"}
+,{"stream_name":"stderr","time":35.544341148,"data":"      \"mrope_section\": [\n"}
+,{"stream_name":"stderr","time":35.544344859,"data":"        11,\n"}
+,{"stream_name":"stderr","time":35.544348497,"data":"        11,\n"}
+,{"stream_name":"stderr","time":35.544352133,"data":"        10\n"}
+,{"stream_name":"stderr","time":35.544355675,"data":"      ],\n"}
+,{"stream_name":"stderr","time":35.544359344,"data":"      \"partial_rotary_factor\": 0.25,\n"}
+,{"stream_name":"stderr","time":35.544365291,"data":"      \"rope_theta\": 10000000,\n"}
+,{"stream_name":"stderr","time":35.544369056,"data":"      \"rope_type\": \"default\"\n"}
+,{"stream_name":"stderr","time":35.544372705,"data":"    },\n"}
+,{"stream_name":"stderr","time":35.544376317,"data":"    \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":35.544379971,"data":"    \"use_cache\": true,\n"}
+,{"stream_name":"stderr","time":35.544383459,"data":"    \"vocab_size\": 248320\n"}
+,{"stream_name":"stderr","time":35.544387012,"data":"  },\n"}
+,{"stream_name":"stderr","time":35.544390436,"data":"  \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":35.544394152,"data":"  \"transformers_version\": \"5.20.2\",\n"}
+,{"stream_name":"stderr","time":35.544397683,"data":"  \"video_token_id\": 248057,\n"}
+,{"stream_name":"stderr","time":35.544401551,"data":"  \"vision_config\": {\n"}
+,{"stream_name":"stderr","time":35.544405093,"data":"    \"deepstack_visual_indexes\": [],\n"}
+,{"stream_name":"stderr","time":35.544408679,"data":"    \"depth\": 24,\n"}
+,{"stream_name":"stderr","time":35.544412405,"data":"    \"hidden_act\": \"gelu_pytorch_tanh\",\n"}
+,{"stream_name":"stderr","time":35.544416092,"data":"    \"hidden_size\": 1024,\n"}
+,{"stream_name":"stderr","time":35.544419786,"data":"    \"in_channels\": 3,\n"}
+,{"stream_name":"stderr","time":35.544423359,"data":"    \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":35.544427233,"data":"    \"intermediate_size\": 4096,\n"}
+,{"stream_name":"stderr","time":35.544430895,"data":"    \"model_type\": \"qwen3_5_vision\",\n"}
+,{"stream_name":"stderr","time":35.54443465,"data":"    \"num_heads\": 16,\n"}
+,{"stream_name":"stderr","time":35.544438711,"data":"    \"num_position_embeddings\": 2304,\n"}
+,{"stream_name":"stderr","time":35.544442408,"data":"    \"out_hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":35.544446035,"data":"    \"patch_size\": 16,\n"}
+,{"stream_name":"stderr","time":35.544449551,"data":"    \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":35.544453064,"data":"      \"rope_theta\": 10000.0,\n"}
+,{"stream_name":"stderr","time":35.544456728,"data":"      \"rope_type\": \"axial\"\n"}
+,{"stream_name":"stderr","time":35.544460218,"data":"    },\n"}
+,{"stream_name":"stderr","time":35.544463583,"data":"    \"spatial_merge_size\": 2,\n"}
+,{"stream_name":"stderr","time":35.544467093,"data":"    \"temporal_patch_size\": 2\n"}
+,{"stream_name":"stderr","time":35.544475532999996,"data":"  },\n"}
+,{"stream_name":"stderr","time":35.544479351,"data":"  \"vision_end_token_id\": 248054,\n"}
+,{"stream_name":"stderr","time":35.54448312,"data":"  \"vision_start_token_id\": 248053\n"}
+,{"stream_name":"stderr","time":35.544486849,"data":"}\n"}
+,{"stream_name":"stderr","time":35.544490232,"data":"\n"}
+,{"stream_name":"stderr","time":35.544493779,"data":"\n"}
+,{"stream_name":"stderr","time":35.544497286,"data":"[transformers] Model config Qwen3_5Config {\n"}
+,{"stream_name":"stderr","time":35.544501131,"data":"  \"architectures\": [\n"}
+,{"stream_name":"stderr","time":35.544504969,"data":"    \"Qwen3_5ForConditionalGeneration\"\n"}
+,{"stream_name":"stderr","time":35.544508642,"data":"  ],\n"}
+,{"stream_name":"stderr","time":35.544511966,"data":"  \"image_token_id\": 248056,\n"}
+,{"stream_name":"stderr","time":35.544515759,"data":"  \"model_type\": \"qwen3_5\",\n"}
+,{"stream_name":"stderr","time":35.544519431,"data":"  \"text_config\": {\n"}
+,{"stream_name":"stderr","time":35.544523127,"data":"    \"attention_bias\": false,\n"}
+,{"stream_name":"stderr","time":35.544526888,"data":"    \"attention_dropout\": 0.0,\n"}
+,{"stream_name":"stderr","time":35.544530371,"data":"    \"attn_output_gate\": true,\n"}
+,{"stream_name":"stderr","time":35.544534023,"data":"    \"bos_token_id\": null,\n"}
+,{"stream_name":"stderr","time":35.544537952,"data":"    \"dtype\": \"bfloat16\",\n"}
+,{"stream_name":"stderr","time":35.544541638,"data":"    \"eos_token_id\": 248044,\n"}
+,{"stream_name":"stderr","time":35.544556979,"data":"    \"full_attention_interval\": 4,\n"}
+,{"stream_name":"stderr","time":35.54456021,"data":"    \"head_dim\": 256,\n"}
+,{"stream_name":"stderr","time":35.544563379,"data":"    \"hidden_act\": \"silu\",\n"}
+,{"stream_name":"stderr","time":35.544566769,"data":"    \"hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":35.544570178,"data":"    \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":35.544573453,"data":"    \"intermediate_size\": 9216,\n"}
+,{"stream_name":"stderr","time":35.54457679,"data":"    \"layer_types\": [\n"}
+,{"stream_name":"stderr","time":35.544579882,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544583447,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544586768,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544589977,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":35.544593262,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544596467,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544600377,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544603543,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":35.544606781,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544610268,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544613172,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544616103,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":35.54461894,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544621992,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.54462488,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544628134,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":35.544631728,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544639913,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544643692,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.54464714,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":35.544650574,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544654105,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544657733,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544661358,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":35.544664864,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544668392,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544673375,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544676547,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":35.544679834,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544683025,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544686478,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":35.544689495,"data":"      \"full_attention\"\n"}
+,{"stream_name":"stderr","time":35.544692835,"data":"    ],\n"}
+,{"stream_name":"stderr","time":35.544696189,"data":"    \"linear_conv_kernel_dim\": 4,\n"}
+,{"stream_name":"stderr","time":35.54469951,"data":"    \"linear_key_head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":35.54470288,"data":"    \"linear_num_key_heads\": 16,\n"}
+,{"stream_name":"stderr","time":35.544706287,"data":"    \"linear_num_value_heads\": 32,\n"}
+,{"stream_name":"stderr","time":35.544709402,"data":"    \"linear_value_head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":35.54471281,"data":"    \"mamba_ssm_dtype\": \"float32\",\n"}
+,{"stream_name":"stderr","time":35.544716241,"data":"    \"max_position_embeddings\": 262144,\n"}
+,{"stream_name":"stderr","time":35.544719676,"data":"    \"mlp_only_layers\": [],\n"}
+,{"stream_name":"stderr","time":35.54472306,"data":"    \"model_type\": \"qwen3_5_text\",\n"}
+,{"stream_name":"stderr","time":35.544726277,"data":"    \"mtp_num_hidden_layers\": 1,\n"}
+,{"stream_name":"stderr","time":35.544729603,"data":"    \"mtp_use_dedicated_embeddings\": false,\n"}
+,{"stream_name":"stderr","time":35.544733106,"data":"    \"num_attention_heads\": 16,\n"}
+,{"stream_name":"stderr","time":35.54473646,"data":"    \"num_hidden_layers\": 32,\n"}
+,{"stream_name":"stderr","time":35.544739766,"data":"    \"num_key_value_heads\": 4,\n"}
+,{"stream_name":"stderr","time":35.544742924,"data":"    \"pad_token_id\": null,\n"}
+,{"stream_name":"stderr","time":35.544746144,"data":"    \"rms_norm_eps\": 1e-06,\n"}
+,{"stream_name":"stderr","time":35.544749433,"data":"    \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":35.544752818,"data":"      \"mrope_interleaved\": true,\n"}
+,{"stream_name":"stderr","time":35.544756773,"data":"      \"mrope_section\": [\n"}
+,{"stream_name":"stderr","time":35.544760184,"data":"        11,\n"}
+,{"stream_name":"stderr","time":35.544763086,"data":"        11,\n"}
+,{"stream_name":"stderr","time":35.544778228,"data":"        10\n"}
+,{"stream_name":"stderr","time":35.54478188,"data":"      ],\n"}
+,{"stream_name":"stderr","time":35.544784955,"data":"      \"partial_rotary_factor\": 0.25,\n"}
+,{"stream_name":"stderr","time":35.544788228,"data":"      \"rope_theta\": 10000000,\n"}
+,{"stream_name":"stderr","time":35.544796192,"data":"      \"rope_type\": \"default\"\n"}
+,{"stream_name":"stderr","time":35.544799677,"data":"    },\n"}
+,{"stream_name":"stderr","time":35.544802833,"data":"    \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":35.544806038,"data":"    \"use_cache\": true,\n"}
+,{"stream_name":"stderr","time":35.544809294,"data":"    \"vocab_size\": 248320\n"}
+,{"stream_name":"stderr","time":35.544812468,"data":"  },\n"}
+,{"stream_name":"stderr","time":35.544815594,"data":"  \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":35.544818998,"data":"  \"transformers_version\": \"5.20.2\",\n"}
+,{"stream_name":"stderr","time":35.544822323,"data":"  \"video_token_id\": 248057,\n"}
+,{"stream_name":"stderr","time":35.544825542,"data":"  \"vision_config\": {\n"}
+,{"stream_name":"stderr","time":35.544828755,"data":"    \"deepstack_visual_indexes\": [],\n"}
+,{"stream_name":"stderr","time":35.54483201,"data":"    \"depth\": 24,\n"}
+,{"stream_name":"stderr","time":35.544835209,"data":"    \"hidden_act\": \"gelu_pytorch_tanh\",\n"}
+,{"stream_name":"stderr","time":35.544838455,"data":"    \"hidden_size\": 1024,\n"}
+,{"stream_name":"stderr","time":35.544841585,"data":"    \"in_channels\": 3,\n"}
+,{"stream_name":"stderr","time":35.544844773,"data":"    \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":35.544847987,"data":"    \"intermediate_size\": 4096,\n"}
+,{"stream_name":"stderr","time":35.544851237,"data":"    \"model_type\": \"qwen3_5_vision\",\n"}
+,{"stream_name":"stderr","time":35.544859388,"data":"    \"num_heads\": 16,\n"}
+,{"stream_name":"stderr","time":35.544861973,"data":"    \"num_position_embeddings\": 2304,\n"}
+,{"stream_name":"stderr","time":35.544864162,"data":"    \"out_hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":35.544866328,"data":"    \"patch_size\": 16,\n"}
+,{"stream_name":"stderr","time":35.544868489,"data":"    \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":35.544871072,"data":"      \"rope_theta\": 10000.0,\n"}
+,{"stream_name":"stderr","time":35.544873248,"data":"      \"rope_type\": \"axial\"\n"}
+,{"stream_name":"stderr","time":35.54487551,"data":"    },\n"}
+,{"stream_name":"stderr","time":35.54487767,"data":"    \"spatial_merge_size\": 2,\n"}
+,{"stream_name":"stderr","time":35.54487985,"data":"    \"temporal_patch_size\": 2\n"}
+,{"stream_name":"stderr","time":35.544882038,"data":"  },\n"}
+,{"stream_name":"stderr","time":35.544884131,"data":"  \"vision_end_token_id\": 248054,\n"}
+,{"stream_name":"stderr","time":35.544886433,"data":"  \"vision_start_token_id\": 248053\n"}
+,{"stream_name":"stderr","time":35.54488869,"data":"}\n"}
+,{"stream_name":"stderr","time":35.544890793,"data":"\n"}
+,{"stream_name":"stdout","time":38.327541105,"data":"[   0.10 мин] токенизатор: Qwen3_5Tokenizer | словарь 248077 | pad 248044 | eos 248046\n"}
+,{"stream_name":"stdout","time":47.475121367,"data":"[   0.25 мин] примеров: 17854, пропущено из-за обрезки длинного диалога: 8\n"}
+,{"stream_name":"stdout","time":48.448754194,"data":"[   0.27 мин] примеров: 1984, пропущено из-за обрезки длинного диалога: 0\n"}
+,{"stream_name":"stdout","time":48.468637043,"data":"[   0.27 мин] длина примера в токенах: медиана 128 | 99% 838 | макс 1033\n"}
+,{"stream_name":"stdout","time":48.469643575,"data":"[   0.27 мин] пример промпта и ответа:\n"}
+,{"stream_name":"stdout","time":48.469662273,"data":"Диалог покупателя и продавца на Авито:\n"}
+,{"stream_name":"stdout","time":48.469678181,"data":"Покупатель: Добрый день,\u003cPERSON_NAME-#0\u003e!)\n"}
+,{"stream_name":"stdout","time":48.469683691,"data":"За 500 отдадите?\n"}
+,{"stream_name":"stdout","time":48.469687775,"data":"Продавец: Добрый день! 1000 отличная цена\n"}
+,{"stream_name":"stdout","time":48.469691849,"data":"\n"}
+,{"stream_name":"stdout","time":48.469697276,"data":"Какую максимальную цену покупатель сам предложил или назвал приемлемой? Ответь точной цитатой суммы из реплик покупателя или NONE, если своей суммы он не назвал.\n"}
+,{"stream_name":"stdout","time":48.469703343,"data":"Ответ: 500\u003c|im_end|\u003e\n"}
+,{"stream_name":"stdout","time":48.809917566,"data":"[   0.27 мин] ответ из меток совпадает с target: 17854/17854\n"}
+,{"stream_name":"stderr","time":49.167599265,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/config.json\n"}
+,{"stream_name":"stderr","time":49.167629565,"data":"\n"}
+,{"stream_name":"stderr","time":49.167634563,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/config.json\n"}
+,{"stream_name":"stderr","time":49.168728493,"data":"[transformers] Model config Qwen3_5Config {\n"}
+,{"stream_name":"stderr","time":49.168748012,"data":"  \"architectures\": [\n"}
+,{"stream_name":"stderr","time":49.168753019,"data":"    \"Qwen3_5ForConditionalGeneration\"\n"}
+,{"stream_name":"stderr","time":49.168757638,"data":"  ],\n"}
+,{"stream_name":"stderr","time":49.168762228,"data":"  \"dtype\": \"float16\",\n"}
+,{"stream_name":"stderr","time":49.168766513,"data":"  \"image_token_id\": 248056,\n"}
+,{"stream_name":"stderr","time":49.168771703,"data":"  \"model_type\": \"qwen3_5\",\n"}
+,{"stream_name":"stderr","time":49.168775855,"data":"  \"text_config\": {\n"}
+,{"stream_name":"stderr","time":49.168779892,"data":"    \"attention_bias\": false,\n"}
+,{"stream_name":"stderr","time":49.168784152,"data":"    \"attention_dropout\": 0.0,\n"}
+,{"stream_name":"stderr","time":49.168789364,"data":"    \"attn_output_gate\": true,\n"}
+,{"stream_name":"stderr","time":49.168794326,"data":"    \"bos_token_id\": null,\n"}
+,{"stream_name":"stderr","time":49.168799292,"data":"    \"dtype\": \"bfloat16\",\n"}
+,{"stream_name":"stderr","time":49.168804,"data":"    \"eos_token_id\": 248044,\n"}
+,{"stream_name":"stderr","time":49.168808035,"data":"    \"full_attention_interval\": 4,\n"}
+,{"stream_name":"stderr","time":49.168812231,"data":"    \"head_dim\": 256,\n"}
+,{"stream_name":"stderr","time":49.168816147,"data":"    \"hidden_act\": \"silu\",\n"}
+,{"stream_name":"stderr","time":49.168820277,"data":"    \"hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":49.16882448,"data":"    \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":49.168828526,"data":"    \"intermediate_size\": 9216,\n"}
+,{"stream_name":"stderr","time":49.168832381,"data":"    \"layer_types\": [\n"}
+,{"stream_name":"stderr","time":49.16883644,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168840595,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168844599,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168860693,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":49.1688659,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168870341,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168874214,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168878118,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":49.168882133,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168886232,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168890161,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.1688942,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":49.168898152,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168902258,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.16890621,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168910257,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":49.168914258,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168917947,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.16892176,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168926323,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":49.168930865,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168935289,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168939839,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168943726,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":49.168947742,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168951552,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168955553,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168959583,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":49.168963378,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168967301,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168971808,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.168976109,"data":"      \"full_attention\"\n"}
+,{"stream_name":"stderr","time":49.168981321,"data":"    ],\n"}
+,{"stream_name":"stderr","time":49.168985745,"data":"    \"linear_conv_kernel_dim\": 4,\n"}
+,{"stream_name":"stderr","time":49.168989841,"data":"    \"linear_key_head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":49.168994425,"data":"    \"linear_num_key_heads\": 16,\n"}
+,{"stream_name":"stderr","time":49.16899881,"data":"    \"linear_num_value_heads\": 32,\n"}
+,{"stream_name":"stderr","time":49.169004495,"data":"    \"linear_value_head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":49.169010477,"data":"    \"mamba_ssm_dtype\": \"float32\",\n"}
+,{"stream_name":"stderr","time":49.16901516,"data":"    \"max_position_embeddings\": 262144,\n"}
+,{"stream_name":"stderr","time":49.169020541,"data":"    \"mlp_only_layers\": [],\n"}
+,{"stream_name":"stderr","time":49.169025098,"data":"    \"model_type\": \"qwen3_5_text\",\n"}
+,{"stream_name":"stderr","time":49.169029913,"data":"    \"mtp_num_hidden_layers\": 1,\n"}
+,{"stream_name":"stderr","time":49.169033989,"data":"    \"mtp_use_dedicated_embeddings\": false,\n"}
+,{"stream_name":"stderr","time":49.169042705,"data":"    \"num_attention_heads\": 16,\n"}
+,{"stream_name":"stderr","time":49.169046829,"data":"    \"num_hidden_layers\": 32,\n"}
+,{"stream_name":"stderr","time":49.169051464,"data":"    \"num_key_value_heads\": 4,\n"}
+,{"stream_name":"stderr","time":49.169055532,"data":"    \"pad_token_id\": null,\n"}
+,{"stream_name":"stderr","time":49.169059458,"data":"    \"rms_norm_eps\": 1e-06,\n"}
+,{"stream_name":"stderr","time":49.169080311,"data":"    \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":49.169087823,"data":"      \"mrope_interleaved\": true,\n"}
+,{"stream_name":"stderr","time":49.169092045,"data":"      \"mrope_section\": [\n"}
+,{"stream_name":"stderr","time":49.169096057,"data":"        11,\n"}
+,{"stream_name":"stderr","time":49.169099745,"data":"        11,\n"}
+,{"stream_name":"stderr","time":49.169103656,"data":"        10\n"}
+,{"stream_name":"stderr","time":49.169107618,"data":"      ],\n"}
+,{"stream_name":"stderr","time":49.169112641,"data":"      \"partial_rotary_factor\": 0.25,\n"}
+,{"stream_name":"stderr","time":49.169117053,"data":"      \"rope_theta\": 10000000,\n"}
+,{"stream_name":"stderr","time":49.169121171,"data":"      \"rope_type\": \"default\"\n"}
+,{"stream_name":"stderr","time":49.169125102,"data":"    },\n"}
+,{"stream_name":"stderr","time":49.169128997,"data":"    \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":49.169133218,"data":"    \"use_cache\": true,\n"}
+,{"stream_name":"stderr","time":49.169137226,"data":"    \"vocab_size\": 248320\n"}
+,{"stream_name":"stderr","time":49.169141258,"data":"  },\n"}
+,{"stream_name":"stderr","time":49.16914517,"data":"  \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":49.169149376,"data":"  \"transformers_version\": \"5.20.2\",\n"}
+,{"stream_name":"stderr","time":49.169153466,"data":"  \"video_token_id\": 248057,\n"}
+,{"stream_name":"stderr","time":49.169157501,"data":"  \"vision_config\": {\n"}
+,{"stream_name":"stderr","time":49.16916144,"data":"    \"deepstack_visual_indexes\": [],\n"}
+,{"stream_name":"stderr","time":49.169166292,"data":"    \"depth\": 24,\n"}
+,{"stream_name":"stderr","time":49.169170236,"data":"    \"hidden_act\": \"gelu_pytorch_tanh\",\n"}
+,{"stream_name":"stderr","time":49.169174371,"data":"    \"hidden_size\": 1024,\n"}
+,{"stream_name":"stderr","time":49.169178406,"data":"    \"in_channels\": 3,\n"}
+,{"stream_name":"stderr","time":49.169182432,"data":"    \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":49.169187197,"data":"    \"intermediate_size\": 4096,\n"}
+,{"stream_name":"stderr","time":49.169191209,"data":"    \"model_type\": \"qwen3_5_vision\",\n"}
+,{"stream_name":"stderr","time":49.169195309,"data":"    \"num_heads\": 16,\n"}
+,{"stream_name":"stderr","time":49.169199395,"data":"    \"num_position_embeddings\": 2304,\n"}
+,{"stream_name":"stderr","time":49.16920348,"data":"    \"out_hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":49.169207556,"data":"    \"patch_size\": 16,\n"}
+,{"stream_name":"stderr","time":49.169212224,"data":"    \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":49.169216267,"data":"      \"rope_theta\": 10000.0,\n"}
+,{"stream_name":"stderr","time":49.169220414,"data":"      \"rope_type\": \"axial\"\n"}
+,{"stream_name":"stderr","time":49.169224999,"data":"    },\n"}
+,{"stream_name":"stderr","time":49.169229226,"data":"    \"spatial_merge_size\": 2,\n"}
+,{"stream_name":"stderr","time":49.169233176,"data":"    \"temporal_patch_size\": 2\n"}
+,{"stream_name":"stderr","time":49.169242401,"data":"  },\n"}
+,{"stream_name":"stderr","time":49.169246377,"data":"  \"vision_end_token_id\": 248054,\n"}
+,{"stream_name":"stderr","time":49.169252092,"data":"  \"vision_start_token_id\": 248053\n"}
+,{"stream_name":"stderr","time":49.169257464,"data":"}\n"}
+,{"stream_name":"stderr","time":49.169262376,"data":"\n"}
+,{"stream_name":"stderr","time":49.169270015,"data":"\n"}
+,{"stream_name":"stderr","time":49.169273764,"data":"[transformers] Model config Qwen3_5Config {\n"}
+,{"stream_name":"stderr","time":49.169277391,"data":"  \"architectures\": [\n"}
+,{"stream_name":"stderr","time":49.169281429,"data":"    \"Qwen3_5ForConditionalGeneration\"\n"}
+,{"stream_name":"stderr","time":49.169285518,"data":"  ],\n"}
+,{"stream_name":"stderr","time":49.169289258,"data":"  \"dtype\": \"float16\",\n"}
+,{"stream_name":"stderr","time":49.169293384,"data":"  \"image_token_id\": 248056,\n"}
+,{"stream_name":"stderr","time":49.169297456,"data":"  \"model_type\": \"qwen3_5\",\n"}
+,{"stream_name":"stderr","time":49.169301541,"data":"  \"text_config\": {\n"}
+,{"stream_name":"stderr","time":49.169305541,"data":"    \"attention_bias\": false,\n"}
+,{"stream_name":"stderr","time":49.169309688,"data":"    \"attention_dropout\": 0.0,\n"}
+,{"stream_name":"stderr","time":49.16932086,"data":"    \"attn_output_gate\": true,\n"}
+,{"stream_name":"stderr","time":49.169325301,"data":"    \"bos_token_id\": null,\n"}
+,{"stream_name":"stderr","time":49.169329278,"data":"    \"dtype\": \"bfloat16\",\n"}
+,{"stream_name":"stderr","time":49.169333455,"data":"    \"eos_token_id\": 248044,\n"}
+,{"stream_name":"stderr","time":49.169337475,"data":"    \"full_attention_interval\": 4,\n"}
+,{"stream_name":"stderr","time":49.169341564,"data":"    \"head_dim\": 256,\n"}
+,{"stream_name":"stderr","time":49.169345531,"data":"    \"hidden_act\": \"silu\",\n"}
+,{"stream_name":"stderr","time":49.169349649,"data":"    \"hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":49.16935368,"data":"    \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":49.169357882,"data":"    \"intermediate_size\": 9216,\n"}
+,{"stream_name":"stderr","time":49.169361897,"data":"    \"layer_types\": [\n"}
+,{"stream_name":"stderr","time":49.169366371,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169370799,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169375661,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169380238,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":49.16938462,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169388633,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169392698,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169396732,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":49.169400572,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169404603,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169408273,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.1694123,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":49.169416609,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169421183,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169425232,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.16943027,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":49.169439613,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.16944393,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169447919,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169451979,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":49.169456443,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169460791,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169464734,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169469274,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":49.169474044,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169478132,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169482153,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.16948614,"data":"      \"full_attention\",\n"}
+,{"stream_name":"stderr","time":49.169490147,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169494132,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169498049,"data":"      \"linear_attention\",\n"}
+,{"stream_name":"stderr","time":49.169503705,"data":"      \"full_attention\"\n"}
+,{"stream_name":"stderr","time":49.169509536,"data":"    ],\n"}
+,{"stream_name":"stderr","time":49.169514156,"data":"    \"linear_conv_kernel_dim\": 4,\n"}
+,{"stream_name":"stderr","time":49.169519642,"data":"    \"linear_key_head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":49.169525103,"data":"    \"linear_num_key_heads\": 16,\n"}
+,{"stream_name":"stderr","time":49.169529342,"data":"    \"linear_num_value_heads\": 32,\n"}
+,{"stream_name":"stderr","time":49.169533427,"data":"    \"linear_value_head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":49.169537182,"data":"    \"mamba_ssm_dtype\": \"float32\",\n"}
+,{"stream_name":"stderr","time":49.169541299,"data":"    \"max_position_embeddings\": 262144,\n"}
+,{"stream_name":"stderr","time":49.16954547,"data":"    \"mlp_only_layers\": [],\n"}
+,{"stream_name":"stderr","time":49.169549657,"data":"    \"model_type\": \"qwen3_5_text\",\n"}
+,{"stream_name":"stderr","time":49.169553813,"data":"    \"mtp_num_hidden_layers\": 1,\n"}
+,{"stream_name":"stderr","time":49.169557978,"data":"    \"mtp_use_dedicated_embeddings\": false,\n"}
+,{"stream_name":"stderr","time":49.169562204,"data":"    \"num_attention_heads\": 16,\n"}
+,{"stream_name":"stderr","time":49.169566233,"data":"    \"num_hidden_layers\": 32,\n"}
+,{"stream_name":"stderr","time":49.16957024,"data":"    \"num_key_value_heads\": 4,\n"}
+,{"stream_name":"stderr","time":49.169574219,"data":"    \"pad_token_id\": null,\n"}
+,{"stream_name":"stderr","time":49.169578372,"data":"    \"rms_norm_eps\": 1e-06,\n"}
+,{"stream_name":"stderr","time":49.169582444,"data":"    \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":49.16958648,"data":"      \"mrope_interleaved\": true,\n"}
+,{"stream_name":"stderr","time":49.169590576,"data":"      \"mrope_section\": [\n"}
+,{"stream_name":"stderr","time":49.16959462,"data":"        11,\n"}
+,{"stream_name":"stderr","time":49.169598564,"data":"        11,\n"}
+,{"stream_name":"stderr","time":49.169602525,"data":"        10\n"}
+,{"stream_name":"stderr","time":49.169606483,"data":"      ],\n"}
+,{"stream_name":"stderr","time":49.169610479,"data":"      \"partial_rotary_factor\": 0.25,\n"}
+,{"stream_name":"stderr","time":49.169614593,"data":"      \"rope_theta\": 10000000,\n"}
+,{"stream_name":"stderr","time":49.169622716,"data":"      \"rope_type\": \"default\"\n"}
+,{"stream_name":"stderr","time":49.169626953,"data":"    },\n"}
+,{"stream_name":"stderr","time":49.169630781,"data":"    \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":49.169634939,"data":"    \"use_cache\": true,\n"}
+,{"stream_name":"stderr","time":49.169639016,"data":"    \"vocab_size\": 248320\n"}
+,{"stream_name":"stderr","time":49.169644011,"data":"  },\n"}
+,{"stream_name":"stderr","time":49.169648145,"data":"  \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":49.169652892,"data":"  \"transformers_version\": \"5.20.2\",\n"}
+,{"stream_name":"stderr","time":49.169657105,"data":"  \"video_token_id\": 248057,\n"}
+,{"stream_name":"stderr","time":49.16966121,"data":"  \"vision_config\": {\n"}
+,{"stream_name":"stderr","time":49.169665169,"data":"    \"deepstack_visual_indexes\": [],\n"}
+,{"stream_name":"stderr","time":49.169669316,"data":"    \"depth\": 24,\n"}
+,{"stream_name":"stderr","time":49.169673407,"data":"    \"hidden_act\": \"gelu_pytorch_tanh\",\n"}
+,{"stream_name":"stderr","time":49.169677545,"data":"    \"hidden_size\": 1024,\n"}
+,{"stream_name":"stderr","time":49.169681545,"data":"    \"in_channels\": 3,\n"}
+,{"stream_name":"stderr","time":49.169686217,"data":"    \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":49.16969003,"data":"    \"intermediate_size\": 4096,\n"}
+,{"stream_name":"stderr","time":49.169694215,"data":"    \"model_type\": \"qwen3_5_vision\",\n"}
+,{"stream_name":"stderr","time":49.169699262,"data":"    \"num_heads\": 16,\n"}
+,{"stream_name":"stderr","time":49.169703853,"data":"    \"num_position_embeddings\": 2304,\n"}
+,{"stream_name":"stderr","time":49.169708267,"data":"    \"out_hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":49.169712235,"data":"    \"patch_size\": 16,\n"}
+,{"stream_name":"stderr","time":49.169716255,"data":"    \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":49.169720252,"data":"      \"rope_theta\": 10000.0,\n"}
+,{"stream_name":"stderr","time":49.169724302,"data":"      \"rope_type\": \"axial\"\n"}
+,{"stream_name":"stderr","time":49.169728411,"data":"    },\n"}
+,{"stream_name":"stderr","time":49.169732218,"data":"    \"spatial_merge_size\": 2,\n"}
+,{"stream_name":"stderr","time":49.169736259,"data":"    \"temporal_patch_size\": 2\n"}
+,{"stream_name":"stderr","time":49.169740125,"data":"  },\n"}
+,{"stream_name":"stderr","time":49.16974398,"data":"  \"vision_end_token_id\": 248054,\n"}
+,{"stream_name":"stderr","time":49.169748569,"data":"  \"vision_start_token_id\": 248053\n"}
+,{"stream_name":"stderr","time":49.169753335,"data":"}\n"}
+,{"stream_name":"stderr","time":49.169757772,"data":"\n"}
+,{"stream_name":"stderr","time":49.597127312,"data":"[transformers] loading weights file model.safetensors from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/model.safetensors.index.json\n"}
+,{"stream_name":"stderr","time":49.597158022,"data":"\n"}
+,{"stream_name":"stderr","time":49.597161459,"data":"[transformers] loading weights file model.safetensors from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/model.safetensors.index.json\n"}
+,{"stream_name":"stderr","time":95.919801992,"data":"[transformers] Generate config GenerationConfig {\n"}
+,{"stream_name":"stderr","time":95.919833754,"data":"  \"eos_token_id\": 248044,\n"}
+,{"stream_name":"stderr","time":95.919837891,"data":"  \"output_attentions\": false,\n"}
+,{"stream_name":"stderr","time":95.919847164,"data":"  \"output_hidden_states\": false,\n"}
+,{"stream_name":"stderr","time":95.919849698,"data":"  \"use_cache\": true\n"}
+,{"stream_name":"stderr","time":95.919851928,"data":"}\n"}
+,{"stream_name":"stderr","time":95.919860582,"data":"\n"}
+,{"stream_name":"stderr","time":95.919877102,"data":"\n"}
+,{"stream_name":"stderr","time":95.919880996,"data":"[transformers] Generate config GenerationConfig {\n"}
+,{"stream_name":"stderr","time":95.919885054,"data":"  \"eos_token_id\": 248044,\n"}
+,{"stream_name":"stderr","time":95.919888904,"data":"  \"output_attentions\": false,\n"}
+,{"stream_name":"stderr","time":95.91989235,"data":"  \"output_hidden_states\": false,\n"}
+,{"stream_name":"stderr","time":95.919896321,"data":"  \"use_cache\": true\n"}
+,{"stream_name":"stderr","time":95.919900121,"data":"}\n"}
+,{"stream_name":"stderr","time":95.919903221,"data":"\n"}
+,{"stream_name":"stderr","time":100.785622462,"data":"[transformers] Generation config file not found, using a generation config created from the model config.\n"}
+,{"stream_name":"stderr","time":100.785652239,"data":"\n"}
+,{"stream_name":"stderr","time":100.785656664,"data":"[transformers] Generation config file not found, using a generation config created from the model config.\n"}
+,{"stream_name":"stderr","time":100.786850902,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/config.json\n"}
+,{"stream_name":"stderr","time":100.786872908,"data":"\n"}
+,{"stream_name":"stderr","time":100.786877023,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/config.json\n"}
+,{"stream_name":"stderr","time":100.787636362,"data":"[transformers] Generate config GenerationConfig {}\n"}
+,{"stream_name":"stderr","time":100.787654041,"data":"\n"}
+,{"stream_name":"stderr","time":100.787658161,"data":"\n"}
+,{"stream_name":"stderr","time":100.787661509,"data":"[transformers] Generate config GenerationConfig {}\n"}
+,{"stream_name":"stderr","time":100.787664957,"data":"\n"}
+,{"stream_name":"stdout","time":100.791921241,"data":"[   1.14 мин] базовая модель: Qwen3_5ForCausalLM | типы слоёв: {'linear_attention': np.int64(24), 'full_attention': np.int64(8)}\n"}
+,{"stream_name":"stderr","time":104.804538938,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":104.805096001,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":104.805110413,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":104.805117985,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":104.805127276,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":104.805130739,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":104.805133556,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":104.80513633,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":104.805146954,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":104.806186746,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":104.806199623,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":104.80620355,"data":"Exception encountered at \"In [10]\":\n"}
+,{"stream_name":"stderr","time":104.806206866,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":104.806210193,"data":"ImportError                               Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":104.806213586,"data":"/tmp/ipykernel_23/656489073.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":104.806217105,"data":"     29     use_rslora=CFG[\"use_rslora\"], target_modules=\"all-linear\", task_type=\"CAUSAL_LM\",\n"}
+,{"stream_name":"stderr","time":104.806220985,"data":"     30 )\n"}
+,{"stream_name":"stderr","time":104.806224273,"data":"---\u003e 31 peft_model = get_peft_model(base_model, lora_config)\n"}
+,{"stream_name":"stderr","time":104.806240462,"data":"     32 for name, param in peft_model.named_parameters():\n"}
+,{"stream_name":"stderr","time":104.806244313,"data":"     33     if param.requires_grad:\n"}
+,{"stream_name":"stderr","time":104.806247572,"data":"\n"}
+,{"stream_name":"stderr","time":104.806251371,"data":"/usr/local/lib/python3.13/dist-packages/peft/mapping_func.py in get_peft_model(model, peft_config, adapter_name, mixed, autocast_adapter_dtype, revision, low_cpu_mem_usage)\n"}
+,{"stream_name":"stderr","time":104.806255788,"data":"    196         )\n"}
+,{"stream_name":"stderr","time":104.806259048,"data":"    197 \n"}
+,{"stream_name":"stderr","time":104.806262256,"data":"--\u003e 198     return MODEL_TYPE_TO_PEFT_MODEL_MAPPING[peft_config.task_type](\n"}
+,{"stream_name":"stderr","time":104.80626578,"data":"    199         model,\n"}
+,{"stream_name":"stderr","time":104.806268995,"data":"    200         peft_config,\n"}
+,{"stream_name":"stderr","time":104.806272247,"data":"\n"}
+,{"stream_name":"stderr","time":104.806275429,"data":"/usr/local/lib/python3.13/dist-packages/peft/peft_model.py in __init__(self, model, peft_config, adapter_name, **kwargs)\n"}
+,{"stream_name":"stderr","time":104.806278986,"data":"   2080         self, model: torch.nn.Module, peft_config: PeftConfig, adapter_name: str = \"default\", **kwargs\n"}
+,{"stream_name":"stderr","time":104.80628263,"data":"   2081     ) -\u003e None:\n"}
+,{"stream_name":"stderr","time":104.806285888,"data":"-\u003e 2082         super().__init__(model, peft_config, adapter_name, **kwargs)\n"}
+,{"stream_name":"stderr","time":104.80628929,"data":"   2083         self.base_model_prepare_inputs_for_generation = self.base_model.prepare_inputs_for_generation\n"}
+,{"stream_name":"stderr","time":104.806292713,"data":"   2084 \n"}
+,{"stream_name":"stderr","time":104.806295964,"data":"\n"}
+,{"stream_name":"stderr","time":104.806299166,"data":"/usr/local/lib/python3.13/dist-packages/peft/peft_model.py in __init__(self, model, peft_config, adapter_name, autocast_adapter_dtype, low_cpu_mem_usage)\n"}
+,{"stream_name":"stderr","time":104.806306112,"data":"    175             ctx = init_empty_weights if low_cpu_mem_usage else nullcontext\n"}
+,{"stream_name":"stderr","time":104.80630842,"data":"    176             with ctx():\n"}
+,{"stream_name":"stderr","time":104.806310627,"data":"--\u003e 177                 self.base_model = cls(model, {adapter_name: peft_config}, adapter_name)\n"}
+,{"stream_name":"stderr","time":104.806320462,"data":"    178 \n"}
+,{"stream_name":"stderr","time":104.80633283,"data":"    179         if hasattr(self.base_model, \"_cast_adapter_dtype\"):\n"}
+,{"stream_name":"stderr","time":104.806337348,"data":"\n"}
+,{"stream_name":"stderr","time":104.806340983,"data":"/usr/local/lib/python3.13/dist-packages/peft/tuners/tuners_utils.py in __init__(self, model, peft_config, adapter_name, low_cpu_mem_usage, state_dict)\n"}
+,{"stream_name":"stderr","time":104.806346026,"data":"    342         self._pre_injection_hook(self.model, self.peft_config[adapter_name], adapter_name)\n"}
+,{"stream_name":"stderr","time":104.806350036,"data":"    343         if peft_config != PeftType.XLORA or peft_config[adapter_name] != PeftType.XLORA:\n"}
+,{"stream_name":"stderr","time":104.806359606,"data":"--\u003e 344             self.inject_adapter(self.model, adapter_name, low_cpu_mem_usage=low_cpu_mem_usage, state_dict=state_dict)\n"}
+,{"stream_name":"stderr","time":104.806363273,"data":"    345 \n"}
+,{"stream_name":"stderr","time":104.806366446,"data":"    346         self._post_injection_hook(self.model, self.peft_config[adapter_name], adapter_name)\n"}
+,{"stream_name":"stderr","time":104.806369908,"data":"\n"}
+,{"stream_name":"stderr","time":104.80637304,"data":"/usr/local/lib/python3.13/dist-packages/peft/tuners/tuners_utils.py in inject_adapter(self, model, adapter_name, autocast_adapter_dtype, low_cpu_mem_usage, state_dict)\n"}
+,{"stream_name":"stderr","time":104.80637668,"data":"    976                     ctx = init_empty_weights if low_cpu_mem_usage else nullcontext\n"}
+,{"stream_name":"stderr","time":104.806380019,"data":"    977                     with ctx():\n"}
+,{"stream_name":"stderr","time":104.806383246,"data":"--\u003e 978                         self._create_and_replace(\n"}
+,{"stream_name":"stderr","time":104.806386552,"data":"    979                             peft_config, adapter_name, target, target_name, parent, current_key=key\n"}
+,{"stream_name":"stderr","time":104.806390015,"data":"    980                         )\n"}
+,{"stream_name":"stderr","time":104.80639318,"data":"\n"}
+,{"stream_name":"stderr","time":104.806396322,"data":"/usr/local/lib/python3.13/dist-packages/peft/tuners/lora/model.py in _create_and_replace(self, lora_config, adapter_name, target, target_name, parent, current_key, parameter_name)\n"}
+,{"stream_name":"stderr","time":104.806400014,"data":"    387                 )\n"}
+,{"stream_name":"stderr","time":104.806403219,"data":"    388             device_map = get_device_map(self.model)\n"}
+,{"stream_name":"stderr","time":104.806410271,"data":"--\u003e 389             new_module = self._create_new_module(lora_config, adapter_name, target, device_map=device_map, **kwargs)\n"}
+,{"stream_name":"stderr","time":104.806413214,"data":"    390             if adapter_name not in self.active_adapters:\n"}
+,{"stream_name":"stderr","time":104.806416235,"data":"    391                 # adding an additional adapter: it is not automatically trainable\n"}
+,{"stream_name":"stderr","time":104.806429222,"data":"\n"}
+,{"stream_name":"stderr","time":104.80643291,"data":"/usr/local/lib/python3.13/dist-packages/peft/tuners/lora/model.py in _create_new_module(lora_config, adapter_name, target, **kwargs)\n"}
+,{"stream_name":"stderr","time":104.806436929,"data":"    550         new_module = None\n"}
+,{"stream_name":"stderr","time":104.806440767,"data":"    551         for dispatcher in dispatchers:\n"}
+,{"stream_name":"stderr","time":104.806444595,"data":"--\u003e 552             new_module = dispatcher(target, adapter_name, config=lora_config, **kwargs)\n"}
+,{"stream_name":"stderr","time":104.806448098,"data":"    553             if new_module is not None:  # first match wins\n"}
+,{"stream_name":"stderr","time":104.80645538,"data":"    554                 break\n"}
+,{"stream_name":"stderr","time":104.806458614,"data":"\n"}
+,{"stream_name":"stderr","time":104.806461669,"data":"/usr/local/lib/python3.13/dist-packages/peft/tuners/lora/torchao.py in dispatch_torchao(target, adapter_name, config, **kwargs)\n"}
+,{"stream_name":"stderr","time":104.806465084,"data":"    158         return new_module\n"}
+,{"stream_name":"stderr","time":104.806468225,"data":"    159 \n"}
+,{"stream_name":"stderr","time":104.806471717,"data":"--\u003e 160     if not is_torchao_available():\n"}
+,{"stream_name":"stderr","time":104.80647497,"data":"    161         return new_module\n"}
+,{"stream_name":"stderr","time":104.806478138,"data":"    162 \n"}
+,{"stream_name":"stderr","time":104.806481247,"data":"\n"}
+,{"stream_name":"stderr","time":104.806484364,"data":"/usr/local/lib/python3.13/dist-packages/peft/import_utils.py in is_torchao_available()\n"}
+,{"stream_name":"stderr","time":104.806487719,"data":"    160 \n"}
+,{"stream_name":"stderr","time":104.806490805,"data":"    161     if torchao_version \u003c TORCHAO_MINIMUM_VERSION:\n"}
+,{"stream_name":"stderr","time":104.806494178,"data":"--\u003e 162         raise ImportError(\n"}
+,{"stream_name":"stderr","time":104.806497445,"data":"    163             f\"Found an incompatible version of torchao. Found version {torchao_version}, \"\n"}
+,{"stream_name":"stderr","time":104.806517947,"data":"    164             f\"but only versions above {TORCHAO_MINIMUM_VERSION} are supported\"\n"}
+,{"stream_name":"stderr","time":104.806522672,"data":"\n"}
+,{"stream_name":"stderr","time":104.806526651,"data":"ImportError: Found an incompatible version of torchao. Found version 0.10.0, but only versions above 0.16.0 are supported\n"}
+,{"stream_name":"stderr","time":104.806530733,"data":"\n"}
+,{"stream_name":"stderr","time":107.130801197,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":107.130830149,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":107.276586199,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":107.276612354,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":108.028285543,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":108.134106414,"data":"[NbConvertApp] Writing 200964 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":110.693900629,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":111.379648301,"data":"[NbConvertApp] Writing 588429 bytes to __results__.html\n"}
+]

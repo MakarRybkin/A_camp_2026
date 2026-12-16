@@ -1,0 +1,42 @@
+[   0.00 мин] ON_KAGGLE: True | python 3.13.16 | torch 2.11.0+cu130 | transformers 5.20.2
+[   0.00 мин] GPU 0: Tesla T4, 14.6 GB
+[   0.00 мин] GPU 1: Tesla T4, 14.6 GB
+[   0.01 мин] requirements.txt:
+# Python 3.13.16; среда, где обучалась модель: Kaggle, Tesla T4, Tesla T4
+--extra-index-url https://download.pytorch.org/whl/cu130
+torch==2.11.0+cu130
+transformers==5.20.2
+tokenizers==0.23.3
+safetensors==0.8.0
+huggingface-hub==1.33.0
+peft==0.21.2
+numpy==2.1.3
+pandas==2.3.3
+matplotlib==3.10.0
+sentencepiece==0.2.2
+protobuf==7.36.2
+ipykernel==6.17.1
+[   0.01 мин] CFG: {"model_name": "Qwen/Qwen3.5-4B", "max_prompt_tokens": 1024, "max_answer_tokens": 16, "lora_r": 32, "lora_alpha": 16, "lora_dropout": 0.05, "use_rslora": true, "lr": 0.0002, "weight_decay": 0.0, "warmup": 0.03, "epochs": 1, "max_tokens": 4096, "max_batch": 16, "max_grad_norm": 1.0, "evals_per_epoch": 2, "patience": 3, "dev_eval_rows": 300, "gen_batch": 48, "train_time_limit_min": 70, "plan_after_steps": 20, "plan_safety": 0.85, "dev_share": 0.1, "seed": 42, "smoke": false, "smoke_rows": 120, "strict_cleanup": false}
+[   0.04 мин] train: 17862 диалогов, с ценой 6077
+[   0.04 мин] dev: 1984 диалогов, с ценой 674
+[   0.04 мин] val: 3612 диалогов, с ценой 1256
+[   0.04 мин] test: 3349 диалогов, с ценой 0
+[   0.04 мин] диалогов с ценой, где target не нашёлся у покупателя (должно быть 0): 0
+[   0.04 мин] пример текста диалога:
+Покупатель: Добрый день,<PERSON_NAME-#0>!)
+За 500 отдадите?
+Продавец: Добрый день! 1000 отличная цена
+[   0.10 мин] токенизатор: Qwen3_5Tokenizer | словарь 248077 | pad 248044 | eos 248046
+[   0.25 мин] примеров: 17854, пропущено из-за обрезки длинного диалога: 8
+[   0.27 мин] примеров: 1984, пропущено из-за обрезки длинного диалога: 0
+[   0.27 мин] длина примера в токенах: медиана 128 | 99% 838 | макс 1033
+[   0.27 мин] пример промпта и ответа:
+Диалог покупателя и продавца на Авито:
+Покупатель: Добрый день,<PERSON_NAME-#0>!)
+За 500 отдадите?
+Продавец: Добрый день! 1000 отличная цена
+
+Какую максимальную цену покупатель сам предложил или назвал приемлемой? Ответь точной цитатой суммы из реплик покупателя или NONE, если своей суммы он не назвал.
+Ответ: 500<|im_end|>
+[   0.27 мин] ответ из меток совпадает с target: 17854/17854
+[   1.14 мин] базовая модель: Qwen3_5ForCausalLM | типы слоёв: {'linear_attention': np.int64(24), 'full_attention': np.int64(8)}
