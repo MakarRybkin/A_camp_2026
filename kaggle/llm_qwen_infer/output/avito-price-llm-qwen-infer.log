@@ -1,0 +1,406 @@
+[{"stream_name":"stderr","time":7.563038762,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.563123845,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.563130785,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.563134458,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.143792781,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.14382496,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.14382858,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.14383112,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.266654783,"data":"удаляем несовместимый с peft torchao 0.10.0\n"}
+,{"stream_name":"stdout","time":39.56737379,"data":"[   0.00 мин] ON_KAGGLE: True | python 3.13.16 | torch 2.11.0+cu130 | transformers 5.20.2\n"}
+,{"stream_name":"stdout","time":39.569407664,"data":"[   0.00 мин] GPU 0: Tesla T4, 14.6 GB\n"}
+,{"stream_name":"stdout","time":39.570165671,"data":"[   0.00 мин] GPU 1: Tesla T4, 14.6 GB\n"}
+,{"stream_name":"stdout","time":39.60238975,"data":"[   0.01 мин] requirements.txt:\n"}
+,{"stream_name":"stdout","time":39.602406523,"data":"# Python 3.13.16; среда, где обучалась модель: Kaggle, Tesla T4, Tesla T4\n"}
+,{"stream_name":"stdout","time":39.602411309,"data":"--extra-index-url https://download.pytorch.org/whl/cu130\n"}
+,{"stream_name":"stdout","time":39.602415046,"data":"torch==2.11.0+cu130\n"}
+,{"stream_name":"stdout","time":39.602418482,"data":"transformers==5.20.2\n"}
+,{"stream_name":"stdout","time":39.602422255,"data":"tokenizers==0.23.3\n"}
+,{"stream_name":"stdout","time":39.602425703,"data":"safetensors==0.8.0\n"}
+,{"stream_name":"stdout","time":39.60242901,"data":"huggingface-hub==1.33.0\n"}
+,{"stream_name":"stdout","time":39.60243242,"data":"peft==0.21.2\n"}
+,{"stream_name":"stdout","time":39.602435762,"data":"numpy==2.1.3\n"}
+,{"stream_name":"stdout","time":39.602439179,"data":"pandas==2.3.3\n"}
+,{"stream_name":"stdout","time":39.602442472999996,"data":"matplotlib==3.10.0\n"}
+,{"stream_name":"stdout","time":39.60244591,"data":"sentencepiece==0.2.2\n"}
+,{"stream_name":"stdout","time":39.602450022,"data":"protobuf==7.36.2\n"}
+,{"stream_name":"stdout","time":39.602454218,"data":"ipykernel==6.17.1\n"}
+,{"stream_name":"stdout","time":40.113461216,"data":"[   0.01 мин] адаптер: /kaggle/input/datasets/<user>/avito-llm-qwen-adapter | порог NONE: 0.00015461444854736328\n"}
+,{"stream_name":"stdout","time":40.114411708,"data":"[   0.01 мин] CFG: {\"model_name\": \"Qwen/Qwen3-4B-Base\", \"max_prompt_tokens\": 1024, \"max_answer_tokens\": 16, \"lora_r\": 32, \"lora_alpha\": 16, \"lora_dropout\": 0.05, \"use_rslora\": true, \"lr\": 0.0002, \"weight_decay\": 0.0, \"warmup\": 0.03, \"epochs\": 1, \"max_tokens\": 4096, \"max_batch\": 16, \"max_grad_norm\": 1.0, \"evals_per_epoch\": 2, \"patience\": 3, \"dev_eval_rows\": 300, \"gen_batch\": 48, \"gen_max_tokens\": 8192, \"train_time_limit_min\": 70, \"plan_after_steps\": 20, \"plan_safety\": 0.85, \"dev_share\": 0.1, \"seed\": 42, \"smoke\": false, \"smoke_rows\": 120, \"strict_cleanup\": false}\n"}
+,{"stream_name":"stdout","time":41.721061176,"data":"[   0.04 мин] train: 17862 диалогов, с ценой 6077\n"}
+,{"stream_name":"stdout","time":41.722373238,"data":"[   0.04 мин] dev: 1984 диалогов, с ценой 674\n"}
+,{"stream_name":"stdout","time":41.728639906,"data":"[   0.04 мин] val: 3612 диалогов, с ценой 1256\n"}
+,{"stream_name":"stdout","time":41.728651398,"data":"[   0.04 мин] test: 3349 диалогов, с ценой 0\n"}
+,{"stream_name":"stdout","time":41.734637477,"data":"[   0.04 мин] диалогов с ценой, где target не нашёлся у покупателя (должно быть 0): 0\n"}
+,{"stream_name":"stdout","time":41.735734344,"data":"[   0.04 мин] пример текста диалога:\n"}
+,{"stream_name":"stdout","time":41.735753291,"data":"Покупатель: Добрый день,\u003cPERSON_NAME-#0\u003e!)\n"}
+,{"stream_name":"stdout","time":41.735758978,"data":"За 500 отдадите?\n"}
+,{"stream_name":"stdout","time":41.735763083,"data":"Продавец: Добрый день! 1000 отличная цена\n"}
+,{"stream_name":"stderr","time":42.08564846,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":42.085676993,"data":"\n"}
+,{"stream_name":"stderr","time":42.085680965,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":42.132543571,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/config.json\n"}
+,{"stream_name":"stderr","time":42.132565627,"data":"\n"}
+,{"stream_name":"stderr","time":42.132570841,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/config.json\n"}
+,{"stream_name":"stderr","time":42.138134982,"data":"[transformers] Model config Qwen3Config {\n"}
+,{"stream_name":"stderr","time":42.138152183,"data":"  \"architectures\": [\n"}
+,{"stream_name":"stderr","time":42.138158035000004,"data":"    \"Qwen3ForCausalLM\"\n"}
+,{"stream_name":"stderr","time":42.138163437,"data":"  ],\n"}
+,{"stream_name":"stderr","time":42.138168292,"data":"  \"attention_bias\": false,\n"}
+,{"stream_name":"stderr","time":42.138173137,"data":"  \"attention_dropout\": 0.0,\n"}
+,{"stream_name":"stderr","time":42.138177366,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":42.138181476,"data":"  \"dtype\": \"bfloat16\",\n"}
+,{"stream_name":"stderr","time":42.13818565,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":42.138189752,"data":"  \"head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":42.138193831,"data":"  \"hidden_act\": \"silu\",\n"}
+,{"stream_name":"stderr","time":42.138197932,"data":"  \"hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":42.138201962,"data":"  \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":42.13820598,"data":"  \"intermediate_size\": 9728,\n"}
+,{"stream_name":"stderr","time":42.138210067,"data":"  \"layer_types\": [\n"}
+,{"stream_name":"stderr","time":42.13821407,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138218212,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138226191,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138229307,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138231995,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138256934,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138261405,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138265747,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138269635,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138272875,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138276108,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138279397,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138282627,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138285872,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138289077,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138292318,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138295555,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138298773,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138302042,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138305419,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138308632,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138311863,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.13831502,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138318237,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138321457,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138327785,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138330843,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138333802,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138346805,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138350787,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138354775,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138358553,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138362778,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138366024,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138376222,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138379508,"data":"    \"full_attention\"\n"}
+,{"stream_name":"stderr","time":42.138382728,"data":"  ],\n"}
+,{"stream_name":"stderr","time":42.138385835,"data":"  \"max_position_embeddings\": 32768,\n"}
+,{"stream_name":"stderr","time":42.138389172,"data":"  \"max_window_layers\": 36,\n"}
+,{"stream_name":"stderr","time":42.138392379,"data":"  \"model_type\": \"qwen3\",\n"}
+,{"stream_name":"stderr","time":42.138395757,"data":"  \"num_attention_heads\": 32,\n"}
+,{"stream_name":"stderr","time":42.13839903,"data":"  \"num_hidden_layers\": 36,\n"}
+,{"stream_name":"stderr","time":42.138402208,"data":"  \"num_key_value_heads\": 8,\n"}
+,{"stream_name":"stderr","time":42.138405538,"data":"  \"pad_token_id\": null,\n"}
+,{"stream_name":"stderr","time":42.138408757,"data":"  \"rms_norm_eps\": 1e-06,\n"}
+,{"stream_name":"stderr","time":42.13841203,"data":"  \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":42.138415233,"data":"    \"rope_theta\": 1000000,\n"}
+,{"stream_name":"stderr","time":42.138421977,"data":"    \"rope_type\": \"default\"\n"}
+,{"stream_name":"stderr","time":42.138437765,"data":"  },\n"}
+,{"stream_name":"stderr","time":42.138458495,"data":"  \"sliding_window\": null,\n"}
+,{"stream_name":"stderr","time":42.138462551,"data":"  \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":42.138466826,"data":"  \"transformers_version\": \"5.20.2\",\n"}
+,{"stream_name":"stderr","time":42.138471052,"data":"  \"use_cache\": true,\n"}
+,{"stream_name":"stderr","time":42.138475113,"data":"  \"use_sliding_window\": false,\n"}
+,{"stream_name":"stderr","time":42.138478732,"data":"  \"vocab_size\": 151936\n"}
+,{"stream_name":"stderr","time":42.138482162,"data":"}\n"}
+,{"stream_name":"stderr","time":42.138485438,"data":"\n"}
+,{"stream_name":"stderr","time":42.138488758,"data":"\n"}
+,{"stream_name":"stderr","time":42.138492063,"data":"[transformers] Model config Qwen3Config {\n"}
+,{"stream_name":"stderr","time":42.1384955,"data":"  \"architectures\": [\n"}
+,{"stream_name":"stderr","time":42.138499034,"data":"    \"Qwen3ForCausalLM\"\n"}
+,{"stream_name":"stderr","time":42.138502476,"data":"  ],\n"}
+,{"stream_name":"stderr","time":42.138505759,"data":"  \"attention_bias\": false,\n"}
+,{"stream_name":"stderr","time":42.138509166,"data":"  \"attention_dropout\": 0.0,\n"}
+,{"stream_name":"stderr","time":42.138512728,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":42.13851616,"data":"  \"dtype\": \"bfloat16\",\n"}
+,{"stream_name":"stderr","time":42.138519708,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":42.138523118,"data":"  \"head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":42.138526488,"data":"  \"hidden_act\": \"silu\",\n"}
+,{"stream_name":"stderr","time":42.138530075,"data":"  \"hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":42.138536842,"data":"  \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":42.138539692,"data":"  \"intermediate_size\": 9728,\n"}
+,{"stream_name":"stderr","time":42.13855307,"data":"  \"layer_types\": [\n"}
+,{"stream_name":"stderr","time":42.138557503,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138561638,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138566962,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138571064,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138574508,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138577874,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138581296,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138584732,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138588121,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138591574,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138594925,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138598306,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138601668,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138605058,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138608445,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.13861187,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138615282,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138618704,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138622044,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138633057,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.13863652,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138649544,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138653951,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138658291,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138662544,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138666576,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138669957,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138673419,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138676828,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.13868029,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138683674,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138687088,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138690538,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138693943,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138697343,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":42.138700731,"data":"    \"full_attention\"\n"}
+,{"stream_name":"stderr","time":42.138704164,"data":"  ],\n"}
+,{"stream_name":"stderr","time":42.13870749,"data":"  \"max_position_embeddings\": 32768,\n"}
+,{"stream_name":"stderr","time":42.13871096,"data":"  \"max_window_layers\": 36,\n"}
+,{"stream_name":"stderr","time":42.138714404,"data":"  \"model_type\": \"qwen3\",\n"}
+,{"stream_name":"stderr","time":42.138718042,"data":"  \"num_attention_heads\": 32,\n"}
+,{"stream_name":"stderr","time":42.138725389,"data":"  \"num_hidden_layers\": 36,\n"}
+,{"stream_name":"stderr","time":42.138728308,"data":"  \"num_key_value_heads\": 8,\n"}
+,{"stream_name":"stderr","time":42.138731136,"data":"  \"pad_token_id\": null,\n"}
+,{"stream_name":"stderr","time":42.138744248,"data":"  \"rms_norm_eps\": 1e-06,\n"}
+,{"stream_name":"stderr","time":42.138748314,"data":"  \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":42.138752596,"data":"    \"rope_theta\": 1000000,\n"}
+,{"stream_name":"stderr","time":42.138756179,"data":"    \"rope_type\": \"default\"\n"}
+,{"stream_name":"stderr","time":42.138760512,"data":"  },\n"}
+,{"stream_name":"stderr","time":42.138764046,"data":"  \"sliding_window\": null,\n"}
+,{"stream_name":"stderr","time":42.138767526,"data":"  \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":42.138771014,"data":"  \"transformers_version\": \"5.20.2\",\n"}
+,{"stream_name":"stderr","time":42.13877451,"data":"  \"use_cache\": true,\n"}
+,{"stream_name":"stderr","time":42.138777929,"data":"  \"use_sliding_window\": false,\n"}
+,{"stream_name":"stderr","time":42.13878154,"data":"  \"vocab_size\": 151936\n"}
+,{"stream_name":"stderr","time":42.138784981,"data":"}\n"}
+,{"stream_name":"stderr","time":42.138788288,"data":"\n"}
+,{"stream_name":"stdout","time":43.464878888,"data":"[   0.07 мин] токенизатор: Qwen2Tokenizer | словарь 151669 | pad 151643 | eos 151643\n"}
+,{"stream_name":"stdout","time":52.221192429,"data":"[   0.22 мин] примеров: 17846, пропущено из-за обрезки длинного диалога: 16\n"}
+,{"stream_name":"stdout","time":53.188141342,"data":"[   0.23 мин] примеров: 1984, пропущено из-за обрезки длинного диалога: 0\n"}
+,{"stream_name":"stdout","time":53.192430075,"data":"[   0.23 мин] длина примера в токенах: медиана 165 | 99% 1016 | макс 1033\n"}
+,{"stream_name":"stdout","time":53.193573862,"data":"[   0.23 мин] пример промпта и ответа:\n"}
+,{"stream_name":"stdout","time":53.193594096,"data":"Диалог покупателя и продавца на Авито:\n"}
+,{"stream_name":"stdout","time":53.193600133,"data":"Покупатель: Добрый день,\u003cPERSON_NAME-#0\u003e!)\n"}
+,{"stream_name":"stdout","time":53.193606274,"data":"За 500 отдадите?\n"}
+,{"stream_name":"stdout","time":53.193611437,"data":"Продавец: Добрый день! 1000 отличная цена\n"}
+,{"stream_name":"stdout","time":53.193616929,"data":"\n"}
+,{"stream_name":"stdout","time":53.19362172,"data":"Какую максимальную цену покупатель сам предложил или назвал приемлемой? Ответь точной цитатой суммы из реплик покупателя или NONE, если своей суммы он не назвал.\n"}
+,{"stream_name":"stdout","time":53.193629986,"data":"Ответ: 500\u003c|endoftext|\u003e\n"}
+,{"stream_name":"stderr","time":53.37955523,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/config.json\n"}
+,{"stream_name":"stderr","time":53.379579119,"data":"\n"}
+,{"stream_name":"stderr","time":53.379584121,"data":"[transformers] loading configuration file config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/config.json\n"}
+,{"stream_name":"stderr","time":53.380647688,"data":"[transformers] Model config Qwen3Config {\n"}
+,{"stream_name":"stderr","time":53.380660984,"data":"  \"architectures\": [\n"}
+,{"stream_name":"stderr","time":53.380664982,"data":"    \"Qwen3ForCausalLM\"\n"}
+,{"stream_name":"stderr","time":53.380668997,"data":"  ],\n"}
+,{"stream_name":"stderr","time":53.380672868,"data":"  \"attention_bias\": false,\n"}
+,{"stream_name":"stderr","time":53.380676866,"data":"  \"attention_dropout\": 0.0,\n"}
+,{"stream_name":"stderr","time":53.380680992,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":53.380684754,"data":"  \"dtype\": \"float16\",\n"}
+,{"stream_name":"stderr","time":53.380688641,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":53.380692577,"data":"  \"head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":53.380696473,"data":"  \"hidden_act\": \"silu\",\n"}
+,{"stream_name":"stderr","time":53.38069979,"data":"  \"hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":53.380703107,"data":"  \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":53.380706684,"data":"  \"intermediate_size\": 9728,\n"}
+,{"stream_name":"stderr","time":53.380709991,"data":"  \"layer_types\": [\n"}
+,{"stream_name":"stderr","time":53.380713294,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380716505,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380719695,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380722948,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380726109,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.38072951,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.38074491,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380752022,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380754315,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380756602,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380758778,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380761862,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380778082,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380782048,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380785901,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380789292,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380793053,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380796755,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380799928,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380803155,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380806355,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380809568,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380812762,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380816013,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.3808192,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380822428,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380825635,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380828867,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380832079,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380835252,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380838429,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380841692,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.38084488,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.3808481,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380852907,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.380859498,"data":"    \"full_attention\"\n"}
+,{"stream_name":"stderr","time":53.380877545,"data":"  ],\n"}
+,{"stream_name":"stderr","time":53.380881745,"data":"  \"max_position_embeddings\": 32768,\n"}
+,{"stream_name":"stderr","time":53.380886072,"data":"  \"max_window_layers\": 36,\n"}
+,{"stream_name":"stderr","time":53.380890168,"data":"  \"model_type\": \"qwen3\",\n"}
+,{"stream_name":"stderr","time":53.380894165,"data":"  \"num_attention_heads\": 32,\n"}
+,{"stream_name":"stderr","time":53.380897552,"data":"  \"num_hidden_layers\": 36,\n"}
+,{"stream_name":"stderr","time":53.380900875,"data":"  \"num_key_value_heads\": 8,\n"}
+,{"stream_name":"stderr","time":53.380904072,"data":"  \"pad_token_id\": null,\n"}
+,{"stream_name":"stderr","time":53.380907312,"data":"  \"rms_norm_eps\": 1e-06,\n"}
+,{"stream_name":"stderr","time":53.380910643,"data":"  \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":53.380913926,"data":"    \"rope_theta\": 1000000,\n"}
+,{"stream_name":"stderr","time":53.380917192,"data":"    \"rope_type\": \"default\"\n"}
+,{"stream_name":"stderr","time":53.380920546,"data":"  },\n"}
+,{"stream_name":"stderr","time":53.380923616,"data":"  \"sliding_window\": null,\n"}
+,{"stream_name":"stderr","time":53.380931637,"data":"  \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":53.380935088,"data":"  \"transformers_version\": \"5.20.2\",\n"}
+,{"stream_name":"stderr","time":53.38093852,"data":"  \"use_cache\": true,\n"}
+,{"stream_name":"stderr","time":53.38094172,"data":"  \"use_sliding_window\": false,\n"}
+,{"stream_name":"stderr","time":53.380945073,"data":"  \"vocab_size\": 151936\n"}
+,{"stream_name":"stderr","time":53.380948438,"data":"}\n"}
+,{"stream_name":"stderr","time":53.380957604,"data":"\n"}
+,{"stream_name":"stderr","time":53.380960688,"data":"\n"}
+,{"stream_name":"stderr","time":53.380975315,"data":"[transformers] Model config Qwen3Config {\n"}
+,{"stream_name":"stderr","time":53.380979268,"data":"  \"architectures\": [\n"}
+,{"stream_name":"stderr","time":53.380983187,"data":"    \"Qwen3ForCausalLM\"\n"}
+,{"stream_name":"stderr","time":53.380987137,"data":"  ],\n"}
+,{"stream_name":"stderr","time":53.380990773,"data":"  \"attention_bias\": false,\n"}
+,{"stream_name":"stderr","time":53.380994118,"data":"  \"attention_dropout\": 0.0,\n"}
+,{"stream_name":"stderr","time":53.380997299,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":53.381000602,"data":"  \"dtype\": \"float16\",\n"}
+,{"stream_name":"stderr","time":53.38100397,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":53.38100722,"data":"  \"head_dim\": 128,\n"}
+,{"stream_name":"stderr","time":53.381010378,"data":"  \"hidden_act\": \"silu\",\n"}
+,{"stream_name":"stderr","time":53.381013743,"data":"  \"hidden_size\": 2560,\n"}
+,{"stream_name":"stderr","time":53.381016939,"data":"  \"initializer_range\": 0.02,\n"}
+,{"stream_name":"stderr","time":53.381020197,"data":"  \"intermediate_size\": 9728,\n"}
+,{"stream_name":"stderr","time":53.381023359,"data":"  \"layer_types\": [\n"}
+,{"stream_name":"stderr","time":53.381026553,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381029718,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381033902,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381037153,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381040376,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381043567,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381048369,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381054587,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.38106927,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381089165,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381093548,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381096774,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381099986,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381103711,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381107391,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.38111103,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.38111425,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381117473,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381120637,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381123817,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381130863,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381134146,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381137425,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381140631,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381143801,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381146999,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381150218,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381153507,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.38115683,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381160783,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381164774,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381168632,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381172547,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.38117615,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.381179427,"data":"    \"full_attention\",\n"}
+,{"stream_name":"stderr","time":53.38118266,"data":"    \"full_attention\"\n"}
+,{"stream_name":"stderr","time":53.381185925,"data":"  ],\n"}
+,{"stream_name":"stderr","time":53.381189058,"data":"  \"max_position_embeddings\": 32768,\n"}
+,{"stream_name":"stderr","time":53.381192614,"data":"  \"max_window_layers\": 36,\n"}
+,{"stream_name":"stderr","time":53.381195802,"data":"  \"model_type\": \"qwen3\",\n"}
+,{"stream_name":"stderr","time":53.381199191,"data":"  \"num_attention_heads\": 32,\n"}
+,{"stream_name":"stderr","time":53.381202408,"data":"  \"num_hidden_layers\": 36,\n"}
+,{"stream_name":"stderr","time":53.381205642,"data":"  \"num_key_value_heads\": 8,\n"}
+,{"stream_name":"stderr","time":53.38120888,"data":"  \"pad_token_id\": null,\n"}
+,{"stream_name":"stderr","time":53.381212162,"data":"  \"rms_norm_eps\": 1e-06,\n"}
+,{"stream_name":"stderr","time":53.381215381,"data":"  \"rope_parameters\": {\n"}
+,{"stream_name":"stderr","time":53.381218556,"data":"    \"rope_theta\": 1000000,\n"}
+,{"stream_name":"stderr","time":53.381221785,"data":"    \"rope_type\": \"default\"\n"}
+,{"stream_name":"stderr","time":53.381225092,"data":"  },\n"}
+,{"stream_name":"stderr","time":53.381228281,"data":"  \"sliding_window\": null,\n"}
+,{"stream_name":"stderr","time":53.381236395,"data":"  \"tie_word_embeddings\": true,\n"}
+,{"stream_name":"stderr","time":53.381239612,"data":"  \"transformers_version\": \"5.20.2\",\n"}
+,{"stream_name":"stderr","time":53.381255371,"data":"  \"use_cache\": true,\n"}
+,{"stream_name":"stderr","time":53.381259506,"data":"  \"use_sliding_window\": false,\n"}
+,{"stream_name":"stderr","time":53.381263577,"data":"  \"vocab_size\": 151936\n"}
+,{"stream_name":"stderr","time":53.381267568,"data":"}\n"}
+,{"stream_name":"stderr","time":53.381271117,"data":"\n"}
+,{"stream_name":"stderr","time":53.563524791,"data":"[transformers] loading weights file model.safetensors from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/model.safetensors.index.json\n"}
+,{"stream_name":"stderr","time":53.563551076,"data":"\n"}
+,{"stream_name":"stderr","time":53.563554316,"data":"[transformers] loading weights file model.safetensors from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/model.safetensors.index.json\n"}
+,{"stream_name":"stderr","time":93.643038379,"data":"[transformers] Generate config GenerationConfig {\n"}
+,{"stream_name":"stderr","time":93.64309443,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":93.64310312,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":93.643107908,"data":"  \"output_attentions\": false,\n"}
+,{"stream_name":"stderr","time":93.643112288,"data":"  \"output_hidden_states\": false,\n"}
+,{"stream_name":"stderr","time":93.643116756,"data":"  \"use_cache\": true\n"}
+,{"stream_name":"stderr","time":93.643121124,"data":"}\n"}
+,{"stream_name":"stderr","time":93.643125478,"data":"\n"}
+,{"stream_name":"stderr","time":93.643136788,"data":"\n"}
+,{"stream_name":"stderr","time":93.64314012,"data":"[transformers] Generate config GenerationConfig {\n"}
+,{"stream_name":"stderr","time":93.643143094,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":93.643146006,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":93.64314886,"data":"  \"output_attentions\": false,\n"}
+,{"stream_name":"stderr","time":93.64315191,"data":"  \"output_hidden_states\": false,\n"}
+,{"stream_name":"stderr","time":93.643154906,"data":"  \"use_cache\": true\n"}
+,{"stream_name":"stderr","time":93.643157847,"data":"}\n"}
+,{"stream_name":"stderr","time":93.643160687,"data":"\n"}
+,{"stream_name":"stderr","time":97.914590821,"data":"[transformers] loading configuration file generation_config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/generation_config.json\n"}
+,{"stream_name":"stderr","time":97.914618882,"data":"\n"}
+,{"stream_name":"stderr","time":97.914627505,"data":"[transformers] loading configuration file generation_config.json from cache at /root/.cache/huggingface/hub/models--Qwen--Qwen3-4B-Base/snapshots/906bfd4b4dc7f14ee4320094d8b41684abff8539/generation_config.json\n"}
+,{"stream_name":"stderr","time":97.915787828,"data":"[transformers] Generate config GenerationConfig {\n"}
+,{"stream_name":"stderr","time":97.915806726,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":97.915810578,"data":"  \"do_sample\": false,\n"}
+,{"stream_name":"stderr","time":97.915813541,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":97.915816342,"data":"  \"max_new_tokens\": 2048\n"}
+,{"stream_name":"stderr","time":97.915819121,"data":"}\n"}
+,{"stream_name":"stderr","time":97.915821848,"data":"\n"}
+,{"stream_name":"stderr","time":97.915824841,"data":"\n"}
+,{"stream_name":"stderr","time":97.915827515,"data":"[transformers] Generate config GenerationConfig {\n"}
+,{"stream_name":"stderr","time":97.915830317,"data":"  \"bos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":97.915833167,"data":"  \"do_sample\": false,\n"}
+,{"stream_name":"stderr","time":97.915835952,"data":"  \"eos_token_id\": 151643,\n"}
+,{"stream_name":"stderr","time":97.915838688,"data":"  \"max_new_tokens\": 2048\n"}
+,{"stream_name":"stderr","time":97.915841463,"data":"}\n"}
+,{"stream_name":"stderr","time":97.915844111,"data":"\n"}
+,{"stream_name":"stdout","time":103.546180038,"data":"[   1.07 мин] модель загружена на cuda, память 7.8G/0.0G\n"}
+,{"stream_name":"stdout","time":109.642529078,"data":"[   1.17 мин] генерация test: 48/3349\n"}
+,{"stream_name":"stdout","time":187.625452719,"data":"[   2.47 мин] генерация test: 1008/3349\n"}
+,{"stream_name":"stdout","time":303.462487226,"data":"[   4.40 мин] генерация test: 1966/3349\n"}
+,{"stream_name":"stdout","time":435.915089357,"data":"[   6.61 мин] генерация test: 2704/3349\n"}
+,{"stream_name":"stdout","time":564.47341097,"data":"[   8.75 мин] генерация test: 3145/3349\n"}
+,{"stream_name":"stdout","time":686.763237619,"data":"[  10.79 мин] генерация test: готово, ответы: {'none': 2140, 'ok': 1208, 'not_in_buyer_text': 1}\n"}
+,{"stream_name":"stdout","time":686.787661688,"data":"[  10.79 мин] answer.csv: 3349 строк, из них с ценой 1208\n"}
+,{"stream_name":"stdout","time":686.912734031,"data":"[  10.79 мин] строк: отправленный 3349, инференс 3349; совпадают 3349 из 3349 (100.00%)\n"}
+,{"stream_name":"stdout","time":686.91372791,"data":"[  10.79 мин] answer.csv совпадает с отправленным полностью\n"}
+,{"stream_name":"stderr","time":692.531067239,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":692.531125073,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":692.701622882,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":692.701655124,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":693.479410928,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":693.587051708,"data":"[NbConvertApp] Writing 179269 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":696.084112562,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":696.724649311,"data":"[NbConvertApp] Writing 514614 bytes to __results__.html\n"}
+]

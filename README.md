@@ -2,28 +2,51 @@
 
 Задача : по диалогу покупателя и продавца найти максимальную цену, которую назвал сам покупатель, — дословный фрагмент текста или `NONE`. Метрика — макро-F1 по 4 вертикалям с точным совпадением строки.
 
-**Лучшее решение:** Qwen3-4B-Base + rsLoRA, модель генерирует ответ — **0.91 на test**, 0.9009 на val.
+**Лучшее решение — дообучение LLM: Qwen3-4B-Base + rsLoRA, модель генерирует ответ.** 0.91 на test, 0.9009 на val.
+Ноутбук обучения: [kaggle/llm_qwen/llm_qwen.ipynb](kaggle/llm_qwen/llm_qwen.ipynb).
 
 ## Как получить answer.csv
 
 **Готовый файл** лучшего решения: [kaggle/llm_qwen/output/answer.csv](kaggle/llm_qwen/output/answer.csv).
 
-Веса моделей и данные соревнования в репозиторий не выложены: веса больше лимита GitHub (адаптер LoRA — 126 МБ, энкодеры — 0,6–1,1 ГБ), а данные выдаются организаторами. Исходные CSV нужно положить в папку `Данные_для_кандидатов/`.
+**Что лежит в Git LFS** (перед клонированием: `git lfs install`):
+- адаптер LoRA лучшего решения с токенизатором и `inference_config.json`, где записаны конфигурация и порог NONE: [kaggle/llm_qwen/output/model/](kaggle/llm_qwen/output/model/);
+- очищенные данные после `preprocessing.ipynb`: [kaggle/data/](kaggle/data/) (`train_clean.csv`, `val_clean.csv`, `test.csv`).
 
-**Воспроизведение с нуля:**
+Веса остальных моделей (энкодеры, 0,6–1,1 ГБ) и исходные данные соревнования в репозиторий не выложены. Исходные CSV нужно положить в папку `Данные_для_кандидатов/`.
+
+### Вариант 1: воспроизвести скор инференсом, без обучения (~15 минут на GPU)
+
+Ноутбук [kaggle/llm_qwen_infer/llm_qwen_infer.ipynb](kaggle/llm_qwen_infer/llm_qwen_infer.ipynb) загружает Qwen3-4B-Base и обученный адаптер из LFS. Затем он генерирует ответы на test тем же кодом промпта и генерации, что при обучении, с тем же порогом, и **сверяет результат с отправленным `answer.csv`**.
+
+```bash
+git lfs install
+git clone https://github.com/MakarRybkin/A_camp_2026.git
+cd A_camp_2026
+pip install -r kaggle/llm_qwen_infer/requirements.txt
+cd kaggle/llm_qwen_infer
+jupyter nbconvert --to notebook --execute llm_qwen_infer.ipynb
+```
+
+- Нужен GPU с ~10 GB памяти и интернет: базовая модель скачивается с Hugging Face.
+- Ответ сохраняется в `kaggle/llm_qwen_infer/local_out/answer.csv`, на Kaggle — в `/kaggle/working/answer.csv`.
+- **Проверка:** прогон на Kaggle T4 дал `answer.csv`, который **побайтово совпадает с отправленным** (3349 из 3349 строк). Лог: [kaggle/llm_qwen_infer/output/train_log.txt](kaggle/llm_qwen_infer/output/train_log.txt).
+
+### Вариант 2: воспроизвести с нуля, с обучением
+
 1. Предобработка (CPU, локально):
    ```bash
    pip install -r requirements.txt
    jupyter nbconvert --to notebook --execute --inplace preprocessing.ipynb
    ```
-   Ноутбук сохраняет очищенные `train_clean.csv`, `val_clean.csv` и `test.csv` в [kaggle/data/](kaggle/data/).
+   Ноутбук сохраняет очищенные `train_clean.csv`, `val_clean.csv` и `test.csv` в [kaggle/data/](kaggle/data/). Они уже лежат в репозитории.
 2. Обучение и предсказание (GPU). Я запускал на Kaggle, на 2× Tesla T4 16 GB:
    - загрузить три файла из `kaggle/data/` как датасет Kaggle и подключить его к ноутбуку [kaggle/llm_qwen/llm_qwen.ipynb](kaggle/llm_qwen/llm_qwen.ipynb);
    - включить GPU T4 x2 и интернет: модель скачивается с Hugging Face;
-   - зависимости среды, в которой шло обучение: [kaggle/llm_qwen/requirements.txt](kaggle/llm_qwen/requirements.txt). Для другого GPU: `pip install -r kaggle/llm_qwen/requirements.txt`;
+   - зависимости среды, в которой шло обучение: [kaggle/llm_qwen/requirements.txt](kaggle/llm_qwen/requirements.txt);
    - **Run All** → в `/kaggle/working/` появятся `answer.csv`, адаптер, лог и метрики. Весь ноутбук идёт ~1,5 часа.
 
-   Вне Kaggle (когда нет `/kaggle/input`) ноутбуки сами переключаются в проверочный режим SMOKE на маленькой случайной модели. Для настоящего обучения в ячейке «Конфигурация» уберите блок `if not ON_KAGGLE: CFG.update(...)`.
+   Вне Kaggle (когда нет `/kaggle/input`) обучающие ноутбуки сами переключаются в проверочный режим SMOKE на маленькой случайной модели. Для настоящего обучения в ячейке «Конфигурация» уберите блок `if not ON_KAGGLE: CFG.update(...)`.
 
 Остальные модели запускаются так же: у каждого ноутбука в `kaggle/<имя>/` есть свой `requirements.txt` и папка `output/` с результатами.
 
@@ -99,7 +122,8 @@
 | [preprocessing.ipynb](preprocessing.ipynb) | короткий EDA, выводы, общая предобработка → `kaggle/data/` |
 | [eda_full.ipynb](eda_full.ipynb) | полный EDA |
 | [requirements.txt](requirements.txt) | зависимости для `preprocessing` и `eda_full` |
+| [kaggle/llm_qwen_infer/](kaggle/llm_qwen_infer/) | инференс лучшего решения без обучения и сверка с отправленным `answer.csv` |
 | `kaggle/<модель>/` | ноутбук обучения, `requirements.txt` среды обучения, `output/` с `answer.csv`, метриками, логом и графиком loss |
-| [kaggle/build_notebooks.py](kaggle/build_notebooks.py), [build_llm_notebook.py](kaggle/build_llm_notebook.py), [build_llm_cot_notebook.py](kaggle/build_llm_cot_notebook.py) | генераторы ноутбуков: общий код (данные, метрика, цикл обучения, отчёт) лежит в одном месте |
+| [kaggle/build_notebooks.py](kaggle/build_notebooks.py), [build_llm_notebook.py](kaggle/build_llm_notebook.py), [build_llm_cot_notebook.py](kaggle/build_llm_cot_notebook.py), [build_llm_infer_notebook.py](kaggle/build_llm_infer_notebook.py) | генераторы ноутбуков: общий код (данные, метрика, цикл обучения, отчёт) лежит в одном месте |
 
 Все прогоны обучения шли на Kaggle, на 2× Tesla T4 16 GB, с подробным логом каждого шага (`train_log.txt`) и итоговой F1 на val.
